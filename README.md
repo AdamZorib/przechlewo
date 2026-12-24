@@ -1,0 +1,27 @@
+# Przechlewo · Prechlau
+
+Kronika wsi, gmina Przechlewo, powiat człuchowski. Wydanie pierwsze z 24 grudnia 2026 r.
+
+## Czytanie
+
+Otwórz `index.html`. Kronika zawiera reprodukcje dokumentów, mapę z punktami, spacer po wsi, indeks osób i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Krótszą wersję, opowiedzianą po kolei, otwiera plik `opowiesc.html`.
+
+Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
+
+Strona jest częścią serii [Ziemia Czarne](https://adamzorib.github.io/czarne/).
+
+## Późniejsze poprawki
+
+Edytuj teksty w `index.html` i `opowiesc.html`. Po zmianie faktów sprawdź oba. Kopie redakcyjne `Kronika.md` oraz `Zrodla.csv` powstają z głównej kroniki:
+
+```sh
+python3 narzedzia/eksport.py
+python3 narzedzia/sprawdz.py
+```
+
+Skrypty korzystają ze standardowej biblioteki Pythona 3.
+
+## Źródła i prawa do materiałów
+
+- Okładka: Wieża kościoła św. Anny w Przechlewie, 20 lipca 2007 roku. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, kadr przycięty i pomniejszony.
+- Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.

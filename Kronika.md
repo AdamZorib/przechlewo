@@ -1,0 +1,841 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Kiedy pan wsiada na konia
+
+Przechlewo leży nad jeziorem, w północnej części powiatu człuchowskiego. Jest siedzibą gminy i ma prawie trzy tysiące mieszkańców. Po niemiecku nazywało się Prechlau, po kaszubsku Przechlewò. [1](https://pl.wikipedia.org/wiki/Przechlewo)
+
+### Jedna marka
+
+Najstarszy dokument, jaki znamy, jest z 27 maja 1350 roku. To było Boże Ciało. Ulrich von Lichtenberg, pan wsi, dał Tempelynowi sześć [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „w mojej wsi”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok 1341, który podają niektóre opracowania, nie ma wskazanego dokumentu.
+
+Tempelyn nie płacił co roku. Płacił wtedy, kiedy Krzyżacy ruszali na Litwę. Jedna marka na każdą wyprawę. Pieniądze miały czekać gotowe, gdy pan i jego dziedzice dosiądą koni. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ile razy musiał płacić, nikt nie zapisał.
+
+![Marka na wszystkie litewskie wyprawy](assets/przywilej1350.webp)
+
+Pan wsi Ulrich von Lichtenberg daje Tempelynowi sześć łanów. Dwa fragmenty druku z 1921 roku. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Pan wsi zostaje Krzyżakiem
+
+Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w Człuchowie zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
+
+### Sołtys prosi o nowy papier
+
+13 lipca 1377 roku na zamek przyszedł sołtys Heyne Carbow z mieszkańcami. Wieś należała teraz do zakonu, więc prosili o odnowienie [przywileju](https://adamzorib.github.io/czarne/slownik.html#przywilej). Pierwszym świadkiem był „pan Ulrich”, zapewne ten sam, który kiedyś był tu panem. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym Pakotulsku, po niemiecku Pagdanzig.
+
+Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [81](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Własnego młyna nie było
+
+W 1374 roku komtur obiecał młynarzowi ze Szczytna, że Przechlewo będzie mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie umieli powiedzieć, z jakich jest czasów. [6](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
+
+## 1454–1772 · „Z krzywdą sąsiadów swoich”
+
+### Ośmiu ludzi z gołymi głowami
+
+Jesienią 1536 roku karczmarz Casper Zaback musiał udowodnić, że wolno mu warzyć piwo. Przed radą Chojnic stanęło ośmiu świadków. Byli wśród nich sołtys Andres Orban i Greger Hogenwoldt z Przechlewa. Każdy przysięgał osobno, z odkrytą głową, z wyciągniętym ramieniem i podniesionymi palcami. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![„Z gołą głową”](assets/karczma1536.webp)
+
+Rada Chojnic zapisuje zeznania w sprawie karczmy Caspra Zabacka. Druk z 1935 roku. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Powiedzieli to samo. Karczmarz od dawna robił słód, warzył piwo i sprzedawał je na miejscu. Nikt nie może mu tego zabronić. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dziewięć lat później potwierdził to w Krakowie król Zygmunt. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Zamiana ze starostą
+
+W 1569 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski potrzebował ziemi pod nowy [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zamienił się więc z Dionizym Sobakiem. Sobak oddał dwa łany w Przechlewie i trzecią część połowu ryb w jeziorze. Dostał cztery łany w opuszczonej wsi Starzno. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Rok później Przechlewo miało kościół, 45 łanów, dwie karczmy i młyn z dwoma kołami. Miało też urządzenie, które pisarz musiał opisać całym zdaniem: „młyn, w którym tnie się drewno”. Czyli tartak. Kilka łanów trzymała drobna szlachta. Jej nazwiska, Hogenwaldt, Urban i Butner, przypominają nazwiska świadków karczmarza. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up) [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Papier, któremu nikt nie powinien wierzyć
+
+Właściciele szlacheckich łanów mieli dokument z datą 1356. Wystawił go ten sam Ulrich, świadkowie byli ci sami co w 1350 roku. Tylko łanów było nie sześć, lecz trzynaście. Doszły też wolne drewno z lasu, pastwisko i połów w jeziorze. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Odpis miał pochodzić z Królewca, z 1543 roku, od margrabiego Jerzego Fryderyka. Wtedy rządził tam jednak kto inny. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Mimo to w 1596 roku miał go potwierdzić król Zygmunt III. W tym potwierdzeniu też brakuje dnia i miesiąca, co Panskemu się nie spodobało. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1664 roku urzędnicy też uwierzyli. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dopiero Panske umieścił go na samym końcu swojej książki, „poza kolejnością, bo podejrzany”. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Trzej gburzy
+
+W 1664 roku, po wojnie ze Szwedami, królewscy urzędnicy zapisali: „Gburow w tej wsi bywało 20, teraz jest gburow 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Inne gospodarstwa „pusto leżą”. Za dwa z nich płacili przybysze z Pomorza. Był tkacz, dwóch ogrodników i trzech komorników bez własnej ziemi. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Teraz jest gburow 3”](assets/lustracja1664.webp)
+
+Przechlewo w spisie dóbr królewskich. Druk z 1938 roku. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Młyn, dziś Przechlewko na północ od wsi, trzymała wdowa po Piotrze Langim. Pokazała przywilej z 1648 roku, ale czynszu z młyna nie płaciła, bo „i młyn i wieś spustoszała”. Dawała tylko dwa floreny za łąkę i tuczyła zamkowi jednego wieprza. [20](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Papiernia „wielce potrzebna”
+
+W lipcu 1696 roku starosta Karol Stanisław Radziwiłł chciał zaprowadzić w starostwie lepszy porządek. Młynarz z Przechlewa Michał Szmitt i jego żona Ewa Kamyczkówna dostali puste miejsce nad Brdą „na zbudowanie i wystawienie papierni wielce w tych stronach potrzebnej”. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Przez sześć lat mieli nic nie płacić. Drewno wolno im było brać z puszczy, ale „bez szkody barci”, czyli drzew z dzikimi pszczołami. Piwo mogli warzyć tylko dla siebie. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Papiernia stanęła poza samym Przechlewem.
+
+![Papiernia „wielce w tych stronach potrzebna”](assets/papiernia1696.webp)
+
+Początek dokumentu Karola Stanisława Radziwiłła dla młynarza Szmitta. Druk z 1935 roku. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Pole Stolpmana
+
+28 czerwca 1707 roku Radziwiłł spełnił prośbę Andrzeja Szmita o ziemię. Dał mu „dwa gburstwa puste”, jedno po Piotrze Stolpmanie, drugie po Jadamie Berskim. Stolpman był w spisie z 1664 roku, on sam albo jego krewny. Pole dalej nosiło jego nazwisko. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Umowa była dokładna. Czterdzieści złotych rocznie. Owce razem z owcami całej wsi, bez osobnych stad „z krzywdą sąsiadów swoich”. Ziemi nie wolno sprzedać szlachcicowi, tylko „ludziom prostego stanu”. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Pół gospodarstwa na trzy lata
+
+W 1713 roku, po ciężkich latach wojny, zamek nie miał środków, żeby obsadzić puste gospodarstwa. Hanß Ballerman, wolny człowiek, wziął połowę jednego na trzy lata, za dziesięć florenów rocznie. Ziarna na siew nie zastał, więc nie musiał go zostawić. Miał za to co roku trochę nawieźć każde pole. [23](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Kościół z 1720 roku
+
+Za proboszcza Hintza, który zmarł w 1688 roku, kościół spłonął razem z księgami. Nowy stanął w 1720 roku. Ma ściany z czarnych belek wypełnionych cegłą i drewnianą wieżę. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [77](https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg) Stoi do dziś. Dzwoni w nim dzwon z 1500 roku, który przywieziono z nieistniejącego już kościoła w Szczytnie. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+![Belki z 1720 roku](assets/wieza2007.webp)
+
+Starsza część kościoła św. Anny. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, kadr przycięty. [77](https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg)
+
+## 1772–1871 · Apteka, poczta i dziewięciolatek
+
+### Ludzie na wilki
+
+5 marca 1785 roku król Fryderyk II oddał sołtysowi Jakubowi Schnasemu ziemię w wieczystą dzierżawę. Kosztowała 203 [talary](https://adamzorib.github.io/czarne/slownik.html#talar) rocznie. Były też obowiązki. Robotnicy do budowy twierdz. Wozy na wojnę i na przejazd króla. I „potrzebni ludzie podczas polowania na wilki”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+Lekki napój na domowe potrzeby mógł warzyć sam. Piwo i wódkę musiał brać z urzędu w Czarnem albo z innego wskazanego miejsca. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![Wieś, od której rozchodzą się drogi](assets/mapa1800.webp)
+
+Prechlau nad jeziorem, na dole Brda, po prawej Damerau, czyli Dąbrowa, i Sampohl, czyli Sąpolno. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Chłopiec z jeziora
+
+W lipcu 1845 roku dziewięcioletni syn krawca Zimmerlinga wpadł do głębokiego jeziora. Wyciągnął go właściciel ziemski von Rakowski. Ponad rok później urzędowa gazeta z Kwidzyna wydrukowała dla niego pochwałę. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) Najpewniej chodziło o Franciszka Rekowskiego, który miał wtedy w Przechlewie 550 mórg. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![Urzędowa pochwała](assets/uratowany1846.webp)
+
+Rejencja w Kwidzynie chwali właściciela von Rakowskiego za uratowanie dziewięcioletniego chłopca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
+
+### Apteka i poczta
+
+W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+
+### Sołectwo pod młotkiem
+
+Na 23 stycznia 1868 roku sąd wyznaczył licytację wolnego sołectwa Wilhelma Trabandta. Wyceniono je na 6253 talary. Dwóch wierzycieli sąd nie umiał odnaleźć i wzywał ich przez gazetę. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
+
+### Ponad tysiąc osób
+
+1 grudnia 1871 roku we wsi królewskiej mieszkało 1112 osób w 117 domach. Dobra szlacheckie liczono osobno, było w nich 158 osób. Wśród mieszkańców wsi było 638 katolików, 421 ewangelików i 53 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+## 1871–1918 · „Jakoby małe miasteczko”
+
+### Potrzebny lekarz
+
+W 1876 roku towarzystwo rolnicze poprosiło parlament w Berlinie o telegraf dla Przechlewa. [31](https://www.digitale-sammlungen.de/de/view/bsb11327903?page=1014) Rok później wieś szukała lekarza przez berlińską gazetę medyczną. Obiecywała, że praktyka będzie się opłacać. Zgłoszenia zbierał aptekarz Boie. [32](https://www.digitale-sammlungen.de/de/view/bsb11350470?page=680)
+
+W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden po drugim i wieś szukała następnego. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
+
+### Rozbite zebranie
+
+29 listopada 1890 roku ksiądz Welnitz zwołał w gospodzie Knutha zebranie wyborców liberalnych. Przyszedł też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, a z nim gromada konserwatystów. „Chcę zobaczyć, kto nam zabroni wejść”, powiedział. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
+
+Ksiądz powołał się na urzędowe potwierdzenie zgłoszenia. „Mam to tutaj czarno na białym”, odpowiedział i kazał obcym wyjść. Nikt się nie ruszył. Poprosił więc landrata o pomoc. „Rozwiązuję zebranie”, usłyszał. Gdy ktoś powtórzył to głośno, landrat zaprzeczył: „Nie rozwiązałem”. Tak opisali to ci, którzy złożyli protest. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Landrat mówił potem, że wcale nie zamierzał rozbijać zebrania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+
+![Protest w parlamencie](assets/zebranie1890.webp)
+
+Opis rozbitego zebrania w drukach Reichstagu, z cytatami landrata i księdza. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
+
+Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod przysięgą. Salę dał za darmo. Wziął jednak dziesięć marek, bo usłyszał, że zapłaci partia. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) Wybór konserwatysty uznano za ważny jeszcze przed tymi zeznaniami. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_068_245511) [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+
+### Wódka tak, chleb nie
+
+W lipcu 1892 roku pierwszy raz obowiązywał zakaz handlu w niedzielę po południu. W majątkach pod Przechlewem robotnicy dostawali pieniądze właśnie w niedzielę. Po południu szli do wsi na zakupy. Tym razem kobiety usłyszały, że wódkę można sprzedać, a chleba nie. Głośno okazały niezadowolenie. „Musiały wrócić bez chleba”, pisała gazeta. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
+
+### Dwaj tracze
+
+W czerwcu 1893 roku do Przechlewa przyszła wiadomość z lasu. Lietz i Rehwinkel cięli tam deski i spali razem w jednej chacie. Spłonęli w niej obaj. Gazeta powtarzała podejrzenie, że ktoś zabił drzwi gwoździami i podłożył ogień, z zazdrości o zarobek. Zostały dwie żony i dzieci. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636) Jak skończyło się śledztwo, nie wiemy.
+
+### Berlin przeciw wsi
+
+W lipcu 1895 roku gazeta opisała spór Berlina z Przechlewem. Berlin chciał zwrotu ponad tysiąca marek. Tyle wydał na dzieci tutejszego robotnika, którego gazeta nazywa D. Żona powiedziała mu kiedyś, że odchodzi. „Idź sobie, poradzę sobie i bez ciebie”, odparł. Zabrała dzieci i trafiła do Berlina. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sędziowie byli innego zdania. Słowa rzucone „w gorączce kłótni” niczego nie dowodzą. Przechlewo przegrało dwa razy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+### Anna, której nikt nie porwał
+
+W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali ich za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z Koczały. Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+![„Anno, co ty tu robisz?”](assets/anna1898.webp)
+
+Wiadomość o dziewczynie z Koczały w gazecie z Elbląga. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+### Pomoc na telegram
+
+24 września 1898 roku w Przechlewie wybuchł pożar. Do Człuchowa poszła depesza i przyjechała miejska sikawka. Spłonął budynek ze zwierzętami w majątku Kundego, zginęły dwa konie i cztery cielęta. Resztę udało się uratować. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287) Dwadzieścia dwa lata wcześniej wieś dopiero prosiła o telegraf.
+
+### Grzyb i organy
+
+Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
+
+Kościół miał gorsze szczęście. Zjadł go grzyb. W 1911 roku poświęcono nowy. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+
+![Drzwi drugiego kościoła](assets/portal2026.webp)
+
+Dawny kościół ewangelicki z 1911 roku, dziś Matki Boskiej Częstochowskiej. Zdjęcie: Tournasol7, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+
+Katolicy około 1900 roku powiększyli swój. Do starej nawy dobudowali ceglaną część. [2](https://de.wikipedia.org/wiki/Przechlewo) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) W 1901 roku przyjechały tu organy z Frankfurtu nad Odrą, z warsztatu Wilhelma Sauera. Miały dziesięć głosów. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+
+![Dwa kościoły w jednym](assets/anna2007.webp)
+
+Z przodu ceglana część z końca XIX wieku, za nią stara nawa z wieżą. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [78](https://commons.wikimedia.org/wiki/File:Przechlewo_-_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny.jpg)
+
+![Dziesięć głosów dla Przechlewa](assets/organy1901.webp)
+
+Kościół katolicki na liście organów z warsztatu Wilhelma Sauera. Zestawiliśmy trzy fragmenty jednej strony. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+
+### Jabłka, orzechy i pierniki
+
+Na przełomie wieków w Przechlewie mieszkało tylko pięć rodzin żydowskich. Tutejszy nauczyciel był Żydem. Wystawił z uczniami sztukę i zebrał po domach datki dla ubogich chrześcijan. Ponad osiemdziesiąt osób dostało ubrania, jabłka, orzechy i pierniki. „Dla Przechlewa było to coś zupełnie nowego”, napisał. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
+
+Rok później chciał to powtórzyć. Rodzice nie żałowali pieniędzy na kostiumy dla dzieci. Pastor Borowski poskarżył się na niego inspektorowi szkolnemu. Inspektor pozwolił jednak grać i dla ubogich znowu została „ładna sumka”. List nauczyciela wydrukowano w styczniu 1900 roku, bez nazwiska. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
+
+![List nauczyciela](assets/nauczyciel1900.webp)
+
+Żydowski nauczyciel z Przechlewa opisuje przedstawienie dla ubogich chrześcijan. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
+
+### Wybite szyby
+
+W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Jego ojciec był w Przechlewie przedsiębiorcą budowlanym. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195) Antysemici rozpuścili stare kłamstwo, że Żydzi zabijają z powodów religijnych. Sprawcy nigdy nie znaleziono. [55](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
+
+W Przechlewie tłum wybił okna i drzwi żydowskich kupców. Naczelnik gminy Hinz kilka razy telegrafował po pomoc. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) Urzędowy komunikat uznał część doniesień za przesadzone, ale zajścia potwierdził. Do Przechlewa przysłano dodatkowych żandarmów. [54](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) Pastor Borowski napisał do gazety, że prośby Żydów o wojsko są „po prostu śmieszne”, a krzyczą tylko wyrostki, w gruncie rzeczy nieszkodliwi. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195)
+
+Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
+
+### Dworzec
+
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+### Miasteczko bez praw miejskich
+
+„Przechlewo czyni wrażenie wsi bardzo porządnej, jakoby małego miasteczka”, napisał w 1909 roku historyk Konstanty Kościński. Wyliczył aptekę, lekarza, inspektora szkolnego i dobre drogi. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Już w 1897 roku A. Utke ogłaszał w gazecie sprzedaż domu ze starą farbiarnią „w większym miasteczku targowym”. [46](https://www.digitale-sammlungen.de/de/view/bsb11796270?page=510)
+
+![201 domów](assets/spis1910.webp)
+
+Przechlewo ma w tej tabeli numer 66. Nagłówek i wiersze zestawiliśmy z jednej strony. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+## 1918–1945 · Dwie szkoły, dwa kościoły
+
+### Dwie szkoły
+
+W 1927 roku do szkoły katolickiej chodziło 199 dzieci, do ewangelickiej 98. W obu uczyło w sumie dziewięć osób. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+### Wieś na dwóch mapach
+
+Na mapie z 1935 roku Przechlewo ma dworzec, cegielnię, dwa tartaki, boisko i dwór. Na polach stoją rozrzucone zagrody. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) W 1942 roku można było zadzwonić do apteki, dwóch hoteli, piekarni, dentysty, weterynarza i położnej. [63](https://archive.org/details/rtb-1-aach-berlichingen) Położna nazywała się Ballermann, tak jak dzierżawca z 1713 roku. Czy byli rodziną, nie wiemy.
+
+![Wieś przecięta brzegiem arkusza](assets/mapa1935.webp)
+
+Złożyliśmy dwie mapy, bo ich granica biegła przez środek wsi. Bf. to dworzec, Zgl. cegielnia, S.W. tartak, Gut dwór. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Poseł z majątku
+
+W majątku Adlig Prechlau gospodarował od 1927 roku Ernst Keller. W 1930 roku wstąpił do partii Hitlera i do jej bojówek, SA. W 1936 roku był już posłem i powiatowym przywódcą chłopów. [62](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203)
+
+### Dwie rodziny
+
+Powojenna niemiecka książka o powiecie wspomina ostatnie żydowskie rodziny z Przechlewa, Todtenkopfów i Lewinów. Zostały tu „do gorzkiego końca”. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Nic więcej nie napisano. Co się z nimi stało, nie wiemy.
+
+### Luty 1945
+
+19 stycznia 1945 roku ogłoszono wyjazd. Z 1675 osób ruszyło tylko 425. [1](https://pl.wikipedia.org/wiki/Przechlewo) Ksiądz Feliks Grzeszkiewicz odradzał ludziom ucieczkę. W czasie wojny pomagał przymusowym robotnikom. Był tu proboszczem od 1920 do 1958 roku, najpierw za Niemiec, potem za Polski. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+25 lutego na wieś spadły bomby. Uciekło wtedy około 1150 osób, zostało około stu. [1](https://pl.wikipedia.org/wiki/Przechlewo) Trzy dni później Przechlewo zajęła radziecka 70. Armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Z tych, którzy zostali, wielu nie przeżyło. Opracowanie wymienia zabójstwa, samobójstwa i wywózki. Pozostałych wysiedlono do Niemiec. [1](https://pl.wikipedia.org/wiki/Przechlewo)
+
+## Od 1945 · Koń Maks i wóz z jeziora
+
+### Jedna krowa na trzy rodziny
+
+Pierwsi osadnicy przyszli w marcu 1945 roku, zaraz po froncie. W kwietniu działała już poczta i odbył się pierwszy ślub. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Małżeństwo Kosików jechało tu z Kozienickiego w maju, prawie dwa tygodnie w bydlęcym wagonie. Domu szukali tydzień. Był tak zniszczony, że chcieli wracać. „Jedną krowę dzieliliśmy z dwoma sąsiadami”, opowiadali. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+Rok później przyjechała rodzina Michałowskich z Trok. Pociąg miał około pięćdziesięciu wagonów i jechał ponad miesiąc. „Ktoś umarł, ktoś się urodził”, wspominał Stanisław, który miał wtedy dziesięć lat. Przywieźli konia Maksa i beczkę spirytusu. Za spirytus ojciec dostawał od Rosjan maszyny rolnicze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) We wrześniu 1947 roku mieszkało we wsi 217 rodzin polskich i 28 ukraińskich. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+### Szkoła Gospodarka
+
+10 września 1945 roku otwarto polską szkołę. Założył ją Franciszek Gospodarek z Konarzyn. Uczyli we czworo, on, jego żona Janina, Janina Radzikowska i Zofia Gulska. Pracował do 1974 roku. Potem jeszcze co roku przychodził na rozpoczęcie i zakończenie lekcji. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### „Znów gonisz do tej straży”
+
+Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ciężko ranny. Gdy Rosjanie otoczyli szpital, lekarz poradził oficerom, żeby udawali podoficerów. On posłuchał. Oficerów, którzy się przyznali, zabrano. Zginęli w Katyniu, opowiadał po latach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+
+Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo podejrzewało, że był oficerem. „Bałem się aresztowania, a jednocześnie chciałem coś zrobić dla Przechlewa”. W 1951 roku objął podupadłą straż pożarną. Z 36 ochotnikami zbudował remizę. „A ty znów gonisz do tej straży. Nigdy cię nie ma w domu”, powtarzała żona Weronika. W 2002 roku skończył 90 lat. Grał na skrzypcach, malował i hodował pszczoły. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+
+### Piętnaście tysięcy gości
+
+15 września 1968 roku w Przechlewie odbyły się dożynki całego województwa. Przyjechało około 15 tysięcy ludzi. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Chleb upiekła żona Antoniego Wróbla, jednego z najlepszych rolników we wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
+
+Za miedzą gospodarował Wojciech Gasiński. „U nas teraz dobrze, niech się ta ichniejsza Ameryka schowa”, mówił dziennikarzowi. Dwaj przechlewianie spróbowali tam żyć i szybko wrócili. Martwiło go jedno. Miał czterech synów i żaden nie chciał gospodarstwa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
+
+Wieś się wtedy stroiła. Już w 1965 roku reporter widział płoty malowane w „pikasy” i ponad 30 hektarów truskawek przy drodze. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
+
+### Kaktus na dłoni
+
+Od decyzji o nowym stadionie minęło dziesięć lat. Budowano go w czynie społecznym. Pracami kierował emeryt Eugeniusz Matuła. „Jak wam się uda, to mi kaktus…”, zaczął ktoś ze wsi. W lipcu 1985 roku gazeta napisała, że stadion jest prawie gotowy, a kaktusy na dłoni nie rosną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) We wrześniu 1988 roku otwarto też nową szkołę. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
+### Zamiast żywych świń
+
+W 1989 roku tutejszy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) budował własny zakład mięsny. Co roku sprzedawał 4200 ton świń i bydła, a chciał sprzedawać gotowe wędliny. „Będą jednymi z najnowocześniejszych w Polsce”, mówił o nowych zakładach dyrektor Krzysztof Jałtuszewski. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923)
+
+### Ostatni pociąg
+
+Pociągi osobowe przestały jeździć na początku lat dziewięćdziesiątych. [1](https://pl.wikipedia.org/wiki/Przechlewo) Dworzec stoi. Między płytami peronu rośnie trawa. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
+
+![Dworzec bez pasażerów](assets/stacja2025.webp)
+
+Tory, zarośnięty peron i budynek stacji. Zdjęcie: Arbvter, CC0, Wikimedia Commons. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
+
+### Wiersze w bibliotece
+
+We wrześniu 2003 roku studentka pierwszego roku szkoły aktorskiej recytowała w gminnej bibliotece Gałczyńskiego. Nazywała się Marta Żmuda Trzebiatowska. Rodzice chcieli, żeby została prawniczką albo ekonomistką. „To były dziecięce marzenia”, śmiała się jej mama Ewa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583) Dziś jest znaną aktorką. [1](https://pl.wikipedia.org/wiki/Przechlewo)
+
+### Miał być samolot
+
+Mówiono, że w lutym 1945 roku do jeziora spadł niemiecki samolot transportowy Rohrbach. Podobno zahaczył wcześniej o wieżę kościoła. Latem 2004 roku szukano go cztery dni. Za poszukiwania zapłaciło muzeum z Berlina. Miejscowy historyk Wiktor Zybajło od początku nie wierzył. „Pamięć ludzka jest zawodna”, powiedział. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia i wóz drabiniasty. Jedni mówią, że wpadł z nim do wody rozpędzony żołnierz radziecki. Inni, że rodzina, która zdołała się uratować. Zaprzęg został na dnie, bo wyciąganie byłoby za drogie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+### Dziś
+
+W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [84](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**27 V 1350** — Tempelyn dostaje sześć łanów i ma płacić markę na każdą wyprawę na Litwę. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1374** — Wieś ma mleć zboże w Szczytnie. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**13 VII 1377** — Sołtys Heyne Carbow dostaje nowy przywilej. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**6 XI 1536** — Ośmiu świadków przysięga za karczmarza Zabacka. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**17 VI 1569** — Starosta zamienia się na ziemię z Dionizym Sobakiem. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1570** — Kościół, 45 łanów, dwie karczmy, młyn i tartak. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up)
+
+**1596** — Król Zygmunt III potwierdza podejrzany dokument. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1664** — Zostało trzech gburów z dwudziestu. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**VII 1696** — Zgoda na papiernię nad Brdą. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**28 VI 1707** — Andrzej Szmit bierze dwa puste gospodarstwa. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**21 III 1713** — Hanß Ballerman dzierżawi pół gospodarstwa. [23](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1720** — Staje kościół z czarnych belek i cegły. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**5 III 1785** — Sołtys Schnase ma dawać ludzi na polowania na wilki. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
+
+**1858** — Powstaje apteka. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84)
+
+**1 VIII 1860** — Poczta przenosi się tu z Konarzyn. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+
+**23 I 1868** — Wyznaczony dzień licytacji sołectwa Trabandta. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
+
+**1 XII 1871** — Spis: 1112 osób we wsi i 158 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
+
+**29 XI 1890** — Rozbite zebranie w gospodzie Knutha. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
+
+**VII 1892** — Pierwsza niedziela bez handlu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
+
+**VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
+
+**VII 1895** — Gazeta opisuje proces z Berlinem o zasiłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+**29 VI 1897** — Zapowiedziane poświęcenie kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
+
+**I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+**24 IX 1898** — Pożar w majątku Kundego. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287)
+
+**I 1900** — Gazeta drukuje list żydowskiego nauczyciela. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
+
+**wiosna 1900** — Tłum wybija okna żydowskich kupców. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223)
+
+**1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+
+**1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+**1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1911** — Poświęcenie drugiego kościoła ewangelickiego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html)
+
+**1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**28 II 1945** — Wieś zajmuje radziecka 70. Armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**10 IX 1945** — Franciszek Gospodarek otwiera polską szkołę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+**14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+
+**15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
+
+**VII 1985** — Nowy stadion jest prawie gotowy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
+
+**IX 1988** — Nowa szkoła. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
+**II 1989** — PGR buduje zakład mięsny. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923)
+
+**IX 2003** — Marta Żmuda Trzebiatowska recytuje Gałczyńskiego. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+
+**VIII 2004** — Nurkowie zamiast samolotu znajdują wóz. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Przechlewie?
+
+*Cała gmina wiejska z zagrodami na polach, bez młyna*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| przed 1867 | 1225 | Druk z 1868 roku. 1086 osób we wsi, 139 w dobrach szlacheckich. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1867 | 1239 | Spis powszechny. 1086 osób we wsi, 153 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 1270 | 130 domów. 1112 osób we wsi, 158 w dobrach. Razem 719 katolików, 496 ewangelików, 55 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 1454 | 144 domy. 766 katolików, 649 ewangelików, 39 Żydów. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 1537 | 154 domy. 874 katolików, 636 ewangelików, 27 Żydów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 1864 | 188 domów. 1070 katolików, 788 ewangelików, 6 Żydów. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 1878 | 201 domów. 1063 katolików, 804 ewangelików, 7 Żydów. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1939 | 2028 | 536 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
+| 2002 | 2765 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
+| 2021 | 2863 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
+
+### Imiona i nazwiska
+
+**Ulrich von Lichtenberg** — pan wsi w 1350 roku, potem Krzyżak
+
+**Tempelyn** — dostał sześć łanów w 1350 roku
+
+**Heyne Carbow** — sołtys w 1377 roku
+
+**Casper Zaback** — karczmarz w 1536 roku
+
+**Andres Orban** — sołtys i świadek w 1536 roku
+
+**Dionizy Sobak** — zamienił ziemię ze starostą w 1569 roku
+
+**Michał Szmitt i Ewa Kamyczkówna** — młynarze, 1696 rok
+
+**Piotr Stolpman i Andrzej Szmit** — gospodarze w XVII i na początku XVIII wieku
+
+**Hanß Ballerman** — dzierżawca w 1713 roku
+
+**Jakub Schnase** — sołtys w 1785 roku
+
+**R. Boie** — aptekarz od 1858 roku
+
+**Wilhelm Trabandt** — właściciel wolnego sołectwa w 1867 roku
+
+**Welnitz** — ksiądz, zwołał zebranie w 1890 roku
+
+**Knuth** — gospodarz sali z 1890 roku
+
+**Anna Mix** — służąca z Koczały, 1898 rok
+
+**Selo** — kupiec, w 1900 roku sądzony za obrazę żandarma
+
+**Feliks Grzeszkiewicz** — proboszcz w latach 1920–1958
+
+**Franciszek Gospodarek** — założyciel polskiej szkoły, 1913–2000
+
+**Józef Baranowski** — komendant straży pożarnej, urodzony w 1912 roku
+
+**Antoni Wróbel i Wojciech Gasiński** — rolnicy, 1968 rok
+
+**Eugeniusz Matuła** — kierował budową stadionu
+
+**Marta Żmuda Trzebiatowska** — aktorka
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Prechlau, Kreis Schlochau*. Uważaj na dwie inne miejscowości, Prechlauermühle, dzisiejsze Przechlewko, i Neu Prechlau. W starych papierach wieś nazywa się Prechlow, Przechilewo albo Przechlew. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [24](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Urząd stanu cywilnego był na miejscu. Na miejscu były też obie parafie, katolicka i ewangelicka. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicka powstała dopiero w 1892 roku. W 1885 roku ewangelicy należeli jeszcze do parafii w Sąpolnie, po niemiecku Sampohl. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [85](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia z dożynek w 1968 roku, z budowy stadionu i remizy. Pamiątki po szkole i nauczycielu Gospodarku. Listy i wspomnienia rodzin z Kozienickiego, z Trok i z akcji „Wisła”. I każdą wiadomość o rodzinach Todtenkopf i Lewin.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Przechlewem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Przechlewo (Prechlau)
+
+Wieś nad jeziorem, z dworcem po wschodniej stronie. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Przechlewko (Prechlauermühl)
+
+W 1664 roku młyn trzymała tu wdowa po Piotrze Langim. [20](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Dąbrowa (Damerau)
+
+Spod Dąbrowy pochodzi kamienna siekierka z izby pamięci. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645)
+
+### Sąpolno (Sampohl)
+
+Przed 1892 rokiem ewangelicy z Przechlewa należeli do tutejszej parafii. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+### Nowa Wieś (Neuguth)
+
+Następna stacja na linii otwartej w 1902 roku. [58](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+### Pakotulsko (Pagdanzig)
+
+W tutejszym jeziorze sołtysowi z 1377 roku nie wolno było łowić. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Szczytno (Ziethen)
+
+Stąd pochodzi dzwon z 1500 roku. Tu wieś miała mleć zboże. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Zawada (Zawadda)
+
+Najpewniej stąd przyszedł jeden ze świadków karczmarza w 1536 roku. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Lisewo (Lissau)
+
+Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: „Coś postanowiliśmy”. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
+
+### Ramken-See (Ramken-See)
+
+Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer po Przechlewie z mapy
+
+Mapa z 1935 roku. Zaczynamy przy dworcu, idziemy do środka wsi i nad jezioro, a kończymy na cmentarzu za północnym końcem ulicy.
+
+### Dworzec (Bahnhof)
+
+Miejsce wybrano w 1898 roku, pociągi ruszyły w 1902 roku. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+### Boisko (Sportplatz)
+
+Było tu na długo przed stadionem z lat osiemdziesiątych. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Dwór (Gut)
+
+Majątek tuż za kościołem ewangelickim. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Kościół Matki Boskiej Częstochowskiej (Evangelische Kirche)
+
+Pierwszy zjadł grzyb, ten poświęcono w 1911 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html)
+
+### Plac na rozstaju (Dorfplatz)
+
+Schodzą się tu główne ulice wsi. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+### Kościół św. Anny (Katholische Kirche)
+
+Belki z 1720 roku, organy z 1901 roku. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+
+### Jezioro (Dorf-See)
+
+W 1845 roku uratowano tu najpewniej chłopca, w 2004 roku szukano samolotu. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+### Tartaki (Sägewerke)
+
+Skrót S.W. stoi na mapie dwa razy. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Tartak młynarza Butzkiego spłonął w lipcu 1901 roku. [57](https://www.digitale-sammlungen.de/de/view/bsb12069481?page=854)
+
+### Cmentarz (Friedhof)
+
+Leży przy drodze na północ. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+
+## Prechlau im Kreis Schlochau
+
+Przechlewo, bis 1945 Prechlau, erscheint in einer Urkunde vom 27. Mai 1350. Ulrich von Lichtenberg, Herr des Dorfes, verlieh Tempelyn sechs Hufen gegen „eyne marg“ zu jeder Litauerreise. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1377 erneuerte der Komtur die Handfeste des Schulzen Heyne Carbow. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+1664 waren von zwanzig Bauern nur drei übrig. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Die Fachwerkkirche stammt von 1720. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) 1858 kam die Apotheke, 1860 die Post, 1902 die Bahn. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223) [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+Einwohner: 1270 im Jahr 1871 (Dorf und Gut), 1454 im Jahr 1885, 1537 im Jahr 1895, 1878 im Jahr 1910, 2028 im Jahr 1939. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+Zur Familienforschung: Standesamt, evangelische und katholische Pfarrei Prechlau. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Prechlauermühle und Neu Prechlau sind andere Orte.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Przechlewo, Wikipedia](https://pl.wikipedia.org/wiki/Przechlewo) · PL  
+   Współrzędne za Państwowym Rejestrem Nazw Geograficznych (nr 110550), liczba mieszkańców, wydarzenia z 1945 i 1946 r. (za M. Kłoskowskim, 1975), zabytki. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Przechlewo, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Przechlewo) · DE  
+   Pastorzy ewangeliccy 1889–1945, budowa transeptu kościoła 1898–1901, kolej, osoby związane ze wsią. — Opracowanie wtórne · odczyt XII 2026
+
+3. [Atlas dziedzictwa poewangelickiego, hasło „Przechlewo”](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) · PL  
+   Kataster z 1773 r., parafia ewangelicka, kościoły z 1897 i 1911 r., dzwon, spisy ludności. — Opracowanie wtórne · odczyt XII 2026
+
+4. [Prechlau, strona o gminach powiatu Schlochau, za książką M. Vollacka (1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
+   Gospodarstwa i ludność w 1939 r., ostatnie rodziny żydowskie; Prechlauermühl opisany osobno. — Opracowanie wtórne · odczyt XII 2026
+
+5. [K. Kościński, Parafia przechlewska, Roczniki Towarzystwa Naukowego w Toruniu 16, 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
+   S. 66–72 (obrazy 72–78): nazwa, trzy części wsi, właściciele, młyn, kościół, proboszczowie, pieczęć, wygląd wsi. — Odczyt ze skanu · XII 2026
+
+6. [W. Łęga, Kultura Pomorza we wczesnem średniowieczu, Roczniki TNT 36, 1930](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) · PL  
+   S. 348 i 440 (nr 346): „Przechlewy (Prechlau). Grodz, niewiadomego typu”, za sprawozdaniem Muzeum Gdańskiego z 1896 r. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1:150 000: Prechlau nad jeziorem, drogi rozchodzące się promieniście. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
+
+8. [Meßtischblatt 1:25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
+   Arkusz nosi nazwę wsi: jezioro „Dorf-See”, dworzec, cegielnia, cmentarz, zagrody „zu Prechlau”. Egzemplarz University of California, Berkeley, w serwisie Mapster. — Odczyt ze skanu · XII 2026
+
+9. [Meßtischblatt 1:25 000, arkusz 2269 Förstenau, pomiar 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+   Południowa część wsi przy górnej ramce: dwór („Gut”), dwa tartaki („S.W.”), boisko, jezioro „Ramken-See”. — Odczyt ze skanu · XII 2026
+
+10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 30](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 44–45 (obrazy 66–67): Ulrich von Lichtenberg, pan wsi, daje Tempelynowi sześć łanów, 27 V 1350. — Odczyt ze skanu · XII 2026
+
+11. [P. Panske, Handfesten der Komturei Schlochau, 1921, przywilej na młyn w Szczytnie (Ziethen)](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   1374 r.: komtur obiecuje, że wieś Prechlow będzie mleć tylko w tym młynie. — Tekst rozpoznany maszynowo · XII 2026
+
+12. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 117](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 131–132 (obrazy 153–154): odnowienie przywileju sołtysa Heynego Carbowa, 13 VII 1377. — Odczyt ze skanu · XII 2026
+
+13. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 191](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 201–202 (obrazy 223–224): „Außer der Reihe, weil verdächtig”, przywilej na 13 łanów z datą 10 XI 1356 i zastrzeżenia wydawcy. — Odczyt ze skanu · XII 2026
+
+14. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 17–18 (obrazy 39–40): rada Chojnic poświadcza zeznania w sprawie karczmy Caspra Zabacka w Przechlewie, 6 XI 1536. — Odczyt ze skanu · XII 2026
+
+15. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 23 (obraz 45): Zygmunt I zatwierdza świadectwo rady Chojnic dla karczmarza z Przechlewa, Kraków 1545. — Odczyt ze skanu · XII 2026
+
+16. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 30–31 (obrazy 52–53): starosta Latalski zamienia się na ziemię z Dionizym Sobakiem z Przechlewa, 17 VI 1569. — Odczyt ze skanu · XII 2026
+
+17. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 34](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 47–48 (obrazy 69–70): potwierdzenie Zygmunta III z 1596 r. i uwagi wydawcy o łanach szlacheckich. — Odczyt ze skanu · XII 2026
+
+18. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up) · ŁAC  
+   S. 221–222 (n240–n241), „Prechalaw”: 45 łanów, dwie karczmy, młyn, tartak, czterech drobnych szlachciców. — Odczyt ze skanu · XII 2026
+
+19. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 162–163 (obrazy 180–181): wieś, puste gburstwa, lemani, folwark przechlewski i jego zbiory z 1663 r. — Odczyt ze skanu · XII 2026
+
+20. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, Toruń 1938, młyn przechlewski](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 174 (obraz 192): młyn wdowy po Piotrze Langim. — Odczyt ze skanu · XII 2026
+
+21. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 143](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 162–163 (obrazy 184–185): Karol Stanisław Radziwiłł daje młynarzowi przechlewskiemu Szmitowi miejsce na papiernię, lipiec 1696. — Odczyt ze skanu · XII 2026
+
+22. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 150](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 170–171 (obrazy 192–193): Radziwiłł daje Andrzejowi Szmitowi dwa puste gburstwa w Przechlewie, 28 VI 1707. — Odczyt ze skanu · XII 2026
+
+23. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 159](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 181 (obraz 203): umowa Hansa Ballermana na pół pustego gospodarstwa, 21 III 1713. — Odczyt ze skanu · XII 2026
+
+24. [Inwentarz starostwa człuchowskiego z 1748 r.](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   S. 218 (obraz 228): lemani w Przechlewie, 73 włóki. S. 233 (obraz 243): arenda karczmy i pogłówne. — Odczyt ze skanu · XII 2026
+
+25. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) · DE  
+   Pochwała dla właściciela v. Rakowskiego za uratowanie syna krawca Zimmerlinga, 23 X 1846. — Odczyt ze skanu · XII 2026
+
+26. [Archiv der deutschen Medicinalgesetzgebung und öffentlichen Gesundheitspflege, 1858](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) · DE  
+   Koncesja na aptekę w Przechlewie dla R. Boiego. — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1860](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223) · DE  
+   Ekspedycja pocztowa w Przechlewie od 1 VIII 1860, zamiast w Konarzynach. — Odczyt ze skanu · XII 2026
+
+28. [Königlich Preußischer Staats-Anzeiger, 1867](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61) · DE  
+   Licytacja wolnego sołectwa Wilhelma Trabandta, 23 I 1868. — Odczyt ze skanu · XII 2026
+
+29. [Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) · DE  
+   S. 142–143, nr 249–251: dobra, wieś królewska i osobno Prechlauermühl; morgi, budynki, mieszkańcy, wyznania. — Odczyt ze skanu · XII 2026
+
+30. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 72: wieś, 1112 osób, 117 domów, 666 urodzonych na miejscu, w 1867 r. 1086 osób. S. 488–489, nr 158: dobra, 158 osób, w 1867 r. 153. — Odczyt ze skanu · XII 2026
+
+31. [Stenographische Berichte über die Verhandlungen des Reichstags, spis petycji, 1876](https://www.digitale-sammlungen.de/de/view/bsb11327903?page=1014) · DE  
+   Nr 31, petycja II 1495: towarzystwo rolnicze w Przechlewie prosi o stację telegrafu. — Odczyt ze skanu · XII 2026
+
+32. [Berliner klinische Wochenschrift, 1877, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb11350470?page=680) · DE  
+   Przechlewo szuka lekarza; podpisani m.in. aptekarz Boie i właściciele ziemscy. — Odczyt ze skanu · XII 2026
+
+33. [Berliner klinische Wochenschrift, 1883, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941) · DE  
+   Dwaj lekarze zmarli krótko po sobie, wieś szuka następnego. — Odczyt ze skanu · XII 2026
+
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161, nr 64: 1454 osoby, 144 domy, wyznania, parafie. — Odczyt ze skanu · XII 2026
+
+35. [Stenographische Berichte über die Verhandlungen des Reichstags, Anlagen, nr 374, 14 III 1891](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) · DE  
+   Protest wyborczy: rozbite zebranie w gospodzie Knutha w Przechlewie, 29 XI 1890. Początek na obrazie 703. — Odczyt ze skanu · XII 2026
+
+36. [Der Gesellige, Grudziądz, nr 68, 21 III 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_068_245511) · DE  
+   Komisja Reichstagu uznaje wybór v. Helldorffa za ważny mimo rozbicia zebrania w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Stenographische Berichte über die Verhandlungen des Reichstags, Anlagen, nr 84, zeznania świadków z 22 II 1892](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) · DE  
+   Obrazy 82–92: ks. Welnitz, Fritz, Knuth i inni pod przysięgą o zebraniu w Przechlewie. Obejrzano obraz 86, resztę z tekstu maszynowego. — Odczyt ze skanu · XII 2026
+
+38. [Der Gesellige. Graudenzer Zeitung, nr 159, 10 VII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902) · DE  
+   Pierwsza niedziela z zakazem handlu w Przechlewie: kobiety bez chleba. — Odczyt ze skanu · XII 2026
+
+39. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1892, s. 7](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) · DE  
+   Dokument z 8 XII 1891 i 2 I 1892 o utworzeniu ewangelickiego urzędu parafialnego w Przechlewie i zniesieniu gminy w Pagdanzig. — Odczyt ze skanu · XII 2026
+
+40. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159, nr 64: 1537 osób, 154 domy, wyznania. — Odczyt ze skanu · XII 2026
+
+41. [Thorner Presse, nr 137, VI 1893](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636) · DE  
+   Wiadomość z Przechlewa z 9 VI 1893: dwaj tracze spłonęli w leśnej chacie pod Schulzenwalde. — Odczyt ze skanu · XII 2026
+
+42. [Der Gesellige, Grudziądz, nr 153, 3 VII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416) · DE  
+   Spór Berlina z Przechlewem o ponad 1000 marek zasiłku dla dzieci robotnika D. Strona 2, druga kolumna. — Odczyt ze skanu · XII 2026
+
+43. [Der Gesellige. Graudenzer Zeitung, nr 256, XI 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) · DE  
+   Wiadomość z Przechlewa z 30 X 1898: miejsce dworca i pierwszy jubileusz małżeński w nowym kościele. — Odczyt ze skanu · XII 2026
+
+44. [Der Gesellige. Graudenzer Zeitung, nr 96, 26 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195) · DE  
+   Sprostowanie o synagodze (w Przechlewie jej nie było) i list pastora Borowskiego. Gazeta powtarza też oszczercze podejrzenia wobec Żydów. — Odczyt ze skanu · XII 2026
+
+45. [Der Gesellige. Graudenzer Zeitung, nr 143, 22 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) · DE  
+   Zapowiedź poświęcenia kościoła ewangelickiego w Przechlewie na 29 VI 1897. — Odczyt ze skanu · XII 2026
+
+46. [Deutsche Färber-Zeitung, 1897, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb11796270?page=510) · DE  
+   A. Utke sprzedaje farbiarnię działającą od 50 lat w „większym miasteczku targowym”. — Odczyt ze skanu · XII 2026
+
+47. [Altpreußische Zeitung. Elbinger Tageblatt, nr 43, 20 II 1898](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677) · DE  
+   Strona 7 pliku, trzecia kolumna: dziewczyna, która podała się w Przechlewie za porwaną przez Cyganów. — Odczyt ze skanu · XII 2026
+
+48. [Der Gesellige. Graudenzer Zeitung, nr 226, 27 IX 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287) · DE  
+   Pożar stajni Kundego w Przechlewie 24 IX 1898; pomoc z Człuchowa wezwano telegramem. — Odczyt ze skanu · XII 2026
+
+49. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1899](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) · DE  
+   Dziewięcioosobowa rodzina pastora w Przechlewie w wilgotnej chacie. — Odczyt ze skanu · XII 2026
+
+50. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1900, s. 89](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91) · DE  
+   Nieznany czytelnik „Märkischer Bote” daje 1000 marek i pożycza 13 000 na plebanię w Przechlewie. — Odczyt ze skanu · XII 2026
+
+51. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, I 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19) · DE  
+   List żydowskiego nauczyciela z Przechlewa o przedstawieniu dla ubogich. — Odczyt ze skanu · XII 2026
+
+52. [Oberbayrischer Gebirgsbote, 1900](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) · DE  
+   Wybite okna i drzwi żydowskich kupców, telegramy naczelnika Hinza o pomoc. — Odczyt ze skanu · XII 2026
+
+53. [Der Gesellige. Graudenzer Zeitung, nr 240, 13 X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918) · DE  
+   Proces żydowskiego kupca Selo z Przechlewa o obrazę żandarma. — Odczyt ze skanu · XII 2026
+
+54. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) · DE  
+   Komunikat urzędowy: żandarmi z zewnątrz w Baldenburgu, Przechlewie i Vandsburgu. — Odczyt ze skanu · XII 2026
+
+55. [Konitzer Mordaffäre, niemiecka Wikipedia (za Ch. Nonnem i H. W. Smithem, 2002)](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
+   Śmierć Ernsta Wintera, fałszywe oskarżenie, orzeczenia lekarzy, zamieszki. — Opracowanie wtórne · odczyt XII 2026
+
+56. [Zeitschrift für Instrumentenbau, 1900/01, s. 451](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455) · DE  
+   Spis organów ustawionych w 1901 r. przez warsztat W. Sauera z Frankfurtu nad Odrą: „Prechlau, kath. Kirche”, 10 głosów. — Odczyt ze skanu · XII 2026
+
+57. [Wallmann’s Versicherungs-Zeitschrift 35, 1900/01](https://www.digitale-sammlungen.de/de/view/bsb12069481?page=854) · DE  
+   Pożar tartaku parowego młynarza Butzkiego, 24 VII 1901. — Odczyt ze skanu · XII 2026
+
+58. [Zentralblatt der Bauverwaltung, dodatek „Anzeiger”, 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1762) · DE  
+   Przetarg na budynki stacji Sampohl, Prechlau i Neuguth, oferty do 5 XI 1901. — Odczyt ze skanu · XII 2026
+
+59. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   S. 112–113, nr 66: 1864 osoby, 188 domów, wyznania i język. — Odczyt ze skanu · XII 2026
+
+60. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   S. 54–55, nr 66 (n63–n64): 1878 osób, 201 domów, parafie i urząd stanu cywilnego. Nr 67: Prechlauermühle, 263 osoby. — Odczyt ze skanu · XII 2026
+
+61. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) · DE  
+   S. 76, nr 309–310: szkoła katolicka 199 dzieci, ewangelicka 98. — Odczyt ze skanu · XII 2026
+
+62. [Der Deutsche Reichstag, Wahlperiode nach dem 30. Januar 1933, podręcznik, 1936](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203) · DE  
+   Biogram: Ernst Keller, dowódca SA i poseł, gospodarstwo Adlig Prechlau. — Odczyt ze skanu · XII 2026
+
+63. [Reichs-Telefonbuch 1942, t. IV (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
+   Tom czwarty jest w tym samym zbiorze (plik RTB_4_Karbow-Quittainen). Centrala „Prechlau (Pommern)”. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Głos Koszaliński, 29 VII 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883) · PL  
+   Reportaż: płoty malowane „w pikasy”, truskawki, chłopska organizacja partyjna. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Głos Koszaliński, 14–15 IX 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699) · PL  
+   „Pracowici z Przechlewa”: wieś przed wojewódzkimi dożynkami, rolnik Antoni Wróbel i jego synowie. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Głos Koszaliński, 16–17 IX 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) · PL  
+   Relacja z dożynek: nowy wodociąg, zabawa do nocy. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Głos Pomorza nr 165, VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) · PL  
+   Stadion budowany w czynie społecznym, „Przechlewo stoi sportem”. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Głos Pomorza nr 45, 22 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923) · PL  
+   Gospodarstwo państwowe w Przechlewie buduje własny zakład mięsny. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Dziennik Człuchowski, 29 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
+   Wspomnienie o Franciszku Gospodarku, założycielu polskiej szkoły. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Dziennik Człuchowski, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+   Wspomnienia osadników, kalendarium lat 1945–1949, referaty o walkach w lutym 1945 r. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Dziennik Człuchowski, 26 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406) · PL  
+   Józef Baranowski (ur. 1912), komendant straży pożarnej w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Dziennik Człuchowski, 19 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583) · PL  
+   „Postać tygodnia”: Marta Żmuda Trzebiatowska, studentka pierwszego roku, recytuje w bibliotece w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Dziennik Człuchowski nr 32, 6 VIII 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243) · PL  
+   „Wóz zamiast…”: poszukiwania samolotu w Jeziorze Przechlewskim. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Dziennik Człuchowski, 8 XII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) · PL  
+   Izba pamięci w szkole: kamienna siekierka, dzwon z 1912 r. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Dziennik Człuchowski, 12 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+   Dwudziestolecie nowej szkoły, otwartej we wrześniu 1988 r. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Dziennik Człuchowski, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
+   Historia parafii św. Anny za książką M. Wikaryjczaka (1994); dzwon z 1500 r., proboszcz Grzeszkiewicz. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Kościół św. Anny w Przechlewie, fot. Gdaniec, 20 VII 2007](https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg) · PL  
+   Wikimedia Commons, CC BY-SA 3.0: część z muru pruskiego i drewniana wieża. — Sprawdzono ze źródłem · XII 2026
+
+78. [Kościół św. Anny w Przechlewie, fot. Gdaniec, 20 VII 2007](https://commons.wikimedia.org/wiki/File:Przechlewo_-_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny.jpg) · PL  
+   Wikimedia Commons, CC BY-SA 3.0: ceglany transept i stara nawa. — Sprawdzono ze źródłem · XII 2026
+
+79. [Portal kościoła Matki Boskiej Częstochowskiej w Przechlewie, fot. Tournasol7, 16 IX 2026](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg) · PL  
+   Wikimedia Commons, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+80. [Stacja kolejowa Przechlewo, fot. Arbvter, 31 V 2025](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg) · PL  
+   Wikimedia Commons, CC0. — Sprawdzono ze źródłem · XII 2026
+
+81. [P. Panske, Handfesten der Komturei Schlochau, 1921, uwaga o owsie](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 211–213: owies „vrowenhabir” tylko w trzech wsiach, w Gwieździnie, Rzeczenicy i Przechlewie, i jego znaczenie. — Tekst rozpoznany maszynowo · XII 2026
+
+82. [R. Drozd, artykuł o osadnikach z akcji „Wisła”, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   Tabela 1, s. 236–238, stan z 14 IX 1947: Przechlewo, 217 rodzin polskich i 28 ukraińskich. — Odczyt ze skanu · XII 2026
+
+83. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: Przechlewo 28 lutego, 70. armia. — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Przechlewo w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Przechlewo) · PL  
+   Ludność według spisów z 2002 i 2021 roku za Głównym Urzędem Statystycznym. — Sprawdzono ze źródłem · XII 2026
+
+85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1350–1713 znamy z wydań drukowanych, nie z oryginałów. O zajściach z 1900 roku piszemy bez broszur antysemickich, które wtedy wydano. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
