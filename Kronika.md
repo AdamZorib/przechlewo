@@ -24,7 +24,7 @@ Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku
 
 13 lipca 1377 roku na zamek przyszedł sołtys Heyne Carbow z mieszkańcami. Wieś należała teraz do zakonu, więc prosili o odnowienie [przywileju](https://adamzorib.github.io/czarne/slownik.html#przywilej). Pierwszym świadkiem był „pan Ulrich”, zapewne ten sam, który kiedyś był tu panem. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym Pakotulsku, po niemiecku Pagdanzig.
+Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym [Pakotulsku](https://adamzorib.github.io/pakotulsko/), po niemiecku Pagdanzig.
 
 Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [81](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -280,7 +280,7 @@ Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy.
 
 ### „Znów gonisz do tej straży”
 
-Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ciężko ranny. Gdy Rosjanie otoczyli szpital, lekarz poradził oficerom, żeby udawali podoficerów. On posłuchał. Oficerów, którzy się przyznali, zabrano. Zginęli w Katyniu, opowiadał po latach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ciężko ranny. Gdy Rosjanie otoczyli szpital, lekarz poradził oficerom, żeby udawali podoficerów. On posłuchał. Oficerów, którzy się przyznali, zabrano. Zginęli w Katyniu, opowiadał po latach. Jego wywieziono do pracy w lesie koło Archangielska. Wrócił po dziewięciu miesiącach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
 Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo podejrzewało, że był oficerem. „Bałem się aresztowania, a jednocześnie chciałem coś zrobić dla Przechlewa”. W 1951 roku objął podupadłą straż pożarną. Z 36 ochotnikami zbudował remizę. „A ty znów gonisz do tej straży. Nigdy cię nie ma w domu”, powtarzała żona Weronika. W 2002 roku skończył 90 lat. Grał na skrzypcach, malował i hodował pszczoły. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
@@ -537,7 +537,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
