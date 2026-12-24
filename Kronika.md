@@ -118,7 +118,7 @@ Rejencja w Kwidzynie chwali właściciela von Rakowskiego za uratowanie dziewi�
 
 ### Apteka i poczta
 
-W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z [Konarzyn](https://adamzorib.github.io/konarzyny/) pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 ### Sołectwo pod młotkiem
 
@@ -531,7 +531,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
