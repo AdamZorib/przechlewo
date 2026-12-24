@@ -30,7 +30,7 @@ Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [s
 
 ### Własnego młyna nie było
 
-W 1374 roku komtur obiecał młynarzowi ze Szczytna, że Przechlewo będzie mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+25 września 1374 roku młynarz Heinrich Kulebabi dostał młyn w Szczytnie. Płacił sześć marek rocznie. Żeby było mu łatwiej, komtur kazał Przechlewu mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie umieli powiedzieć, z jakich jest czasów. [6](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
 
@@ -527,7 +527,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
@@ -613,8 +613,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 30](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 44–45 (obrazy 66–67): Ulrich von Lichtenberg, pan wsi, daje Tempelynowi sześć łanów, 27 V 1350. — Odczyt ze skanu · XII 2026
 
-11. [P. Panske, Handfesten der Komturei Schlochau, 1921, przywilej na młyn w Szczytnie (Ziethen)](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   1374 r.: komtur obiecuje, że wieś Prechlow będzie mleć tylko w tym młynie. — Tekst rozpoznany maszynowo · XII 2026
+11. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 101](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 116: przywilej na młyn w Szczytnie (Ziethen) dla Heinricha Kulebabi, 25 IX 1374; wieś Prechlow ma mleć tylko tam, żeby młynarz łatwiej zapłacił czynsz. — Tekst rozpoznany maszynowo · XII 2026
 
 12. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 117](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 131–132 (obrazy 153–154): odnowienie przywileju sołtysa Heynego Carbowa, 13 VII 1377. — Odczyt ze skanu · XII 2026
