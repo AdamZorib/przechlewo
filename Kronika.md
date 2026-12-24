@@ -90,7 +90,7 @@ W 1713 roku, po ciężkich latach wojny, zamek nie miał środków, żeby obsa
 
 ### Kościół z 1720 roku
 
-Za proboszcza Hintza, który zmarł w 1688 roku, kościół spłonął razem z księgami. Nowy stanął w 1720 roku. Ma ściany z czarnych belek wypełnionych cegłą i drewnianą wieżę. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [77](https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg) Stoi do dziś. Dzwoni w nim dzwon z 1500 roku, który przywieziono z nieistniejącego już kościoła w Szczytnie. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+Za proboszcza Hintza, który zmarł w 1688 roku, kościół spłonął razem z księgami. Nowy stanął w 1720 roku. Ma ściany z czarnych belek wypełnionych cegłą i drewnianą wieżę. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [77](https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg) Stoi do dziś. Dzwoni w nim dzwon z 1500 roku, który przywieziono z nieistniejącego już kościoła w [Szczytnie](https://adamzorib.github.io/szczytno/#dzwony). [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
 ![Belki z 1720 roku](assets/wieza2007.webp)
 
@@ -168,7 +168,7 @@ Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sę
 
 ### Anna, której nikt nie porwał
 
-W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali ich za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali Romów za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z [Koczały](https://adamzorib.github.io/koczala/). Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
@@ -248,7 +248,7 @@ Złożyliśmy dwie mapy, bo ich granica biegła przez środek wsi. Bf. to dworze
 
 ### Poseł z majątku
 
-W majątku Adlig Prechlau gospodarował od 1927 roku Ernst Keller. W 1930 roku wstąpił do partii Hitlera i do jej bojówek, SA. W 1936 roku był już posłem i powiatowym przywódcą chłopów. [62](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203)
+W majątku Adlig Prechlau, czyli w dawnych dobrach szlacheckich Przechlewa, gospodarował od 1927 roku Ernst Keller. W 1930 roku wstąpił do partii Hitlera i do jej bojówek, SA. W 1936 roku był już posłem i powiatowym przywódcą chłopów. [62](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203)
 
 ### Dwie rodziny
 
@@ -537,7 +537,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
