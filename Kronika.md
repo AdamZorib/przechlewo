@@ -254,6 +254,10 @@ W majątku Adlig Prechlau gospodarował od 1927 roku Ernst Keller. W 1930 ro
 
 Powojenna niemiecka książka o powiecie wspomina ostatnie żydowskie rodziny z Przechlewa, Todtenkopfów i Lewinów. Zostały tu „do gorzkiego końca”. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Nic więcej nie napisano. Co się z nimi stało, nie wiemy.
 
+### Siedemdziesięciu ośmiu jeńców
+
+Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [88](http://stalag2b.free.fr/KO5caen%20063.jpg)
+
 ### Luty 1945
 
 19 stycznia 1945 roku ogłoszono wyjazd. Z 1675 osób ruszyło tylko 425. [1](https://pl.wikipedia.org/wiki/Przechlewo) Ksiądz Feliks Grzeszkiewicz odradzał ludziom ucieczkę. W czasie wojny pomagał przymusowym robotnikom. Był tu proboszczem od 1920 do 1958 roku, najpierw za Niemiec, potem za Polski. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
@@ -387,6 +391,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1911** — Poświęcenie drugiego kościoła ewangelickiego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [88](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **28 II 1945** — Wieś zajmuje radziecka 70. Armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -847,6 +853,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+88. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+   S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Prechlau 78. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
