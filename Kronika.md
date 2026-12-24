@@ -30,7 +30,7 @@ Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [s
 
 ### Własnego młyna nie było
 
-25 września 1374 roku młynarz Heinrich Kulebabi dostał młyn w Szczytnie. Płacił sześć marek rocznie. Żeby było mu łatwiej, komtur kazał Przechlewu mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+25 września 1374 roku młynarz Heinrich Kulebabe dostał młyn w Szczytnie. Płacił sześć marek rocznie. Żeby było mu łatwiej, komtur kazał Przechlewu mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie umieli powiedzieć, z jakich jest czasów. [6](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
 
