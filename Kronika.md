@@ -48,7 +48,7 @@ Powiedzieli to samo. Karczmarz od dawna robił słód, warzył piwo i sprzedawa
 
 ### Zamiana ze starostą
 
-W 1569 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski potrzebował ziemi pod nowy [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zamienił się więc z Dionizym Sobakiem. Sobak oddał dwa łany w Przechlewie i trzecią część połowu ryb w jeziorze. Dostał cztery łany w opuszczonej wsi Starzno. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1569 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Stanisław Latalski potrzebował ziemi pod nowy [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zamienił się więc z Dionizym Sobakiem. Sobak oddał dwa łany w Przechlewie i trzecią część połowu ryb w jeziorze. Dostał cztery łany w opuszczonej wsi [Starzno](https://adamzorib.github.io/starzno/). [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Rok później Przechlewo miało kościół, 45 łanów, dwie karczmy i młyn z dwoma kołami. Miało też urządzenie, które pisarz musiał opisać całym zdaniem: „młyn, w którym tnie się drewno”. Czyli tartak. Kilka łanów trzymała drobna szlachta. Jej nazwiska, Hogenwaldt, Urban i Butner, przypominają nazwiska świadków karczmarza. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up) [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -136,6 +136,10 @@ W 1876 roku towarzystwo rolnicze poprosiło parlament w Berlinie o telegraf 
 
 W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden po drugim i wieś szukała następnego. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
+### Stu czterdziestu dwóch uczniów
+
+W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
 ### Rozbite zebranie
 
 29 listopada 1890 roku ksiądz Welnitz zwołał w gospodzie Knutha zebranie wyborców liberalnych. Przyszedł też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, a z nim gromada konserwatystów. „Chcę zobaczyć, kto nam zabroni wejść”, powiedział. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
@@ -166,7 +170,7 @@ Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sę
 
 W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali ich za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
-Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z Koczały. Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z [Koczały](https://adamzorib.github.io/koczala/). Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 ![„Anno, co ty tu robisz?”](assets/anna1898.webp)
 
@@ -216,7 +220,7 @@ Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedz
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Miasteczko bez praw miejskich
 
@@ -419,8 +423,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 1537 | 154 domy. 874 katolików, 636 ewangelików, 27 Żydów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 1864 | 188 domów. 1070 katolików, 788 ewangelików, 6 Żydów. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 1878 | 201 domów. 1063 katolików, 804 ewangelików, 7 Żydów. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 2012 | Spis powszechny. Cała gmina. [85](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 2013 | Spis powszechny. Cała gmina. [85](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 2012 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 2013 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2028 | 536 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 2002 | 2765 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
 | 2021 | 2863 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
@@ -477,7 +481,7 @@ W niemieckich wykazach szukaj zestawu *Prechlau, Kreis Schlochau*. Uważaj na d
 
 Urząd stanu cywilnego był na miejscu. Na miejscu były też obie parafie, katolicka i ewangelicka. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicka powstała dopiero w 1892 roku. W 1885 roku ewangelicy należeli jeszcze do parafii w Sąpolnie, po niemiecku Sampohl. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [86](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [87](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -527,7 +531,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
@@ -835,10 +839,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 84. [Przechlewo w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Przechlewo) · PL  
    Ludność według spisów z 2002 i 2021 roku za Głównym Urzędem Statystycznym. — Sprawdzono ze źródłem · XII 2026
 
-85. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+85. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
+   S. 118, nr 26 i 27: szkoła ewangelicka (Theodor Galow, 142 uczniów) i katolicka (Adalbert Schmelter i Jakob Warmke, 186 uczniów). — Odczyt ze skanu · XII 2026
+
+86. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Prechlau: 1925: 2012, 1933: 2013, 1939: 2029. — Sprawdzono ze źródłem · XII 2026
 
-86. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
