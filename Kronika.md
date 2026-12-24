@@ -419,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 1537 | 154 domy. 874 katolików, 636 ewangelików, 27 Żydów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 1864 | 188 domów. 1070 katolików, 788 ewangelików, 6 Żydów. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 1878 | 201 domów. 1063 katolików, 804 ewangelików, 7 Żydów. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 2012 | Spis powszechny. Cała gmina. [85](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 2013 | Spis powszechny. Cała gmina. [85](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2028 | 536 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 2002 | 2765 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
 | 2021 | 2863 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
@@ -475,7 +477,7 @@ W niemieckich wykazach szukaj zestawu *Prechlau, Kreis Schlochau*. Uważaj na d
 
 Urząd stanu cywilnego był na miejscu. Na miejscu były też obie parafie, katolicka i ewangelicka. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicka powstała dopiero w 1892 roku. W 1885 roku ewangelicy należeli jeszcze do parafii w Sąpolnie, po niemiecku Sampohl. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [85](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [86](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -833,7 +835,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 84. [Przechlewo w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Przechlewo) · PL  
    Ludność według spisów z 2002 i 2021 roku za Głównym Urzędem Statystycznym. — Sprawdzono ze źródłem · XII 2026
 
-85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+85. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Prechlau: 1925: 2012, 1933: 2013, 1939: 2029. — Sprawdzono ze źródłem · XII 2026
+
+86. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
