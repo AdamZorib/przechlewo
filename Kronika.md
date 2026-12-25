@@ -408,8 +408,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
 
-**Kunigh** — proboszcz, uczył w Chojnicach około 1800 roku
-
 **1858** — Powstaje apteka. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84)
 
 **1 VIII 1860** — Poczta przenosi się tu z Konarzyn. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
@@ -518,6 +516,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Hanß Ballerman** — dzierżawca w 1713 roku
 
 **Jakub Schnase** — sołtys w 1785 roku
+
+**Kunigh** — proboszcz, uczył w Chojnicach około 1800 roku
 
 **R. Boie** — aptekarz od 1858 roku
 
