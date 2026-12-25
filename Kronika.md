@@ -194,7 +194,7 @@ Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sę
 
 W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali Romów za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
-Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z [Koczały](https://adamzorib.github.io/koczala/). Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+Żandarm postawił dziewczynę przed Romami. To nie ci, powiedziała. Potem przez wieś przechodziła inna dziewczyna i zawołała z daleka: „Anno, co ty tu robisz?”. Była to Anna Mix, służąca z Koczały. Uciekła ze służby. Kiedy przyjechał po nią ojciec i usłyszał całą historię, zaniemówił. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 ![„Anno, co ty tu robisz?”](assets/anna1898.webp)
 
@@ -313,6 +313,14 @@ Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy.
 ### Szkoła Gospodarka
 
 10 września 1945 roku otwarto polską szkołę. Założył ją Franciszek Gospodarek z Konarzyn. Uczyli we czworo, on, jego żona Janina, Janina Radzikowska i Zofia Gulska. Pracował do 1974 roku. Potem jeszcze co roku przychodził na rozpoczęcie i zakończenie lekcji. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### Partyzanci w Przechlewie
+
+30 kwietnia 1946 roku w stronę Przechlewa i Lisewa jechała ciężarówka z siedmioma partyzantami majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Przed Lisewem zabrali broń milicjantowi z Człuchowa. Po godzinie ruszył pościg i zablokowano drogę z Przechlewa do Człuchowa. Nikogo nie złapano. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+21 maja partyzanci wrócili, tym razem całym szwadronem. Dowodził podporucznik Zdzisław Badocha „Żelazny”. Rozbili w Przechlewie posterunek milicji i zabrali karabin maszynowy. Ze spółdzielni „Samopomoc Chłopska” wzięli jedzenie i sześć tysięcy złotych. Odjechali w stronę [Koczały](https://adamzorib.github.io/koczala/#oblawa1946). [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) Wcześniej tego samego dnia rozstrzelali [między Olszanowem a Bińczem](https://adamzorib.github.io/olszanowo/#maj46) dwóch ludzi z Urzędu Bezpieczeństwa. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+Około siedemnastej z Człuchowa ruszył pościg. Jechało trzydziestu milicjantów i funkcjonariuszy bezpieczeństwa oraz pięćdziesięciu radzieckich żołnierzy z samochodami pancernymi. Szukali prawie do północy i nikogo nie znaleźli. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 ### „Znów gonisz do tej straży”
 
@@ -441,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 II 1945** — Wieś zajmuje radziecka 70. Armia. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **10 IX 1945** — Franciszek Gospodarek otwiera polską szkołę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+**21 V 1946** — Partyzanci „Łupaszki” rozbijają posterunek milicji. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -966,6 +976,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Der Gesellige (Grudziądz), nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) · DE  
    „Prechlau, 12. August”: komisja z Berlina i Gdańska ogląda miejsca przepraw przez Brdę; trasa Polnica–Płaszczyca–Dąbrowa odpada, trasa przez Przechlewo zostaje zaproponowana komisji. — Odczyt ze skanu · XII 2026
+
+111. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   S. 14–15: przejazd 30 IV 1946 roku. S. 27: rozbicie posterunku w Przechlewie 21 V 1946 roku i pościg. — Opracowanie historyka · odczyt XII 2026
 
 ## O opracowaniu
 
