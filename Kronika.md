@@ -158,6 +158,8 @@ Jednym ze zmarłych był najpewniej Joseph Gatz. Maturę zdał w Chojnicach w 
 
 Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawał maturę w Chojnicach, jego ojciec już nie żył. Konrad też wybrał medycynę. [97](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78)
 
+Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3)
+
 ### Stu czterdziestu dwóch uczniów
 
 W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
@@ -184,6 +186,14 @@ Opis rozbitego zebrania w drukach Reichstagu, z cytatami landrata i księdza.
 
 Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod przysięgą. Salę dał za darmo. Wziął jednak dziesięć marek, bo usłyszał, że zapłaci partia. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) Wybór konserwatysty uznano za ważny jeszcze przed tymi zeznaniami. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_068_245511) [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
+### Osiem fenigów za litr
+
+W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) Czy mleczarnia ruszyła, nie wiemy.
+
+### Napad w lesie
+
+W sobotę 2 maja 1891 roku listonosz wracał wozem z Żołny, wtedy Eisenbrück, do Przechlewa. W lesie ktoś na niego napadł. Pociął nożem budę wozu i dotkliwie zranił listonosza. Nic nie zabrał, bo drogą nadeszli ludzie. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2)
+
 ### Wódka tak, chleb nie
 
 W lipcu 1892 roku pierwszy raz obowiązywał zakaz handlu w niedzielę po południu. W majątkach pod Przechlewem robotnicy dostawali pieniądze właśnie w niedzielę. Po południu szli do wsi na zakupy. Tym razem kobiety usłyszały, że wódkę można sprzedać, a chleba nie. Głośno okazały niezadowolenie. „Musiały wrócić bez chleba”, pisała gazeta. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
@@ -191,6 +201,18 @@ W lipcu 1892 roku pierwszy raz obowiązywał zakaz handlu w niedzielę po po�
 ### Dwaj tracze
 
 W czerwcu 1893 roku do Przechlewa przyszła wiadomość z lasu. Lietz i Rehwinkel cięli tam deski i spali razem w jednej chacie. Spłonęli w niej obaj. Gazeta powtarzała podejrzenie, że ktoś zabił drzwi gwoździami i podłożył ogień, z zazdrości o zarobek. Zostały dwie żony i dzieci. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636) Jak skończyło się śledztwo, nie wiemy.
+
+Wdowy starały się o odszkodowanie z ubezpieczenia od wypadków. Latem 1894 roku odmówiono im ostatecznie. Gazeta podała tylko pierwsze litery nazwisk, L. i F. Druga nie pasuje do Rehwinkla, więc to najpewniej pomyłka w druku. Uznano, że ich mężowie pracowali na własny rachunek, za zapłatę od sztuki. Nikt im też nie kazał mieszkać w tej chacie. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n2)
+
+### Wapno pod stopami
+
+Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
+
+### Pierwszy król strzelców
+
+W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczył mu kupiec Nagel. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) 19 sierpnia było święto. Najlepiej strzelał młynarz Theullières i został królem. Za nim byli leśnik Klapsch z Prechlauermühle, dzisiejszego Przechlewka, i nauczyciel Wolfram. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) To pierwszy król strzelców z Przechlewa, jakiego znamy.
+
+W tym samym roku inspektor szkolny Katluhn otworzył bibliotekę dla wsi i okolicy. Miał w tym cel: ludzie mieli czytać jego książki, a nie pisma socjaldemokratów. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n4)
 
 ### Berlin przeciw wsi
 
@@ -230,7 +252,7 @@ Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minist
 
 Dawny kościół ewangelicki z 1911 roku, dziś Matki Boskiej Częstochowskiej. Zdjęcie: Tournasol7, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
-Katolicy około 1900 roku powiększyli swój. Do starej nawy dobudowali ceglaną część. [2](https://de.wikipedia.org/wiki/Przechlewo) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) W 1901 roku przyjechały tu organy z Frankfurtu nad Odrą, z warsztatu Wilhelma Sauera. Miały dziesięć głosów. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+Kościół katolicki od lat był za mały. W maju 1894 roku zapowiadano, że za rok zacznie się rozbudowa. Parafia miała dołożyć dziesięć tysięcy marek z pożyczki i spłacać ją przez dwadzieścia pięć lat. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2) Trwało to dłużej. Katolicy powiększyli kościół około 1900 roku. Do starej nawy dobudowali ceglaną część. [2](https://de.wikipedia.org/wiki/Przechlewo) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) W 1901 roku przyjechały tu organy z Frankfurtu nad Odrą, z warsztatu Wilhelma Sauera. Miały dziesięć głosów. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
 ![Dwa kościoły w jednym](assets/anna2007.webp)
 
@@ -262,7 +284,9 @@ Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedz
 
 Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
 
-19 marca 1895 roku mówił o tym w sejmie w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
+Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+
+19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
 ### Dworzec
 
@@ -462,9 +486,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 XI 1890** — Rozbite zebranie w gospodzie Knutha. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
 
+**I 1891** — Zapowiedź mleczarni nad jeziorem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1)
+
+**2 V 1891** — Napad na listonosza w lesie. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2)
+
 **VII 1892** — Pierwsza niedziela bez handlu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
 
 **VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
+
+**II 1894** — Powstaje bractwo strzeleckie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4)
+
+**III 1894** — Właściciel majątku Zawadda znajduje u siebie wapno. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2)
+
+**19 VIII 1894** — Młynarz Theullières zostaje królem strzelców. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
 **19 III 1895** — Poseł Hilgendorff prosi w sejmie o kolej do Przechlewa. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
 
@@ -1085,6 +1119,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Thorner Zeitung”, Toruń, lipiec 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) · DE  
    Wiadomość z Przechlewa z 26 lipca: zgoda na naprawę kościoła — Odczyt ze skanu · XII 2026
+
+126. [„Der Gesellige”, Grudziądz, nr 53, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) · DE  
+   Wiadomość z Przechlewa z 2 marca: wapno na dobrach Zawadda — Odczyt ze skanu · XII 2026
+
+127. [„Der Gesellige”, Grudziądz, nr 112, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 15 maja: rozbudowa kościoła katolickiego w Przechlewie — Odczyt ze skanu · XII 2026
+
+128. [„Der Gesellige”, Grudziądz, nr 195, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 19 sierpnia: święto strzeleckie w Przechlewie — Odczyt ze skanu · XII 2026
+
+129. [„Der Gesellige”, Grudziądz, nr 195, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 sierpnia: wdowy po traczach bez odszkodowania — Odczyt ze skanu · XII 2026
+
+130. [„Der Gesellige”, Grudziądz, nr 73, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) · DE  
+   Mowa posła Hilgendorffa w sejmie pruskim 16 marca, przedruk — Odczyt ze skanu · XII 2026
+
+131. [„Der Gesellige”, Grudziądz, nr 130, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 4 czerwca: biblioteka ludowa w Przechlewie — Odczyt ze skanu · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 38, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) · DE  
+   Wiadomość z Przechlewa z lutego: bractwo strzeleckie — Odczyt ze skanu · XII 2026
+
+133. [„Der Gesellige”, Grudziądz, nr 8, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 7 stycznia: mleczarnia i lekarz w Przechlewie — Odczyt ze skanu · XII 2026
+
+134. [„Der Gesellige”, Grudziądz, nr 161, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) · DE  
+   Ogłoszenie doktora Leitzbacha — Odczyt ze skanu · XII 2026
+
+135. [„Der Gesellige”, Grudziądz, nr 107, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2) · DE  
+   Wiadomość z Człuchowa z 7 maja: napad na listonosza w lesie — Odczyt ze skanu · XII 2026
+
+136. [„Der Gesellige”, Grudziądz, nr 111, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 12 maja: drugi lekarz w Przechlewie — Odczyt ze skanu · XII 2026
+
+137. [„Der Gesellige”, Grudziądz, nr 19, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 stycznia: wycinka prywatnych lasów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
