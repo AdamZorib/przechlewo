@@ -114,6 +114,12 @@ Około 1800 roku proboszcz Przechlewa, Kunigh, był też prefektem szkoły w C
 
 Do Chojnic jest z Przechlewa ponad dwadzieścia kilometrów. Jak godził szkołę z parafią, nie wiemy.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Prechlau”, czyli szkoła wiejska w Przechlewie. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Ilu miała wtedy uczniów, nie wiemy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Chłopiec z jeziora
 
 W lipcu 1845 roku dziewięcioletni syn krawca Zimmerlinga wpadł do głębokiego jeziora. Wyciągnął go właściciel ziemski von Rakowski. Ponad rok później urzędowa gazeta z Kwidzyna wydrukowała dla niego pochwałę. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) Najpewniej chodziło o Franciszka Rekowskiego, który miał wtedy w Przechlewie 550 mórg. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -397,6 +403,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1720** — Staje kościół z czarnych belek i cegły. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **5 III 1785** — Sołtys Schnase ma dawać ludzi na polowania na wilki. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1823** — Szkoła w Przechlewie zamawia kronikę wydaną w Królewcu. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
 
@@ -979,6 +987,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
    S. 14–15: przejazd 30 IV 1946 roku. S. 27: rozbicie posterunku w Przechlewie 21 V 1946 roku i pościg. — Opracowanie historyka · odczyt XII 2026
+
+112. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Prechlau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
