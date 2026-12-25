@@ -547,7 +547,7 @@ Stąd był zarządca Wolf, który dzień przed rozbitym zebraniem zapowiadał: �
 
 Nazwa najpewniej od „Ramkens gut”, który chłopi mogli dokupić w 1377 roku. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Żychce](https://adamzorib.github.io/zychce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Żychce](https://adamzorib.github.io/zychce/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Przechlewie z mapy
 
