@@ -18,7 +18,7 @@ Pan wsi Ulrich von Lichtenberg daje Tempelynowi sześć łanów. Dwa fragmenty d
 
 ### Pan wsi zostaje Krzyżakiem
 
-Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w Człuchowie zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
+Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w [Człuchowie](https://adamzorib.github.io/czluchow/) zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
 
 ### Sołtys prosi o nowy papier
 
@@ -26,7 +26,7 @@ Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku
 
 Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym [Pakotulsku](https://adamzorib.github.io/pakotulsko/), po niemiecku Pagdanzig.
 
-Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [81](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [82](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Własnego młyna nie było
 
@@ -138,7 +138,7 @@ W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden 
 
 ### Stu czterdziestu dwóch uczniów
 
-W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [85](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [86](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
 ### Rozbite zebranie
 
@@ -256,13 +256,13 @@ Powojenna niemiecka książka o powiecie wspomina ostatnie żydowskie rodziny z
 
 ### Siedemdziesięciu ośmiu jeńców
 
-Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [88](http://stalag2b.free.fr/KO5caen%20063.jpg)
+Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [89](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 ### Luty 1945
 
 19 stycznia 1945 roku ogłoszono wyjazd. Z 1675 osób ruszyło tylko 425. [1](https://pl.wikipedia.org/wiki/Przechlewo) Ksiądz Feliks Grzeszkiewicz odradzał ludziom ucieczkę. W czasie wojny pomagał przymusowym robotnikom. Był tu proboszczem od 1920 do 1958 roku, najpierw za Niemiec, potem za Polski. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
-25 lutego na wieś spadły bomby. Uciekło wtedy około 1150 osób, zostało około stu. [1](https://pl.wikipedia.org/wiki/Przechlewo) Trzy dni później Przechlewo zajęła radziecka 70. Armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Z tych, którzy zostali, wielu nie przeżyło. Opracowanie wymienia zabójstwa, samobójstwa i wywózki. Pozostałych wysiedlono do Niemiec. [1](https://pl.wikipedia.org/wiki/Przechlewo)
+25 lutego na wieś spadły bomby. Uciekło wtedy około 1150 osób, zostało około stu. [1](https://pl.wikipedia.org/wiki/Przechlewo) Trzy dni później Przechlewo zajęła radziecka 70. Armia. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Z tych, którzy zostali, wielu nie przeżyło. Opracowanie wymienia zabójstwa, samobójstwa i wywózki. Pozostałych wysiedlono do Niemiec. [1](https://pl.wikipedia.org/wiki/Przechlewo)
 
 ## Od 1945 · Koń Maks i wóz z jeziora
 
@@ -272,7 +272,7 @@ Pierwsi osadnicy przyszli w marcu 1945 roku, zaraz po froncie. W kwietniu dzi
 
 Rok później przyjechała rodzina Michałowskich z Trok. Pociąg miał około pięćdziesięciu wagonów i jechał ponad miesiąc. „Ktoś umarł, ktoś się urodził”, wspominał Stanisław, który miał wtedy dziesięć lat. Przywieźli konia Maksa i beczkę spirytusu. Za spirytus ojciec dostawał od Rosjan maszyny rolnicze. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) We wrześniu 1947 roku mieszkało we wsi 217 rodzin polskich i 28 ukraińskich. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) We wrześniu 1947 roku mieszkało we wsi 217 rodzin polskich i 28 ukraińskich. [83](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ### Szkoła Gospodarka
 
@@ -302,7 +302,7 @@ W 1989 roku tutejszy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr
 
 ### Ostatni pociąg
 
-Pociągi osobowe przestały jeździć na początku lat dziewięćdziesiątych. [1](https://pl.wikipedia.org/wiki/Przechlewo) Dworzec stoi. Między płytami peronu rośnie trawa. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
+Ostatni pociąg osobowy z Człuchowa do Słosinka przejechał w połowie 1991 roku, a rok później ostatni towarowy. W 2006 roku zaczęto rozbierać tory od Przechlewa na północ. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Dworzec stoi. Między płytami peronu rośnie trawa. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
 
 ![Dworzec bez pasażerów](assets/stacja2025.webp)
 
@@ -320,7 +320,7 @@ Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia
 
 ### Dziś
 
-W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [84](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
+W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [85](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
 
 ## Kalendarium
 
@@ -392,13 +392,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
-**IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [88](http://stalag2b.free.fr/KO5caen%20063.jpg)
+**IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [89](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
-**28 II 1945** — Wieś zajmuje radziecka 70. Armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**28 II 1945** — Wieś zajmuje radziecka 70. Armia. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **10 IX 1945** — Franciszek Gospodarek otwiera polską szkołę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
-**14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [83](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
@@ -429,11 +429,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 1537 | 154 domy. 874 katolików, 636 ewangelików, 27 Żydów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 1864 | 188 domów. 1070 katolików, 788 ewangelików, 6 Żydów. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 1878 | 201 domów. 1063 katolików, 804 ewangelików, 7 Żydów. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 2012 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 2013 | Spis powszechny. Cała gmina. [86](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 2012 | Spis powszechny. Cała gmina. [87](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 2013 | Spis powszechny. Cała gmina. [87](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2028 | 536 gospodarstw domowych. [4](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
-| 2002 | 2765 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
-| 2021 | 2863 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Przechlewo) |
+| 2002 | 2765 | Spis powszechny. [85](https://www.polskawliczbach.pl/wies_Przechlewo) |
+| 2021 | 2863 | Spis powszechny. [85](https://www.polskawliczbach.pl/wies_Przechlewo) |
 
 ### Imiona i nazwiska
 
@@ -487,7 +487,7 @@ W niemieckich wykazach szukaj zestawu *Prechlau, Kreis Schlochau*. Uważaj na d
 
 Urząd stanu cywilnego był na miejscu. Na miejscu były też obie parafie, katolicka i ewangelicka. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Ewangelicka powstała dopiero w 1892 roku. W 1885 roku ewangelicy należeli jeszcze do parafii w Sąpolnie, po niemiecku Sampohl. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [87](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [88](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -833,28 +833,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [Stacja kolejowa Przechlewo, fot. Arbvter, 31 V 2025](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg) · PL  
    Wikimedia Commons, CC0. — Sprawdzono ze źródłem · XII 2026
 
-81. [P. Panske, Handfesten der Komturei Schlochau, 1921, uwaga o owsie](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+81. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 23 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) · PL  
+   Koniec linii Człuchów–Przechlewo–Słosinko: ostatni pociąg osobowy i towarowy, rozbiórka torów. — Tekst rozpoznany maszynowo · XII 2026
+
+82. [P. Panske, Handfesten der Komturei Schlochau, 1921, uwaga o owsie](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 211–213: owies „vrowenhabir” tylko w trzech wsiach, w Gwieździnie, Rzeczenicy i Przechlewie, i jego znaczenie. — Tekst rozpoznany maszynowo · XII 2026
 
-82. [R. Drozd, artykuł o osadnikach z akcji „Wisła”, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+83. [R. Drozd, artykuł o osadnikach z akcji „Wisła”, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    Tabela 1, s. 236–238, stan z 14 IX 1947: Przechlewo, 217 rodzin polskich i 28 ukraińskich. — Odczyt ze skanu · XII 2026
 
-83. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+84. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: Przechlewo 28 lutego, 70. armia. — Tekst rozpoznany maszynowo · XII 2026
 
-84. [Przechlewo w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Przechlewo) · PL  
+85. [Przechlewo w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Przechlewo) · PL  
    Ludność według spisów z 2002 i 2021 roku za Głównym Urzędem Statystycznym. — Sprawdzono ze źródłem · XII 2026
 
-85. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
+86. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
    S. 118, nr 26 i 27: szkoła ewangelicka (Theodor Galow, 142 uczniów) i katolicka (Adalbert Schmelter i Jakob Warmke, 186 uczniów). — Odczyt ze skanu · XII 2026
 
-86. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+87. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Prechlau: 1925: 2012, 1933: 2013, 1939: 2029. — Sprawdzono ze źródłem · XII 2026
 
-87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+88. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-88. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+89. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Prechlau 78. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
