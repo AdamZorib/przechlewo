@@ -270,6 +270,8 @@ Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńc
 
 25 lutego na wieś spadły bomby. Uciekło wtedy około 1150 osób, zostało około stu. [1](https://pl.wikipedia.org/wiki/Przechlewo) Trzy dni później Przechlewo zajęła radziecka 70. Armia. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Z tych, którzy zostali, wielu nie przeżyło. Opracowanie wymienia zabójstwa, samobójstwa i wywózki. Pozostałych wysiedlono do Niemiec. [1](https://pl.wikipedia.org/wiki/Przechlewo)
 
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej mężczyźni z Przechlewa: robotnik Johann Buchholz, cieśla Leo Buikowski i rolnik Albert Mathews. Mieli 43, 47 i 54 lata. Trafili do Volkssturmu, czyli do oddziałów z cywilów, które powołano pod koniec wojny. Zaginęli między styczniem a marcem 1945 roku. [94](https://archive.org/details/vc-vermiss/page/n3)
+
 ## Od 1945 · Koń Maks i wóz z jeziora
 
 ### Jedna krowa na trzy rodziny
@@ -883,6 +885,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Formy ochrony przyrody w Nadleśnictwie Niedźwiady](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) · PL  
    Wykaz rezerwatów i osiemnastu dębów, pomników przyrody. — Sprawdzono ze źródłem · XII 2026
+
+94. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
+   Volkssturm powiatu Schlochau: Johann Buchholz, Leo Buikowski (n3) i Albert Mathews (n4), wszyscy z Prechlau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
