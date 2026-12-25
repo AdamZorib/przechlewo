@@ -162,6 +162,8 @@ Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawa�
 
 W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
+Na początku 1906 roku w szkołach okręgu Przechlewo działało dwadzieścia sześć kas oszczędności dla dzieci. W całej rejencji więcej miały ich tylko trzy z trzydziestu okręgów. [116](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592390/page/n1)
+
 ### Profesor i aptekarz
 
 24 sierpnia 1887 roku przyjechał do Przechlewa Robert Caspary, profesor botaniki z Królewca. Badał jeziora całego powiatu. Przez dwa tygodnie wyruszał stąd nad kolejne wody. 26 sierpnia towarzyszył mu aptekarz Boie. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
@@ -257,6 +259,10 @@ Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wysk
 ### Czy on jest ochrzczony?
 
 18 września 1905 roku w Przechlewie zdarzyło się coś, co gazeta uznała za rzadki przypadek. Chłopiec miał już iść do konfirmacji, a trzeba go było najpierw ochrzcić. Nie dało się ustalić, czy był już chrzczony i gdzie. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1) Imienia gazeta nie podała.
+
+### Trzy sekundy
+
+Wieczorem 10 września 1906 roku niebo na północny wschód od Przechlewa było prawie całe w chmurach. Spadł tam meteor. Przez trzy sekundy oświetlał okolicę. Następnego dnia ktoś wysłał ze wsi wiadomość o „widowisku natury”. Wydrukowała ją gazeta w Toruniu. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
 
 ### Miasteczko bez praw miejskich
 
@@ -451,6 +457,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
 
 **XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
+
+**10 IX 1906** — Meteor oświetla okolicę na trzy sekundy. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -1006,6 +1014,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Thorner Zeitung, 7 XII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1) · DE  
    Wiadomość z Przechlewa z 4 grudnia o wypadku na dworcu. — Odczyt ze skanu · XII 2026
+
+115. [Thorner Zeitung, 13 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1) · DE  
+   Wiadomość z Przechlewa z 11 września: meteor nad wsią. — Odczyt ze skanu · XII 2026
+
+116. [Thorner Zeitung, 21 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592390/page/n1) · DE  
+   Szkolne kasy oszczędności w rejencji kwidzyńskiej. W okręgu Przechlewo 26. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
