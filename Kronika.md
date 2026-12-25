@@ -252,6 +252,12 @@ Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedz
 
 Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
+Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
+
+### Czy on jest ochrzczony?
+
+18 września 1905 roku w Przechlewie zdarzyło się coś, co gazeta uznała za rzadki przypadek. Chłopiec miał już iść do konfirmacji, a trzeba go było najpierw ochrzcić. Nie dało się ustalić, czy był już chrzczony i gdzie. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1) Imienia gazeta nie podała.
+
 ### Miasteczko bez praw miejskich
 
 „Przechlewo czyni wrażenie wsi bardzo porządnej, jakoby małego miasteczka”, napisał w 1909 roku historyk Konstanty Kościński. Wyliczył aptekę, lekarza, inspektora szkolnego i dobre drogi. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Już w 1897 roku A. Utke ogłaszał w gazecie sprzedaż domu ze starą farbiarnią „w większym miasteczku targowym”. [46](https://www.digitale-sammlungen.de/de/view/bsb11796270?page=510)
@@ -441,6 +447,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
 **1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+**18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
+
+**XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -990,6 +1000,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Prechlau”. — Odczyt ze skanu · XII 2026
+
+113. [Thorner Zeitung, 20 IX 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1) · DE  
+   Wiadomość z Przechlewa z 18 września o chłopcu ochrzczonym tuż przed konfirmacją. — Odczyt ze skanu · XII 2026
+
+114. [Thorner Zeitung, 7 XII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1) · DE  
+   Wiadomość z Przechlewa z 4 grudnia o wypadku na dworcu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
