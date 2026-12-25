@@ -128,6 +128,8 @@ Na 23 stycznia 1868 roku sąd wyznaczył licytację wolnego sołectwa Wilhelma 
 
 1 grudnia 1871 roku we wsi królewskiej mieszkało 1112 osób w 117 domach. Dobra szlacheckie liczono osobno, było w nich 158 osób. Wśród mieszkańców wsi było 638 katolików, 421 ewangelików i 53 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
+Rok zaczął się wojną z Francją. 17 lutego niemiecki kapelan pochował tam Johanna Kobsa z 21 pułku piechoty, najpewniej w Dijon. Mówił na słowo z Ewangelii: „Czuwajcie”. Zapisał, że Kobs był z „Breschlau” w powiecie człuchowskim. Takiej miejscowości w powiecie nie znamy. Najpewniej źle usłyszał nazwę Prechlau, czyli Przechlewo. [89](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
+
 ## 1871–1918 · „Jakoby małe miasteczko”
 
 ### Potrzebny lekarz
@@ -256,7 +258,7 @@ Powojenna niemiecka książka o powiecie wspomina ostatnie żydowskie rodziny z
 
 ### Siedemdziesięciu ośmiu jeńców
 
-Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [89](http://stalag2b.free.fr/KO5caen%20063.jpg)
+Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [90](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 ### Luty 1945
 
@@ -360,6 +362,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 I 1868** — Wyznaczony dzień licytacji sołectwa Trabandta. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
 
+**17 II 1871** — Kapelan chowa we Francji Johanna Kobsa, najpewniej z Przechlewa. [89](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
+
 **1 XII 1871** — Spis: 1112 osób we wsi i 158 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
@@ -392,7 +396,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
-**IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [89](http://stalag2b.free.fr/KO5caen%20063.jpg)
+**IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [90](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **28 II 1945** — Wieś zajmuje radziecka 70. Armia. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -857,7 +861,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 88. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-89. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+89. [Heinrich Bauer, Erinnerungen eines Feldgeistlichen aus den badischen Feldlazarethen im Kriege 1870–71](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156) · DE  
+   Heidelberg 1872. S. 136, spis pogrzebów: Johann Kobs z 21. pułku, 4. kompania, „aus Breschlau, Kreis Schlochau”, 17 II 1871. — Odczyt ze skanu · XII 2026
+
+90. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Prechlau 78. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
