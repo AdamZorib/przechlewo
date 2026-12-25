@@ -292,7 +292,7 @@ Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo po
 
 ### Piętnaście tysięcy gości
 
-15 września 1968 roku w Przechlewie odbyły się dożynki całego województwa. Przyjechało około 15 tysięcy ludzi. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Chleb upiekła żona Antoniego Wróbla, jednego z najlepszych rolników we wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
+15 września 1968 roku w Przechlewie odbyły się dożynki całego województwa. Przyjechało około 15 tysięcy ludzi. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Czekano na sześć tysięcy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699) Tego samego dnia uruchomiono wodociąg za prawie trzy miliony złotych. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Chleb upiekła żona Antoniego Wróbla, jednego z najlepszych rolników we wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
 
 Za miedzą gospodarował Wojciech Gasiński. „U nas teraz dobrze, niech się ta ichniejsza Ameryka schowa”, mówił dziennikarzowi. Dwaj przechlewianie spróbowali tam żyć i szybko wrócili. Martwiło go jedno. Miał czterech synów i żaden nie chciał gospodarstwa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
 
@@ -327,6 +327,8 @@ Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia
 ### Dziś
 
 W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [87](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
+
+W pobliskiej Suszce rośnie dąb, który ma ponad dwieście lat. Od 1978 roku jest pomnikiem przyrody. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) W marcu 2025 roku w gminie powstał nowy rezerwat przyrody, Białe Torfowisko. Ma prawie 175 hektarów. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0)
 
 ## Kalendarium
 
@@ -878,6 +880,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Prechlau 78. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
+
+93. [Formy ochrony przyrody w Nadleśnictwie Niedźwiady](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) · PL  
+   Wykaz rezerwatów i osiemnastu dębów, pomników przyrody. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
