@@ -108,6 +108,12 @@ Lekki napój na domowe potrzeby mógł warzyć sam. Piwo i wódkę musiał bra�
 
 Prechlau nad jeziorem, na dole Brda, po prawej Damerau, czyli Dąbrowa, i Sampohl, czyli Sąpolno. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Prefekt na dwie godziny
+
+Około 1800 roku proboszcz Przechlewa, Kunigh, był też prefektem szkoły w Chojnicach. Uczył dwie najwyższe klasy. Jeden z uczniów, który odszedł ze szkoły w 1803 roku, spisał potem wspomnienia. Prefekt przychodził zwykle na godzinę przed południem i na godzinę po południu, a lekcji miało być dwa razy tyle. Nie znał polskiego, więc wszystko objaśniał po niemiecku. Z rachunków nawet najstarsi umieli niewiele. [107](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n6)
+
+Do Chojnic jest z Przechlewa ponad dwadzieścia kilometrów. Jak godził szkołę z parafią, nie wiemy.
+
 ### Chłopiec z jeziora
 
 W lipcu 1845 roku dziewięcioletni syn krawca Zimmerlinga wpadł do głębokiego jeziora. Wyciągnął go właściciel ziemski von Rakowski. Ponad rok później urzędowa gazeta z Kwidzyna wydrukowała dla niego pochwałę. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) Najpewniej chodziło o Franciszka Rekowskiego, który miał wtedy w Przechlewie 550 mórg. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -115,6 +121,10 @@ W lipcu 1845 roku dziewięcioletni syn krawca Zimmerlinga wpadł do głębokie
 ![Urzędowa pochwała](assets/uratowany1846.webp)
 
 Rejencja w Kwidzynie chwali właściciela von Rakowskiego za uratowanie dziewięcioletniego chłopca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
+
+### Bażyna
+
+W 1847 roku nauczyciel Haub z Chojnic wydał spis dzikich roślin z okolicy. Przy bażynie czarnej podał tylko jedno miejsce: pod Przechlewem. Kwitła w maju, na różowo. [106](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n86) To niska krzewinka z czarnymi owocami. Rośnie na wrzosowiskach i torfowiskach. [105](https://pl.wikipedia.org/wiki/Ba%C5%BCyna_czarna)
 
 ### Apteka i poczta
 
@@ -138,9 +148,21 @@ W 1876 roku towarzystwo rolnicze poprosiło parlament w Berlinie o telegraf 
 
 W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden po drugim i wieś szukała następnego. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
+Jednym ze zmarłych był najpewniej Joseph Gatz. Maturę zdał w Chojnicach w 1866 roku. Spis tej szkoły z 1886 roku mówi, że był lekarzem w Przechlewie i już nie żył. Leczył tu wtedy inny jej wychowanek, Albert Harguth. [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
+
+Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawał maturę w Chojnicach, jego ojciec już nie żył. Konrad też wybrał medycynę. [97](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78)
+
 ### Stu czterdziestu dwóch uczniów
 
 W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
+### Profesor i aptekarz
+
+24 sierpnia 1887 roku przyjechał do Przechlewa Robert Caspary, profesor botaniki z Królewca. Badał jeziora całego powiatu. Przez dwa tygodnie wyruszał stąd nad kolejne wody. 26 sierpnia towarzyszył mu aptekarz Boie. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+
+Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko Bolland. Jego brzeg tworzył pływający mech. Rosły na nim obok siebie trzy gatunki rosiczki, rośliny, która łapie owady. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) W pobliskich jeziorach profesor znajdował też rośliny bardzo czystej wody. O jednym, przy przechlewskim młynie, zanotował, że nigdy nie widział jeziora z takim ich mnóstwem. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+
+6 września wyjechał dalej na północ. Dwanaście dni później zginął w wypadku. [109](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
 
 ### Rozbite zebranie
 
@@ -222,7 +244,7 @@ Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedz
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Miasteczko bez praw miejskich
 
@@ -232,7 +254,13 @@ Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatec
 
 Przechlewo ma w tej tabeli numer 66. Nagłówek i wiersze zestawiliśmy z jednej strony. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Trochę ponad połowa mieszkańców to byli katolicy mówiący po niemiecku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+### Syn piekarza i syn doktora
+
+Dwaj chłopcy aptekarza Boiego chodzili w 1882 i 1883 roku do progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [98](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n17) [99](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) Szkoła zbierała stare rzeczy. Właściciel majątku Rudnick z Przechlewa dał jej mapę z 1786 roku, a kupiec Zander tom dzieł Gerarda Noodta, dawnego prawnika. [100](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) [101](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+
+Ernst Eilers, syn piekarza, zdał w 1898 roku maturę w Chojnicach i wybrał prawo. [102](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12) Kurt Harguth, syn lekarza, zdał ją w sierpniu 1914 roku. Był to przyspieszony egzamin dla tych, którzy szli na wojnę. Miał osiemnaście lat. [103](https://archive.org/details/kpbc.umk.pl.600_konitz_konigliches_1915_001_213417/page/n17) Czy z niej wrócił, nie wiemy.
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -363,6 +391,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 III 1785** — Sołtys Schnase ma dawać ludzi na polowania na wilki. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
+
+**Kunigh** — proboszcz, uczył w Chojnicach około 1800 roku
 
 **1858** — Powstaje apteka. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84)
 
@@ -888,6 +918,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
    Volkssturm powiatu Schlochau: Johann Buchholz, Leo Buikowski (n3) i Albert Mathews (n4), wszyscy z Prechlau. — Odczyt ze skanu · XII 2026
+
+95. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) · DE  
+   S. 49: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+96. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45) · DE  
+   S. 51: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+97. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78) · DE  
+   S. 84: maturzyści, wrzesień 1885 i marzec 1886. — Odczyt ze skanu · XII 2026
+
+98. [Program progimnazjum w Debrznie (Pr. Friedland), 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n17) · DE  
+   S. 16: lista uczniów przyjętych w roku szkolnym 1881/82. — Odczyt ze skanu · XII 2026
+
+99. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) · DE  
+   S. 15: dalszy ciąg listy uczniów przyjętych w roku szkolnym 1882/83. — Odczyt ze skanu · XII 2026
+
+100. [Program progimnazjum w Debrznie (Pr. Friedland), 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) · DE  
+   S. 20: dary do zbioru starożytności. — Odczyt ze skanu · XII 2026
+
+101. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15) · DE  
+   S. 16: dary dla szkoły. — Odczyt ze skanu · XII 2026
+
+102. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1898](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12) · DE  
+   S. 13: maturzyści, 16 września 1897 i 28 lutego 1898. — Odczyt ze skanu · XII 2026
+
+103. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1915](https://archive.org/details/kpbc.umk.pl.600_konitz_konigliches_1915_001_213417/page/n17) · DE  
+   S. 18: maturzyści z wojennej matury w sierpniu 1914. — Odczyt ze skanu · XII 2026
+
+104. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
+   S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
+
+105. [Wikipedia, „Bażyna czarna”](https://pl.wikipedia.org/wiki/Ba%C5%BCyna_czarna) · PL  
+   Krzewinka o czarnych owocach, z wrzosowisk i torfowisk. — Sprawdzono ze źródłem · XII 2026
+
+106. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n86) · DE  
+   Nr 777: Empetrum nigrum, bażyna czarna, „prope Prechlau”, kwitnie w maju. — Odczyt ze skanu · XII 2026
+
+107. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n6) · DE  
+   S. 6–7: wspomnienie ucznia, który odszedł ze szkoły w 1803 roku. Prefektem był Kunigh, proboszcz z Prechlau. — Odczyt ze skanu · XII 2026
+
+108. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 24 VIII – 6 IX 1887: Prechlau, jeziora w okolicy, aptekarz Boie. — Odczyt ze skanu · XII 2026
+
+109. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
+   Wstęp: Caspary w 1887 roku zbadał wody powiatu człuchowskiego; 18 września zginął nagle w wypadku. — Odczyt ze skanu · XII 2026
+
+110. [Der Gesellige (Grudziądz), nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) · DE  
+   „Prechlau, 12. August”: komisja z Berlina i Gdańska ogląda miejsca przepraw przez Brdę; trasa Polnica–Płaszczyca–Dąbrowa odpada, trasa przez Przechlewo zostaje zaproponowana komisji. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
