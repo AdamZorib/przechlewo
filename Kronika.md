@@ -190,6 +190,12 @@ Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod
 
 W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) Czy mleczarnia ruszyła, nie wiemy.
 
+### Kula spod Torgau
+
+Na początku 1891 roku zmarł w Przechlewie Johannes Müller. Miał 98 lat i pamiętał wojnę z Napoleonem. Walczył w wojsku generała Yorcka. Koło Torgau w Saksonii kula trafiła go w udo. [142](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1)
+
+Miejscowy związek byłych żołnierzy miał go za członka honorowego. Nad grobem oddano trzy salwy. [142](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1)
+
 ### Napad w lesie
 
 W sobotę 2 maja 1891 roku listonosz wracał wozem z Żołny, wtedy Eisenbrück, do Przechlewa. W lesie ktoś na niego napadł. Pociął nożem budę wozu i dotkliwie zranił listonosza. Nic nie zabrał, bo drogą nadeszli ludzie. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2)
@@ -208,11 +214,23 @@ Wdowy starały się o odszkodowanie z ubezpieczenia od wypadków. Latem 1894 
 
 Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
 
+### Drożej niż w mieście
+
+W sierpniu 1893 roku socjaldemokraci, czyli partia robotnicza, rozrzucili w Przechlewie i okolicy ulotki. Zapraszali na zebranie we wsi. Księża ostrzegali w kazaniach, żeby nie iść. Po nabożeństwie i tak przyszły setki robotników. Zebrania jednak nie było, zapewnił naczelnik okręgu, baron von der Goltz. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
+
+Tej jesieni brakowało w Przechlewie mieszkań. Dlatego nie przeniesiono tu z Człuchowa urzędu podatkowego. Lepsze mieszkania były też dużo droższe niż w mieście. [144](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_252_246326/page/n4)
+
 ### Pierwszy król strzelców
 
 W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczył mu kupiec Nagel. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) 19 sierpnia było święto. Najlepiej strzelał młynarz Theullières i został królem. Za nim byli leśnik Klapsch z Prechlauermühle, dzisiejszego Przechlewka, i nauczyciel Wolfram. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) To pierwszy król strzelców z Przechlewa, jakiego znamy.
 
 W tym samym roku inspektor szkolny Katluhn otworzył bibliotekę dla wsi i okolicy. Miał w tym cel: ludzie mieli czytać jego książki, a nie pisma socjaldemokratów. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n4)
+
+### Cech prostuje
+
+1 kwietnia 1895 roku Przechlewo świętowało osiemdziesiąte urodziny Bismarcka, dawnego kanclerza Niemiec. Był pochód z pochodniami, a potem piwo, muzyka i mowy. Gazeta napisała, że cech rzemieślników odmówił udziału. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_080_257310/page/n5)
+
+Mistrz cechu Petschäk napisał do gazety sprostowanie. Musiał odmówić tylko urządzenia pochodu. Na święto przyszli wszyscy rzemieślnicy. Gazeta przyznała, że uraziła ich uczucia patriotyczne, i wydrukowała poprawkę. [139](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_089_257319/page/n8)
 
 ### Berlin przeciw wsi
 
@@ -227,6 +245,10 @@ Latem 1895 roku wybierano najlepsze małe gospodarstwa w powiecie. Był to pie
 ### Wściekłe psy
 
 Jesienią 1896 roku w powiecie szerzyła się wścieklizna. Chorowało coraz więcej psów, a także bydło. Gospodarz Wendt z Przechlewa stracił jedenaście sztuk, a Haase z sąsiedniego [Szczytna](https://adamzorib.github.io/szczytno/#haase) siedem. Rolnicy z powiatu postanowili prosić ministra o odszkodowania. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) Czy je dostali, nie wiemy.
+
+### Wieś bez dekarza
+
+Jesienią 1896 roku związek rolników szukał przez gazetę blacharza, który zamieszkałby w Przechlewie. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_228_257791/page/n3) W maju 1897 roku sołtys Hintz szukał dekarza. We wsi nie było żadnego, a w promieniu mili, czyli siedmiu i pół kilometra, leżało dwadzieścia kilka dużych majątków i gmin. „Tu znajdzie szczególnie opłacalną pracę”, zapewniał. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10)
 
 ### Anna, której nikt nie porwał
 
@@ -488,11 +510,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1891** — Zapowiedź mleczarni nad jeziorem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1)
 
+**początek 1891** — Umiera Johannes Müller, 98 lat, żołnierz z wojny z Napoleonem. [142](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1)
+
 **2 V 1891** — Napad na listonosza w lesie. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2)
 
 **VII 1892** — Pierwsza niedziela bez handlu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
 
 **VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
+
+**VIII 1893** — Setki robotników przychodzą na zebranie, którego nie było. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
 **II 1894** — Powstaje bractwo strzeleckie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4)
 
@@ -502,11 +528,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 III 1895** — Poseł Hilgendorff prosi w sejmie o kolej do Przechlewa. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
 
+**1 IV 1895** — Pochód z pochodniami na urodziny Bismarcka. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_080_257310/page/n5)
+
 **VII 1895** — Gazeta opisuje proces z Berlinem o zasiłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
 
 **VIII 1895** — Hoffmann trzeci w konkursie gospodarstw. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **XII 1896** — Rolnicy liczą straty przez wściekliznę. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4)
+
+**V 1897** — Sołtys Hintz szuka dekarza. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10)
 
 **29 VI 1897** — Zapowiedziane poświęcenie kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
 
@@ -1155,6 +1185,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [„Der Gesellige”, Grudziądz, nr 19, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 17 stycznia: wycinka prywatnych lasów — Odczyt ze skanu · XII 2026
+
+138. [„Der Gesellige”, Grudziądz, nr 80, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_080_257310/page/n5) · DE  
+   Wiadomość z Przechlewa z 1 kwietnia: urodziny Bismarcka — Odczyt ze skanu · XII 2026
+
+139. [„Der Gesellige”, Grudziądz, nr 89, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_089_257319/page/n8) · DE  
+   Sprostowanie mistrza cechu z Przechlewa, 15 kwietnia — Odczyt ze skanu · XII 2026
+
+140. [„Der Gesellige”, Grudziądz, nr 228, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_228_257791/page/n3) · DE  
+   Ogłoszenie: Przechlewo szuka blacharza — Odczyt ze skanu · XII 2026
+
+141. [„Der Gesellige”, Grudziądz, nr 115, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10) · DE  
+   Ogłoszenie sołtysa Hintza: Przechlewo szuka dekarza — Odczyt ze skanu · XII 2026
+
+142. [„Der Gesellige”, Grudziądz, nr 53, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 2 marca: śmierć żołnierza spod Torgau — Odczyt ze skanu · XII 2026
+
+143. [„Der Gesellige”, Grudziądz, nr 204, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 28 sierpnia: ulotki i niedoszłe zebranie — Odczyt ze skanu · XII 2026
+
+144. [„Der Gesellige”, Grudziądz, nr 252, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_252_246326/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 24 października: brak mieszkań w Przechlewie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
