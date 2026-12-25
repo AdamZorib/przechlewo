@@ -264,6 +264,12 @@ Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wysk
 
 Wieczorem 10 września 1906 roku niebo na północny wschód od Przechlewa było prawie całe w chmurach. Spadł tam meteor. Przez trzy sekundy oświetlał okolicę. Następnego dnia ktoś wysłał ze wsi wiadomość o „widowisku natury”. Wydrukowała ją gazeta w Toruniu. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
 
+### Konie pod lodem
+
+Pod koniec lutego 1907 roku śnieżyca zatrzymała pociągi z Człuchowa w stronę Miastka. Ta linia szła przez Przechlewo. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1) [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Dopiero po kilku dniach pociągi zaczęły znowu jeździć. [118](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599151/page/n1)
+
+W połowie marca gazeta podała, że mistrz kowalski Karl Ost z Przechlewa stracił dwa cenne konie. Wożono wodę z wiejskiego jeziora. Konie trafiły na miejsce bez lodu, wpadły pod lód i utonęły. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
+
 ### Miasteczko bez praw miejskich
 
 „Przechlewo czyni wrażenie wsi bardzo porządnej, jakoby małego miasteczka”, napisał w 1909 roku historyk Konstanty Kościński. Wyliczył aptekę, lekarza, inspektora szkolnego i dobre drogi. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Już w 1897 roku A. Utke ogłaszał w gazecie sprzedaż domu ze starą farbiarnią „w większym miasteczku targowym”. [46](https://www.digitale-sammlungen.de/de/view/bsb11796270?page=510)
@@ -459,6 +465,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
 **10 IX 1906** — Meteor oświetla okolicę na trzy sekundy. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
+
+**III 1907** — Dwa konie kowala Osta toną pod lodem. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -1020,6 +1028,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Thorner Zeitung, 21 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592390/page/n1) · DE  
    Szkolne kasy oszczędności w rejencji kwidzyńskiej. W okręgu Przechlewo 26. — Odczyt ze skanu · XII 2026
+
+117. [Thorner Zeitung, 28 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1) · DE  
+   Wiadomość z Człuchowa o śnieżycy: poczta do Stegers utknęła, pociągi stanęły. — Odczyt ze skanu · XII 2026
+
+118. [Thorner Zeitung, 1 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599151/page/n1) · DE  
+   Pociągi z Człuchowa do stacji Reinfeld (Słosinko) znów jeżdżą po kilku dniach przerwy. — Odczyt ze skanu · XII 2026
+
+119. [Thorner Zeitung, 15 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1) · DE  
+   Dwa konie kowala Karla Osta wpadły pod lód na wiejskim jeziorze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
