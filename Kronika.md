@@ -198,6 +198,10 @@ W lipcu 1895 roku gazeta opisała spór Berlina z Przechlewem. Berlin chciał
 
 Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sędziowie byli innego zdania. Słowa rzucone „w gorączce kłótni” niczego nie dowodzą. Przechlewo przegrało dwa razy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
 
+### Wściekłe psy
+
+Jesienią 1896 roku w powiecie szerzyła się wścieklizna. Chorowało coraz więcej psów, a także bydło. Gospodarz Wendt z Przechlewa stracił jedenaście sztuk, a Haase z sąsiedniego [Szczytna](https://adamzorib.github.io/szczytno/#haase) siedem. Rolnicy z powiatu postanowili prosić ministra o odszkodowania. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) Czy je dostali, nie wiemy.
+
 ### Anna, której nikt nie porwał
 
 W styczniu 1898 roku do Przechlewa przyszła dziewczyna. Powiedziała, że nazywa się Anna Rutz, ma około siedemnastu lat i że w dzieciństwie porwali ją Cyganie. W gminie i przed żandarmem powtarzała wciąż to samo. Wkrótce w okolicę wjechały romskie wozy, od ośmiu do dziesięciu. Mieszkańcy uznali Romów za porywaczy i byli „bliscy linczu”. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
@@ -250,11 +254,25 @@ W Przechlewie tłum wybił okna i drzwi żydowskich kupców. Naczelnik gminy H
 
 Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
 
+### Drugi Czersk
+
+Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
+
+19 marca 1895 roku mówił o tym w sejmie w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
+
+### Detektyw z Berlina
+
+Minęło pięć lat, a zabójcy Ernsta Wintera nadal nie znaleziono. 19 maja 1905 roku jego ojciec dostał w Przechlewie telegram z Berlina. „W sprawie pańskiego syna” miał przyjechać detektyw Flock. Proszono, żeby dać mu 5600 marek zaliczki. W dwa miesiące wyjaśni, jak chłopak zginął. Do tego czasu wszystko ma zostać w tajemnicy. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+
+Dwa dni później rano detektyw przyszedł po pieniądze. Winter zagroził mu aresztem. Flock poszedł na dworzec i kupił bilet do Chojnic na pociąg o jedenastej. Nie wsiadł. Poszedł pieszo do [Sąpolna](https://adamzorib.github.io/sapolno/#detektyw1905), żeby wsiąść tam. Wieczorem jechał już w stronę Człuchowa, czwartą klasą. Tym samym pociągiem jechali Winter i żandarm Kantin, żeby go złapać. Zatrzymano go w wagonie. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
+
+Nazwisko Flock było fałszywe. Papiery, które przy nim znaleziono, były na nazwisko Zaremba z powiatu tucholskiego. Gazeta pisała, że sprawia wrażenie wystraszonego i że może jest chory psychicznie. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) W lipcu sąd w Chojnicach skazał robotnika Konstantina Zarembę na trzy lata ciężkiego więzienia. Telegram z Berlina wysłał on sam. [121](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1)
 
 ### Czy on jest ochrzczony?
 
@@ -444,7 +462,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
 
+**19 III 1895** — Poseł Hilgendorff prosi w sejmie o kolej do Przechlewa. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
+
 **VII 1895** — Gazeta opisuje proces z Berlinem o zasiłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+**XII 1896** — Rolnicy liczą straty przez wściekliznę. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4)
 
 **29 VI 1897** — Zapowiedziane poświęcenie kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
 
@@ -459,6 +481,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
 **1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+**21 V 1905** — Fałszywy detektyw chce 5600 marek od ojca zamordowanego gimnazjalisty. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
 
@@ -1037,6 +1061,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Thorner Zeitung, 15 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1) · DE  
    Dwa konie kowala Karla Osta wpadły pod lód na wiejskim jeziorze. — Odczyt ze skanu · XII 2026
+
+120. [Thorner Zeitung, 25 V 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1) · DE  
+   Wiadomość z Człuchowa z 23 maja: telegram z Berlina, fałszywy detektyw w Przechlewie, zatrzymanie w pociągu. — Odczyt ze skanu · XII 2026
+
+121. [Thorner Zeitung, 12 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549603/page/n1) · DE  
+   Wiadomość z Chojnic z 10 lipca: wyrok na Konstantina Zarembę. — Odczyt ze skanu · XII 2026
+
+122. [Der Gesellige (Grudziądz), nr 286, 5 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) · DE  
+   Zebranie rolników z powiatu: straty przez wściekliznę u Haasego ze Szczytna i Wendta z Przechlewa. — Odczyt ze skanu · XII 2026
+
+123. [Der Gesellige, 23 III 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) · DE  
+   Mowa posła Hilgendorffa z Płaszczycy w sejmie pruskim 19 marca 1895 roku o kolei z Chojnic przez Przechlewo do Bytowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
