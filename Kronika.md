@@ -198,6 +198,10 @@ W lipcu 1895 roku gazeta opisała spór Berlina z Przechlewem. Berlin chciał
 
 Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sędziowie byli innego zdania. Słowa rzucone „w gorączce kłótni” niczego nie dowodzą. Przechlewo przegrało dwa razy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
 
+### Trzecie miejsce
+
+Latem 1895 roku wybierano najlepsze małe gospodarstwa w powiecie. Był to pierwszy taki konkurs. Hoffmann z Przechlewa dostał 69 punktów i był trzeci. Przed nim byli tylko Klatte z [Kołdowa](https://adamzorib.github.io/koldowo/) i Lawrenz z [Polnicy](https://adamzorib.github.io/polnica/). Komisja chwaliła to, że gospodarze w całym powiecie zaraz po żniwach spulchniają ziemię i sieją na niej rzepak albo gorczycę. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Wściekłe psy
 
 Jesienią 1896 roku w powiecie szerzyła się wścieklizna. Chorowało coraz więcej psów, a także bydło. Gospodarz Wendt z Przechlewa stracił jedenaście sztuk, a Haase z sąsiedniego [Szczytna](https://adamzorib.github.io/szczytno/#haase) siedem. Rolnicy z powiatu postanowili prosić ministra o odszkodowania. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) Czy je dostali, nie wiemy.
@@ -220,7 +224,7 @@ Wiadomość o dziewczynie z Koczały w gazecie z Elbląga. [47](https://arch
 
 Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
-Kościół miał gorsze szczęście. Zjadł go grzyb. W 1911 roku poświęcono nowy. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Sześć lat później poświęcono jednak nowy kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
 ![Drzwi drugiego kościoła](assets/portal2026.webp)
 
@@ -465,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 III 1895** — Poseł Hilgendorff prosi w sejmie o kolej do Przechlewa. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
 
 **VII 1895** — Gazeta opisuje proces z Berlinem o zasiłek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+**VIII 1895** — Hoffmann trzeci w konkursie gospodarstw. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **XII 1896** — Rolnicy liczą straty przez wściekliznę. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4)
 
@@ -1073,6 +1079,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Der Gesellige, 23 III 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) · DE  
    Mowa posła Hilgendorffa z Płaszczycy w sejmie pruskim 19 marca 1895 roku o kolei z Chojnic przez Przechlewo do Bytowa. — Odczyt ze skanu · XII 2026
+
+124. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+125. [„Thorner Zeitung”, Toruń, lipiec 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) · DE  
+   Wiadomość z Przechlewa z 26 lipca: zgoda na naprawę kościoła — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
