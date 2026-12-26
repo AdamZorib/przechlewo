@@ -18,7 +18,7 @@ Pan wsi Ulrich von Lichtenberg daje Tempelynowi sześć łanów. Dwa fragmenty d
 
 ### Pan wsi zostaje Krzyżakiem
 
-Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w [Człuchowie](https://adamzorib.github.io/czluchow/) zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
+Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w Człuchowie zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
 
 ### Sołtys prosi o nowy papier
 
@@ -274,11 +274,17 @@ Wiadomość o dziewczynie z Koczały w gazecie z Elbląga. [47](https://arch
 
 Rok później u Kundego paliło się znowu. W nocy na 1 września 1899 roku spłonęła murowana stodoła. Po pierwszym pożarze trzymał w niej bydło, około sześćdziesięciu krów. Nie uratowano ani jednej. Wiał wiatr, ale mieszkańcy nie pozwolili ogniowi przejść dalej. Gazeta napisała, że wieś potrzebuje drugiej, nowoczesnej sikawki. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
+W 1911 roku we wsi działała już straż ochotnicza. Budowała remizę albo dopiero miała ją zbudować. Na początku czerwca gazeta podała, że zakład ubezpieczeń od ognia z Gdańska dał jej na to 250 marek. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_130_166228/page/n4)
+
 ### Grzyb i organy
 
 Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
-Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Sześć lat później poświęcono jednak nowy kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+
+![„Die Einweihung der evangelischen Kirche”](assets/u_kosciol1911.webp)
+
+Po polsku: poświęcenie kościoła ewangelickiego. Prechlau to dawna nazwa Przechlewa. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
 
 ![Drzwi drugiego kościoła](assets/portal2026.webp)
 
@@ -357,6 +363,14 @@ W połowie marca gazeta podała, że mistrz kowalski Karl Ost z Przechlewa str
 Przechlewo ma w tej tabeli numer 66. Nagłówek i wiersze zestawiliśmy z jednej strony. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Trochę ponad połowa mieszkańców to byli katolicy mówiący po niemiecku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+### Cech z nakazu
+
+Pod koniec czerwca 1911 roku gazeta podała, że naczelnik rejencji zarządził wspólny cech dla młynarzy z całego powiatu. Był to cech przymusowy. Każdy młynarz musiał do niego należeć. Cech miał ruszyć 1 października, z siedzibą w Przechlewie. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_153_166251/page/n5) Czy naprawdę zaczął działać, nie wiemy.
+
+### Kierowca się zatrzymał
+
+W niedzielę 5 listopada 1911 roku wieczorem napadnięto na samochód na szosie z Przechlewa do [Człuchowa](https://adamzorib.github.io/czluchow/#auto1911). Napastników było troje. Kierowca się zatrzymał, złapał kobietę i zawiózł ją na policję. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4) Dwadzieścia lat wcześniej też napadnięto w lesie listonosza, który wracał do Przechlewa.
 
 ### Pies ratuje owce
 
@@ -590,7 +604,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1897** — Sołtys Hintz szuka dekarza. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10)
 
-**29 VI 1897** — Zapowiedziane poświęcenie kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
+**29 VI 1897** — Poświęcenie pierwszego kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
 
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
@@ -620,7 +634,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1911** — Poświęcenie drugiego kościoła ewangelickiego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html)
+**29 VI 1911** — Poświęcenie drugiego kościoła ewangelickiego. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
+
+**1 X 1911** — Od tego dnia ma działać przymusowy cech młynarzy z siedzibą w Przechlewie. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_153_166251/page/n5)
+
+**5 XI 1911** — Napad na samochód na szosie z Przechlewa do Człuchowa. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4)
 
 **29 IV 1912** — Szkielet pod płotem. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4)
 
@@ -1305,6 +1323,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 155. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
    S. 52, poz. 435–436: J. Hilgendorff, Rittergutsbesitzer, Platzig, i W. Neubauer, Rentier, Prechlau, po 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+156. [„Die Presse”, Toruń, nr 156, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) · DE  
+   Wiadomość z Przechlewa z 29 czerwca: poświęcenie kościoła ewangelickiego — Odczyt ze skanu · XII 2026
+
+157. [„Die Presse”, Toruń, nr 130, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_130_166228/page/n4) · DE  
+   Wiadomość z prowincji z 2 czerwca: pieniądze dla straży pożarnych — Odczyt ze skanu · XII 2026
+
+158. [„Die Presse”, Toruń, nr 153, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_153_166251/page/n5) · DE  
+   Wiadomość z Człuchowa z 28 czerwca: przymusowy cech młynarzy — Odczyt ze skanu · XII 2026
+
+159. [„Die Presse”, Toruń, nr 162, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) · DE  
+   Wiadomość z Przechlewa z 9 lipca: odznaczenia po poświęceniu kościoła — Odczyt ze skanu · XII 2026
+
+160. [„Die Presse”, Toruń, nr 264, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4) · DE  
+   Wiadomość z Człuchowa z 7 listopada: napad na samochód — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
