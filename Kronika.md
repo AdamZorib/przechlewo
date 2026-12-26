@@ -272,6 +272,14 @@ Tej jesieni brakowało w Przechlewie mieszkań. Dlatego nie przeniesiono tu z 
 
 Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
 
+### Pięćdziesiąt butelek
+
+Berlińska firma Johanna Hoffa sprzedawała piwo słodowe z żelazem. Miało wzmacniać ludzi osłabionych i anemicznych. W reklamach firma drukowała listy klientów. Jeden przyszedł z Przechlewa i miał datę 10 października 1893 roku. Żona pastora Hartwiga prosiła w nim o pięćdziesiąt butelek. Pisała, że przy niedokrwistości takie piwo „działa lepiej niż lekarstwo”. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) Rok później gazety nadal drukowały ten list. [244](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) Czy firma czegoś w nim nie zmieniła, nie wiemy.
+
+![List w reklamie piwa](assets/u_piwo1893r.webp)
+
+List z Przechlewa z 10 października 1893 roku, wydrukowany w reklamie. Podpisała go „Frau Prediger Hartwig”, czyli żona pastora. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
+
 ### Pierwszy król strzelców
 
 W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczył mu kupiec Nagel. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) 19 sierpnia było święto. Najlepiej strzelał młynarz Theullières i został królem. Za nim byli leśnik Klapsch z Prechlauermühle, dzisiejszego Przechlewka, i nauczyciel Wolfram. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) To pierwszy król strzelców z Przechlewa, jakiego znamy.
@@ -334,7 +342,7 @@ W 1911 roku we wsi działała już straż ochotnicza. Budowała remizę albo d
 
 ### Grzyb i organy
 
-Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Latem 1890 roku gazeta pisała, że budowa zacznie się już za rok. Dużą sumę obiecało Towarzystwo Gustawa Adolfa, a część zebrano w kościelnych zbiórkach. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2)
+Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Latem 1890 roku gazeta pisała, że budowa zacznie się już za rok. Dużą sumę obiecało Towarzystwo Gustawa Adolfa, a część zebrano w kościelnych zbiórkach. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) W grudniu 1897 roku gazeta z Królewca podała, że pastor Hartwig odchodzi do Sobowidza pod Gdańskiem. Na jego miejsce przyszedł pastor Borowski, właśnie z Sobowidza. [245](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
 
 We wtorek 20 września 1898 roku w nowym kościele miał doroczne święto powiatowy oddział Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. Cała wieś była we flagach. Pastorzy, landrat i rada kościelna przeszli razem z plebanii do kościoła. Zebrano 50 marek. Dary dostali ewangelicy z Przechlewa, [Brzezia](https://adamzorib.github.io/brzezie/) i [Międzyborza](https://adamzorib.github.io/miedzyborz/). [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
@@ -390,7 +398,9 @@ Rok później chciał to powtórzyć. Rodzice nie żałowali pieniędzy na kosti
 
 W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Jego ojciec był w Przechlewie przedsiębiorcą budowlanym. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195) Antysemici rozpuścili stare kłamstwo, że Żydzi zabijają z powodów religijnych. Sprawcy nigdy nie znaleziono. [55](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
 
-W Przechlewie tłum wybił okna i drzwi żydowskich kupców. Naczelnik gminy Hinz kilka razy telegrafował po pomoc. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) Urzędowy komunikat uznał część doniesień za przesadzone, ale zajścia potwierdził. Do Przechlewa przysłano dodatkowych żandarmów. [54](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) Pastor Borowski napisał do gazety, że prośby Żydów o wojsko są „po prostu śmieszne”, a krzyczą tylko wyrostki, w gruncie rzeczy nieszkodliwi. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195)
+W Przechlewie najgorzej było 17 kwietnia, we wtorek po Wielkanocy. Tłum rozbił wystawy i drzwi prawie wszystkich żydowskich kupców. Miejscowa policja nie umiała obronić ani ludzi, ani sklepów. Naczelnik gminy Hinz kilka razy telegrafował po pomoc. Późnym wieczorem nadszedł do Człuchowa jeszcze jeden telegram z Przechlewa, z prośbą o żandarmów. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) Urzędowy komunikat uznał część doniesień za przesadzone, ale zajścia potwierdził. Do Przechlewa przysłano dodatkowych żandarmów. [54](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) Pastor Borowski napisał do gazety, że prośby Żydów o wojsko są „po prostu śmieszne”, a krzyczą tylko wyrostki, w gruncie rzeczy nieszkodliwi. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195)
+
+To nie był koniec. Na początku maja był w Przechlewie jarmark na bydło i kram. Zjechali ludzie z całej okolicy. Gazeta antysemitów pisała o tysięcznym tłumie, który wrzeszczał „Hep-Hep”. Tak od dawna krzyczano na Żydów. Około pięciu żandarmów nie dało sobie rady. Kilku żydowskich handlarzy, wśród nich rzeźnik, zwinęło stragany już przed południem. Gazeta zapewniała, że nikogo nie pobito i niczego nie zniszczono. [246](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) Sama jednak szczuła na Żydów, więc nie wiemy, czy to prawda.
 
 Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
 
@@ -806,6 +816,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1893** — Setki robotników przychodzą na zebranie, którego nie było. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
+**10 X 1893** — Żona pastora Hartwiga zamawia pięćdziesiąt butelek piwa z żelazem. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
+
 **II 1894** — Powstaje bractwo strzeleckie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4)
 
 **III 1894** — Właściciel majątku Zawadda znajduje u siebie wapno. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2)
@@ -826,6 +838,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VI 1897** — Poświęcenie pierwszego kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
 
+**XII 1897** — Pastor Borowski zastępuje pastora Hartwiga. [245](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
+
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 **20 IX 1898** — Święto Towarzystwa Gustawa Adolfa w nowym kościele. [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
@@ -840,15 +854,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1900** — Gazeta drukuje list żydowskiego nauczyciela. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
 
-**wiosna 1900** — Tłum wybija okna żydowskich kupców. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223)
+**17 IV 1900** — Tłum rozbija wystawy i drzwi żydowskich kupców. [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3)
+
+**początek V 1900** — Tłum krzyczy na żydowskich handlarzy na jarmarku. [246](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1)
 
 **V 1900** — Kupiec Sello skarży się na Hinza do rejencji. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3)
 
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
 **III 1902** — Majątek kupują Waubke i Plut. [236](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5)
-
-**1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
 **X 1902** — Prokurator w Berlinie: to, co mówiono o Eisenstädcie, jest nieprawdą. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3)
 
@@ -1865,6 +1879,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 241. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
    S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+
+242. [Saale-Zeitung (Halle), 21 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) · DE  
+   S. 3, „Zum Konitzer Mord”: najgorzej było 17 kwietnia. Rozbito prawie wszystkie wystawy i drzwi żydowskich kupców. Miejscowa policja nie dała rady, późnym wieczorem przyszedł jeszcze jeden telegram z prośbą o żandarmów. — Tekst rozpoznany maszynowo · XII 2026
+
+243. [Tägliche Rundschau, 28 X 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) · DE  
+   S. 12, reklama piwa słodowego z żelazem firmy Johann Hoff. List „Frau Prediger Hartwig”, Prechlau b. Schlochau, 10 X 1893: prosi o 50 butelek, „bei Blutarmuth besser wie Medicin wirkt”. — Odczyt ze skanu · XII 2026
+
+244. [Der Reichsbote, 7 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) · DE  
+   S. 10, ta sama reklama i ten sam list, już bez daty. — Odczyt ze skanu · XII 2026
+
+245. [Königsberger Hartungsche Zeitung, 11 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5) · DE  
+   S. 5, obsada parafii: do Sobbowitz pastor Hartwig z Prechlau, do Prechlau pastor Borowski z Sobbowitz. — Odczyt ze skanu · XII 2026
+
+246. [Staatsbürger-Zeitung, gazeta antysemitów, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) · DE  
+   S. 1, wiadomość z Chojnic z 2 maja: jarmark na bydło i kram w Przechlewie, tłum krzyczy „Hep-Hep”, około pięciu żandarmów, handlarze zwijają stragany przed południem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
