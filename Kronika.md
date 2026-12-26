@@ -278,7 +278,17 @@ W 1911 roku we wsi działała już straż ochotnicza. Budowała remizę albo d
 
 ### Grzyb i organy
 
-Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
+Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
+
+We wtorek 20 września 1898 roku w nowym kościele miał doroczne święto powiatowy oddział Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. Cała wieś była we flagach. Pastorzy, landrat i rada kościelna przeszli razem z plebanii do kościoła. Zebrano 50 marek. Dary dostali ewangelicy z Przechlewa, [Brzezia](https://adamzorib.github.io/brzezie/) i [Międzyborza](https://adamzorib.github.io/miedzyborz/). [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
+![„Der Ort prangte im reichsten Flaggenschmuck”](assets/u_swieto1898.webp)
+
+Po polsku: wieś była cała we flagach. Święto Towarzystwa Gustawa Adolfa. [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
+W niedzielę 30 października pastor Borowski pobłogosławił w kościele Knopa i jego żonę. Obchodzili jubileusz ślubu. Gazeta nie napisała, który. Mieszkali w Sorge. To najpewniej Jeziorna, folwark koło [Szczytna](https://adamzorib.github.io/szczytno/). Takiej uroczystości w nowym kościele jeszcze nie było. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317)
+
+Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
 Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
@@ -328,7 +338,7 @@ Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Pł
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
@@ -357,6 +367,8 @@ W połowie marca gazeta podała, że mistrz kowalski Karl Ost z Przechlewa str
 ### Miasteczko bez praw miejskich
 
 „Przechlewo czyni wrażenie wsi bardzo porządnej, jakoby małego miasteczka”, napisał w 1909 roku historyk Konstanty Kościński. Wyliczył aptekę, lekarza, inspektora szkolnego i dobre drogi. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Już w 1897 roku A. Utke ogłaszał w gazecie sprzedaż domu ze starą farbiarnią „w większym miasteczku targowym”. [46](https://www.digitale-sammlungen.de/de/view/bsb11796270?page=510)
+
+Od 1 października 1898 roku miała tu też działać królewska kasa leśna, taka jak w [Kołdowie](https://adamzorib.github.io/koldowo/#kasalesna). [163](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) Pod koniec roku jej kasjerem został na stałe von Oertzen, dawny rotmistrz, czyli oficer jazdy. [164](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_306_259371/page/n4)
 
 ![201 domów](assets/spis1910.webp)
 
@@ -608,9 +620,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+**20 IX 1898** — Święto Towarzystwa Gustawa Adolfa w nowym kościele. [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+
 **24 IX 1898** — Pożar w majątku Kundego. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287)
 
 **30 IX 1898** — Gazeta: z Przechlewa można już zadzwonić do Człuchowa. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+**30 X 1898** — Pierwszy jubileusz małżeński w nowym kościele. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317)
 
 **1 IX 1899** — Kundemu płonie sześćdziesiąt krów. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
@@ -1341,6 +1357,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 66: Prechlau, oba wyznania („par.”), cztery posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+162. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 21 września: święto Towarzystwa Gustawa Adolfa w nowym kościele w Przechlewie — Odczyt ze skanu · XII 2026
+
+163. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 września: od 1 października trzy kasy leśne zamiast dwóch — Odczyt ze skanu · XII 2026
+
+164. [„Der Gesellige”, Grudziądz, nr 306, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_306_259371/page/n4) · DE  
+   Zmiany w administracji lasów: rotmistrz von Oertzen na stałe kasjerem w Przechlewie — Odczyt ze skanu · XII 2026
+
+165. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 maja: mieszkańcy usuwają paliki planowanej kolei Człuchów–Słosinko — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
