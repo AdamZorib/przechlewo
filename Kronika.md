@@ -560,6 +560,8 @@ Na listach z 1914 roku: Albert Schulz II, Franz Heldt, Franz Held, Paul Blank,
 
 Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na liście z 21 października. Pułk jest ten sam, więc to najpewniej jeden człowiek. Emil Priebe był ranny na listach z lutego 1915 i ze stycznia 1917 roku. W lipcu 1917 roku podano, że nie żyje. [153](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+5 lutego 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji posesję małżeństwa Segler z Przechlewa. Działka miała tylko 21 arów, ale stały na niej budynki. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) Czy doszło do sprzedaży, nie wiemy.
+
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
 ### W nocy do apteki
@@ -1978,6 +1980,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 256. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
    S. 4: „W sklepie bez adresu”, reportaż Piotra Furtaka o sklepie w autobusie. — Tekst rozpoznany maszynowo · XII 2026
+
+257. [„Die Presse”, Toruń, nr 25, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich w lutym 1917 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
