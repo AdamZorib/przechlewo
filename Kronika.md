@@ -20,6 +20,12 @@ Pan wsi Ulrich von Lichtenberg daje Tempelynowi sześć łanów. Dwa fragmenty d
 
 Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku był w Człuchowie zastępcą [komtura](https://adamzorib.github.io/czarne/slownik.html#komtur). Tak uważa wydawca dokumentów, ksiądz Paul Panske. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej tłumaczy, dlaczego wieś przeszła na własność zamku.
 
+### Własnego młyna nie było
+
+25 września 1374 roku młynarz Heinrich Kulebabe dostał młyn w Szczytnie. Płacił sześć marek rocznie. Żeby było mu łatwiej, komtur kazał Przechlewu mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie umieli powiedzieć, z jakich jest czasów. [6](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
+
 ### Sołtys prosi o nowy papier
 
 13 lipca 1377 roku na zamek przyszedł sołtys Heyne Carbow z mieszkańcami. Wieś należała teraz do zakonu, więc prosili o odnowienie [przywileju](https://adamzorib.github.io/czarne/slownik.html#przywilej). Pierwszym świadkiem był „pan Ulrich”, zapewne ten sam, który kiedyś był tu panem. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -27,12 +33,6 @@ Ulrich von Lichtenberg sam wstąpił potem do zakonu. Najpóźniej od 1372 roku
 Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym [Pakotulsku](https://adamzorib.github.io/pakotulsko/), po niemiecku Pagdanzig.
 
 Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [84](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
-
-### Własnego młyna nie było
-
-25 września 1374 roku młynarz Heinrich Kulebabe dostał młyn w Szczytnie. Płacił sześć marek rocznie. Żeby było mu łatwiej, komtur kazał Przechlewu mleć zboże u niego, „i nigdzie indziej”. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Własnego młyna wieś najpewniej jeszcze nie miała. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
-
-Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie umieli powiedzieć, z jakich jest czasów. [6](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
 
 ## 1454–1772 · „Z krzywdą sąsiadów swoich”
 
@@ -122,7 +122,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [112](https://
 
 ### Chore bydło i owce
 
-29 listopada 1841 roku urząd ogłosił, że w Przechlewie jest zaraza. Bydło miało pryszczycę, a owce ospę i świerzb. Wieś zamknięto dla handlu owcami, wełną, skórami, sianem i słomą. [216](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) Jak długo to trwało, nie wiemy.
+29 listopada 1841 roku urząd ogłosił, że w Przechlewie jest zaraza. Bydło miało pryszczycę, a owce ospę i świerzb. Wieś zamknięto dla handlu owcami, wełną, skórami, sianem i słomą. [213](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) Jak długo to trwało, nie wiemy.
 
 ### Chłopiec z jeziora
 
@@ -140,7 +140,7 @@ W 1847 roku nauczyciel Haub z Chojnic wydał spis dzikich roślin z okolicy.
 
 W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
-Po trzydziestu latach poczcie było za ciasno. Wynajmowała pomieszczenia, które już nie wystarczały. W lipcu 1890 roku gazeta podała, że w Przechlewie zaczęto stawiać nowy budynek pocztowy. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+Po trzydziestu latach poczcie było za ciasno. Wynajmowała pomieszczenia, które już nie wystarczały. W lipcu 1890 roku gazeta podała, że w Przechlewie zaczęto stawiać nowy budynek pocztowy. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
 ### Sołectwo pod młotkiem
 
@@ -164,21 +164,21 @@ Rok zaczął się wojną z Francją. 17 lutego niemiecki kapelan pochował tam 
 
 W 1876 roku towarzystwo rolnicze poprosiło parlament w Berlinie o telegraf dla Przechlewa. [31](https://www.digitale-sammlungen.de/de/view/bsb11327903?page=1014) Rok później wieś szukała lekarza przez berlińską gazetę medyczną. Obiecywała, że praktyka będzie się opłacać. Zgłoszenia zbierał aptekarz Boie. [32](https://www.digitale-sammlungen.de/de/view/bsb11350470?page=680)
 
-W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden po drugim i wieś szukała następnego. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
+W 1883 roku ukazało się nowe ogłoszenie. Dwaj lekarze zmarli krótko jeden po drugim i wieś szukała następnego. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941) W sierpniu tego samego roku urzędowa gazeta z Berlina podała, że osiadł tu doktor Harguth. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVM2NWIMW5OWFDYUXXFC2S42GDSAQFPI?issuepage=2)
 
 Jednym ze zmarłych był najpewniej Joseph Gatz. Maturę zdał w Chojnicach w 1866 roku. Spis tej szkoły z 1886 roku mówi, że był lekarzem w Przechlewie i już nie żył. Leczył tu wtedy inny jej wychowanek, Albert Harguth. [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
 Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawał maturę w Chojnicach, jego ojciec już nie żył. Konrad też wybrał medycynę. [97](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78)
 
-Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) W listopadzie 1910 roku gazeta podała, że doktor Wilcke odchodzi. Pomagał tu lekarzowi powiatowemu. Od 1 grudnia miał sam być lekarzem powiatowym w Genthin. [175](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5)
+Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) W listopadzie 1910 roku gazeta podała, że doktor Wilcke odchodzi. Pomagał tu lekarzowi powiatowemu. Od 1 grudnia miał sam być lekarzem powiatowym w Genthin. [172](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5)
 
 ### Wspólna kasa i wspólny prąd
 
-29 stycznia 1884 roku w Przechlewie powstała wspólna kasa pożyczkowa dla Przechlewa i [Pawłówka](https://adamzorib.github.io/pawlowko/). Przyjmowała oszczędności i pożyczała na procent. Członkowie razem ręczyli za jej długi. Na czele stanął właściciel ziemski Julius Wendt, a zastępcą był zarządca Wilhelm Klein z Pawłówka. W zarządzie zasiedli też Carl Rudnick, Johann Lietz i stolarz Carl Knop. Rachunki prowadził nauczyciel. Gazeta wydrukowała nazwisko Galor, ale to najpewniej Theodor Galow z tutejszej szkoły. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+29 stycznia 1884 roku w Przechlewie powstała wspólna kasa pożyczkowa dla Przechlewa i [Pawłówka](https://adamzorib.github.io/pawlowko/). Przyjmowała oszczędności i pożyczała na procent. Członkowie razem ręczyli za jej długi. Na czele stanął właściciel ziemski Julius Wendt, a zastępcą był zarządca Wilhelm Klein z Pawłówka. W zarządzie zasiedli też Carl Rudnick, Johann Lietz i stolarz Carl Knop. Rachunki prowadził nauczyciel. Gazeta wydrukowała nazwisko Galor, ale to najpewniej Theodor Galow z tutejszej szkoły. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
-W maju 1901 roku do zarządu wszedł majster budowlany Paul Butzke, właściciel tartaku. Kasa miała wtedy w księdze sądu numer trzeci. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) Pod tym samym numerem była w 1935 roku „Darlehnsbank Raiffeisen”. To najpewniej ta sama kasa pod nową nazwą. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Pośredniczyła wtedy też w handlu i pomagała wspólnie używać maszyn. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Ostatnie ogłoszenie, jakie znamy, jest z marca 1942 roku. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20)
+W maju 1901 roku do zarządu wszedł majster budowlany Paul Butzke, właściciel tartaku. Kasa miała wtedy w księdze sądu numer trzeci. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) Pod tym samym numerem była w 1935 roku „Darlehnsbank Raiffeisen”. To najpewniej ta sama kasa pod nową nazwą. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Pośredniczyła wtedy też w handlu i pomagała wspólnie używać maszyn. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Ostatnie ogłoszenie, jakie znamy, jest z marca 1942 roku. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20)
 
-Prąd też sprowadzano razem. 23 lutego 1921 roku spisano w Przechlewie statut spółdzielni, która miała rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. Prowadził ją Bolislaus von Zworowsky, a zastępował go Georg Hotter. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Kiedy we wsi zaświeciły pierwsze żarówki, nie wiemy.
+Prąd też sprowadzano razem. 23 lutego 1921 roku spisano w Przechlewie statut spółdzielni, która miała rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. Prowadził ją Bolislaus von Zworowsky, a zastępował go Georg Hotter. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Kiedy we wsi zaświeciły pierwsze żarówki, nie wiemy.
 
 ### Stu czterdziestu dwóch uczniów
 
@@ -196,29 +196,29 @@ Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko B
 
 ### Nawóz na spółkę
 
-24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Przechlewo połączono z [Pawłówkiem](https://adamzorib.github.io/pawlowko/#zwiazki1889). Przewodniczył Hintz z Przechlewa. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Tak samo nazywał się sołtys, który w listopadzie 1890 roku rozwiązał zebranie wyborców. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1)
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Przechlewo połączono z [Pawłówkiem](https://adamzorib.github.io/pawlowko/#zwiazki1889). Przewodniczył Hintz z Przechlewa. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Tak samo nazywał się sołtys, który w listopadzie 1890 roku rozwiązał zebranie wyborców. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1)
 
 ### Dwustu ludzi w zbożu
 
-W niedzielę 13 lipca 1890 roku po okolicy rozeszła się wieść, że w zbożu ukrywa się morderca. Miał siedzieć na polach dwóch majątków: Prechlauermühle, dzisiejszego Przechlewka, i Eichenfelde. Rok wcześniej wyznaczono za niego 300 marek nagrody. Ostatnio widziano go podobno w Przechlewku i w Żołnie, wtedy Eisenbrück. Prosił tam o jedzenie. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+W niedzielę 13 lipca 1890 roku po okolicy rozeszła się wieść, że w zbożu ukrywa się morderca. Miał siedzieć na polach dwóch majątków: Prechlauermühle, dzisiejszego Przechlewka, i Eichenfelde. Rok wcześniej wyznaczono za niego 300 marek nagrody. Ostatnio widziano go podobno w Przechlewku i w Żołnie, wtedy Eisenbrück. Prosił tam o jedzenie. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
-Szukało go trzech żandarmów i około dwustu ludzi. Nie znaleźli nikogo. Gazeta z Grudziądza napisała, że cała okolica jest wzburzona. Podała też opis: człowiek krępy, z twarzą opuchniętą i pełną blizn. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) Kim był i czy naprawdę to jego widziano, nie wiemy.
+Szukało go trzech żandarmów i około dwustu ludzi. Nie znaleźli nikogo. Gazeta z Grudziądza napisała, że cała okolica jest wzburzona. Podała też opis: człowiek krępy, z twarzą opuchniętą i pełną blizn. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) Kim był i czy naprawdę to jego widziano, nie wiemy.
 
 ![„Drei Gendarme und gegen zweihundert Menschen”](assets/u_oblawa1890.webp)
 
-Po polsku: trzech żandarmów i około dwustu ludzi. Wiadomość z 15 lipca 1890 roku. Na końcu jest zdanie o nowej poczcie. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+Po polsku: trzech żandarmów i około dwustu ludzi. Wiadomość z 15 lipca 1890 roku. Na końcu jest zdanie o nowej poczcie. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
 ### Raki znad Renu
 
-W 1890 roku w Brdzie i w jeziorach nad nią prawie nie było raków. Wyniszczyła je zaraza. Kilku większych właścicieli sprowadziło raki aż znad Renu i wpuściło je do wody. Dużo zdechło po drodze. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+W 1890 roku w Brdzie i w jeziorach nad nią prawie nie było raków. Wyniszczyła je zaraza. Kilku większych właścicieli sprowadziło raki aż znad Renu i wpuściło je do wody. Dużo zdechło po drodze. [199](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
 
 ![Raki, pszczoły i 110 członków](assets/u_raki1890.webp)
 
-Wiadomości z powiatu człuchowskiego z 15 sierpnia 1890 roku. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+Wiadomości z powiatu człuchowskiego z 15 sierpnia 1890 roku. [199](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
 
-W tej samej wiadomości, z sierpnia, są też nowiny z Przechlewa. Jeden z najlepszych koni gospodarza L. pasł się za blisko uli. Pszczoły tak go pożądliły, że wkrótce padł. Związek byłych żołnierzy miał już 110 członków. Postanowił, że 7 września razem ze szkołami z okolicy uczci w lesie majątku Zawada rocznicę bitwy pod Sedanem. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) W tej bitwie, w 1870 roku, Niemcy pokonali Francję.
+W tej samej wiadomości, z sierpnia, są też nowiny z Przechlewa. Jeden z najlepszych koni gospodarza L. pasł się za blisko uli. Pszczoły tak go pożądliły, że wkrótce padł. Związek byłych żołnierzy miał już 110 członków. Postanowił, że 7 września razem ze szkołami z okolicy uczci w lesie majątku Zawada rocznicę bitwy pod Sedanem. [199](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) W tej bitwie, w 1870 roku, Niemcy pokonali Francję.
 
-Jesienią powiatowe towarzystwo rolnicze postanowiło kupić dla Przechlewa maszynę do czyszczenia zboża i urządzić tu stację knurów. [203](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
+Jesienią powiatowe towarzystwo rolnicze postanowiło kupić dla Przechlewa maszynę do czyszczenia zboża i urządzić tu stację knurów. [200](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
 
 ### Rozbite zebranie
 
@@ -226,9 +226,9 @@ Jesienią powiatowe towarzystwo rolnicze postanowiło kupić dla Przechlewa masz
 
 Ksiądz powołał się na urzędowe potwierdzenie zgłoszenia. „Mam to tutaj czarno na białym”, odpowiedział i kazał obcym wyjść. Nikt się nie ruszył. Poprosił więc landrata o pomoc. „Rozwiązuję zebranie”, usłyszał. Gdy ktoś powtórzył to głośno, landrat zaprzeczył: „Nie rozwiązałem”. Tak opisali to ci, którzy złożyli protest. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Landrat mówił potem, że wcale nie zamierzał rozbijać zebrania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
-Zebranie opisano też w wiadomości do gazety, napisanej następnego dnia. Wchodziło się na nie z kartą wstępu. Część przybyłych jej nie miała. Ksiądz i sam kandydat liberałów, Neukirch z Chojnic, kazali im wyjść. Neukirch ostrzegł, że kto zostanie, będzie miał sprawę w prokuraturze. „W takim razie muszę rozwiązać zebranie”, powiedział landrat. „Rozwiązuję zebranie w imieniu policji”, dodał sołtys Hintz. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Słowa sołtysa są także w proteście. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Zebrani uważali, że mówi to na polecenie landrata. Trzy razy krzyknęli na cześć kandydata i powoli wyszli. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) W 1892 roku Hintz zeznał, że landrat go nie namawiał. Sala była pełna i bał się zamieszania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+Zebranie opisano też w wiadomości do gazety, napisanej następnego dnia. Wchodziło się na nie z kartą wstępu. Część przybyłych jej nie miała. Ksiądz i sam kandydat liberałów, Neukirch z Chojnic, kazali im wyjść. Neukirch ostrzegł, że kto zostanie, będzie miał sprawę w prokuraturze. „W takim razie muszę rozwiązać zebranie”, powiedział landrat. „Rozwiązuję zebranie w imieniu policji”, dodał sołtys Hintz. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Słowa sołtysa są także w proteście. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Zebrani uważali, że mówi to na polecenie landrata. Trzy razy krzyknęli na cześć kandydata i powoli wyszli. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) W 1892 roku Hintz zeznał, że landrat go nie namawiał. Sala była pełna i bał się zamieszania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
-Drugie zebranie miało być o siódmej wieczorem. Też się nie odbyło. Naczelnik okręgu poświadczył najpierw na piśmie, że zgłoszenie jest w porządku. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Potem uznał, że przyszło za późno. Trzeba je było złożyć dobę wcześniej. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+Drugie zebranie miało być o siódmej wieczorem. Też się nie odbyło. Naczelnik okręgu poświadczył najpierw na piśmie, że zgłoszenie jest w porządku. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Potem uznał, że przyszło za późno. Trzeba je było złożyć dobę wcześniej. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
 ![Protest w parlamencie](assets/zebranie1890.webp)
 
@@ -238,9 +238,9 @@ Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod
 
 ### Osiem fenigów za litr
 
-W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W styczniu 1894 roku wieś miała już mleczarnię parową. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) Pewnie była to ta sama.
+W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W styczniu 1894 roku wieś miała już mleczarnię parową. [174](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) Pewnie była to ta sama.
 
-2 marca 1904 roku spisano statut spółdzielni, która miała jak najlepiej sprzedawać mleko swoich członków. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/), a siedzibę w Przechlewie. W zarządzie byli sami właściciele dużych majątków. Przewodniczył Hans Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/), a pomagał mu Robert Hilgendorff z Płaszczycy. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) W 1912 roku Hieronymus Landmesser miał we wsi własną „Pierwszą przechlewską mleczarnię parową”. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) Czy to ta z 1891 roku, nie wiemy.
+2 marca 1904 roku spisano statut spółdzielni, która miała jak najlepiej sprzedawać mleko swoich członków. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/), a siedzibę w Przechlewie. W zarządzie byli sami właściciele dużych majątków. Przewodniczył Hans Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/), a pomagał mu Robert Hilgendorff z Płaszczycy. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) W 1912 roku Hieronymus Landmesser miał we wsi własną „Pierwszą przechlewską mleczarnię parową”. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) Czy to ta z 1891 roku, nie wiemy.
 
 ### Kula spod Torgau
 
@@ -266,27 +266,27 @@ Wdowy starały się o odszkodowanie z ubezpieczenia od wypadków. Latem 1894 
 
 W lipcu 1893 roku gazeta zapowiedziała święto w Przechlewie. Męskie towarzystwo gimnastyczne miało rok. 16 lipca chciało poświęcić sztandar i urządzić wielki pokaz ćwiczeń. Mieli przyjechać między innymi gimnastycy z Człuchowa, Chojnic, Sępólna, [Debrzna](https://adamzorib.github.io/debrzno/) i Czarnego. [166](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) Jak się udało, nie wiemy.
 
-### Drożej niż w mieście
+### Ulotki i drogie mieszkania
 
 W sierpniu 1893 roku socjaldemokraci, czyli partia robotnicza, rozrzucili w Przechlewie i okolicy ulotki. Zapraszali na zebranie we wsi. Księża ostrzegali w kazaniach, żeby nie iść. Po nabożeństwie i tak przyszły setki robotników. Zebrania jednak nie było, zapewnił naczelnik okręgu, baron von der Goltz. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
 Tej jesieni brakowało w Przechlewie mieszkań. Dlatego nie przeniesiono tu z Człuchowa urzędu podatkowego. Lepsze mieszkania były też dużo droższe niż w mieście. [144](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_252_246326/page/n4)
 
-### Wapno pod stopami
-
-Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
-
 ### Pięćdziesiąt butelek
 
-Berlińska firma Johanna Hoffa sprzedawała piwo słodowe z żelazem. Miało wzmacniać ludzi osłabionych i anemicznych. W reklamach firma drukowała listy klientów. Jeden przyszedł z Przechlewa i miał datę 10 października 1893 roku. Żona pastora Hartwiga prosiła w nim o pięćdziesiąt butelek. Pisała, że przy niedokrwistości takie piwo „działa lepiej niż lekarstwo”. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) Rok później gazety nadal drukowały ten list. [244](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) Czy firma czegoś w nim nie zmieniła, nie wiemy.
+Berlińska firma Johanna Hoffa sprzedawała piwo słodowe z żelazem. Miało wzmacniać ludzi osłabionych i anemicznych. W reklamach firma drukowała listy klientów. Jeden przyszedł z Przechlewa i miał datę 10 października 1893 roku. Żona pastora Hartwiga prosiła w nim o pięćdziesiąt butelek. Pisała, że przy niedokrwistości takie piwo „działa lepiej niż lekarstwo”. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) Rok później gazety nadal drukowały ten list. [241](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) Czy firma czegoś w nim nie zmieniła, nie wiemy.
 
 ![List w reklamie piwa](assets/u_piwo1893r.webp)
 
-List z Przechlewa z 10 października 1893 roku, wydrukowany w reklamie. Podpisała go „Frau Prediger Hartwig”, czyli żona pastora. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
+List z Przechlewa z 10 października 1893 roku, wydrukowany w reklamie. Podpisała go „Frau Prediger Hartwig”, czyli żona pastora. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
 
-### Pierwszy król strzelców
+### Wapno pod stopami
 
-W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczył mu kupiec Nagel. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) 19 sierpnia było święto. Najlepiej strzelał młynarz Theullières i został królem. Za nim byli leśnik Klapsch z Prechlauermühle, dzisiejszego Przechlewka, i nauczyciel Wolfram. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) To pierwszy król strzelców z Przechlewa, jakiego znamy.
+Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawada pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
+
+### Bractwo strzeleckie i biblioteka
+
+W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczył mu kupiec Nagel. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4) 19 sierpnia było święto. Najlepiej strzelał młynarz Theullières i został królem. Za nim byli leśnik Klapsch z Przechlewka i nauczyciel Wolfram. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) To pierwszy król strzelców z Przechlewa, jakiego znamy.
 
 W tym samym roku inspektor szkolny Katluhn otworzył bibliotekę dla wsi i okolicy. Miał w tym cel: ludzie mieli czytać jego książki, a nie pisma socjaldemokratów. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n4)
 
@@ -294,11 +294,13 @@ W tym samym roku inspektor szkolny Katluhn otworzył bibliotekę dla wsi i oko
 
 Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
 
-Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [173](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
+
+O kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Przechlewku wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Przechlewku drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
 
 19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
-Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
+Robert Hilgendorff zmarł w Płaszczycy 20 listopada 1912 roku, dziesięć lat po otwarciu stacji. Miał 55 lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
 
 ### Cech prostuje
 
@@ -320,9 +322,29 @@ Latem 1895 roku wybierano najlepsze małe gospodarstwa w powiecie. Był to pie
 
 Jesienią 1896 roku w powiecie szerzyła się wścieklizna. Chorowało coraz więcej psów, a także bydło. Gospodarz Wendt z Przechlewa stracił jedenaście sztuk, a Haase z sąsiedniego [Szczytna](https://adamzorib.github.io/szczytno/#haase) siedem. Rolnicy z powiatu postanowili prosić ministra o odszkodowania. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) Czy je dostali, nie wiemy.
 
+### Cena nie gra roli
+
+W marcu 1897 roku gazeta z Harburga koło Hamburga wydrukowała list z powiatu człuchowskiego. Jakiś czas wcześniej w okolicy Ciecholew i Przechlewa jeździli dwaj agenci. Pytali niemieckich właścicieli majątków, czy je sprzedadzą i na jakich warunkach. Jeden był handlarzem skór, najpewniej z Jastrowia, i miał niemieckie nazwisko. Drugi miał nazwisko polskie i zwykle się nie przedstawiał. Mówili, że powstanie tu duże przedsiębiorstwo przemysłowe, a dyrektorzy wkrótce przyjadą. Cena nie gra roli, wszystko będzie zapłacone gotówką. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1)
+
+![Dwaj agenci](assets/u_agenci1897.webp)
+
+Początek listu z powiatu człuchowskiego. Ostatnie zdanie po polsku: cena nie gra roli i wszystko będzie zapłacone gotówką. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1)
+
+Gazeta im nie wierzyła. Pisała, że okolica jest biedna i leży na uboczu. Podejrzewała, że ktoś chce wykupić ziemię od Niemców, żeby okolica stała się polska. Mówiono też, że za agentami stoi bardzo bogaty Polak. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1) To głos jednej strony. Ten sam artykuł chwalił państwo, że skupuje ziemię pod lasy na północy powiatu, bo dzięki temu okolica robi się niemiecka. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1) Czy ktoś coś agentom sprzedał, nie wiemy.
+
 ### Wieś bez dekarza
 
 Jesienią 1896 roku związek rolników szukał przez gazetę blacharza, który zamieszkałby w Przechlewie. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_228_257791/page/n3) W maju 1897 roku sołtys Hintz szukał dekarza. We wsi nie było żadnego, a w promieniu mili, czyli siedmiu i pół kilometra, leżało dwadzieścia kilka dużych majątków i gmin. „Tu znajdzie szczególnie opłacalną pracę”, zapewniał. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10)
+
+### Biblia od cesarzowej
+
+We wtorek 29 czerwca 1897 roku ewangelicy poświęcili swój kościół. Kamień węgielny położono w maju poprzedniego roku. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PKX2DPBMUDBQLOT57HORUM6NLRH5IQY?issuepage=9) Wieś była pięknie przystrojona. Rano goście i starsi parafii zebrali się u pastora Hartwiga. Potem poszli do szkoły, bo dotąd tam odprawiano nabożeństwa. Przyszło bardzo dużo ludzi, część zebrała się przed budynkiem. Krótko pożegnano stare miejsce i około dziesiątej ruszył pochód. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3)
+
+Na czele szedł przedsiębiorca budowlany Winter z Przechlewa, który zbudował ten kościół. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3) To najpewniej ojciec Ernsta, gimnazjalisty zamordowanego w marcu 1900 roku w Chojnicach. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195) W październiku 1898 roku ewangelicy wybrali Wintera do przedstawicieli parafii. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) Biły nowe dzwony. Przed kościołem uroczyście przekazano klucz i wkrótce wszystkie miejsca były zajęte. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3)
+
+Cesarz dał ordery Wendtowi, właścicielowi ziemskiemu i starszemu parafii, oraz nauczycielowi Galowowi. Cesarzowa podarowała Biblię na ołtarz. Sama wpisała do niej wiersz z psalmu: „Naucz mnie postępować tak, jak Ci się podoba, bo Ty jesteś moim Bogiem”. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PKX2DPBMUDBQLOT57HORUM6NLRH5IQY?issuepage=9) [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3)
+
+Kościół miał balkony i 410 miejsc do siedzenia. Z wyposażeniem kosztował 35 tysięcy marek. Dołożyły się Towarzystwo Gustawa Adolfa i władze kościelne, a dużo dała sama parafia. Po nabożeństwie 62 osoby zjadły razem obiad. Potem w ogrodzie Hellwicha śpiewano i słuchano przemówień. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PKX2DPBMUDBQLOT57HORUM6NLRH5IQY?issuepage=9) Siedem lat później kościół trzeba było zamknąć. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
 
 ### Anna, której nikt nie porwał
 
@@ -346,7 +368,7 @@ W 1911 roku we wsi działała już straż ochotnicza. Budowała remizę albo d
 
 ### Grzyb i organy
 
-Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Latem 1890 roku gazeta pisała, że budowa zacznie się już za rok. Dużą sumę obiecało Towarzystwo Gustawa Adolfa, a część zebrano w kościelnych zbiórkach. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) W grudniu 1897 roku gazeta z Królewca podała, że pastor Hartwig odchodzi do Sobowidza pod Gdańskiem. Na jego miejsce przyszedł pastor Borowski, właśnie z Sobowidza. [245](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
+Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Latem 1890 roku gazeta pisała, że budowa zacznie się już za rok. Dużą sumę obiecało Towarzystwo Gustawa Adolfa, a część zebrano w kościelnych zbiórkach. [198](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) W grudniu 1897 roku gazeta z Królewca podała, że pastor Hartwig odchodzi do Sobowidza pod Gdańskiem. Na jego miejsce przyszedł pastor Borowski, właśnie z Sobowidza. [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
 
 We wtorek 20 września 1898 roku w nowym kościele miał doroczne święto powiatowy oddział Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. Cała wieś była we flagach. Pastorzy, landrat i rada kościelna przeszli razem z plebanii do kościoła. Zebrano 50 marek. Dary dostali ewangelicy z Przechlewa, [Brzezia](https://adamzorib.github.io/brzezie/) i [Międzyborza](https://adamzorib.github.io/miedzyborz/). [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
@@ -358,7 +380,13 @@ W niedzielę 30 października pastor Borowski pobłogosławił w kościele Kno
 
 Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
-Kościół miał gorsze szczęście. Zjadł go grzyb. W niedzielę 18 grudnia 1904 roku odprawiono w nim ostatnie nabożeństwo. Rejencja kazała zamknąć go od razu, bo groził ludziom. Trzeba było wynieść ławki. Nabożeństwa miały się odtąd odbywać w sali dla konfirmantów, którą pastor kazał zbudować latem. Naprawę kościoła wyceniono na 23 tysiące marek. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0) W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+Kościół ewangelicki zjadł grzyb. W niedzielę 18 grudnia 1904 roku odprawiono w nim ostatnie nabożeństwo. Rejencja kazała zamknąć go od razu, bo groził ludziom. Trzeba było wynieść ławki. Nabożeństwa miały się odtąd odbywać w sali dla konfirmantów, którą pastor kazał zbudować latem. Naprawę kościoła wyceniono na 23 tysiące marek. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0) W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1)
+
+![„Heute fand … zum letzten Male Gottesdienst statt”](assets/u_zamkniety1904.webp)
+
+Po polsku: dziś po raz ostatni odprawiono nabożeństwo. Wiadomość z Przechlewa z 18 grudnia. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
+
+Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
 ![„Die Einweihung der evangelischen Kirche”](assets/u_kosciol1911.webp)
 
@@ -369,10 +397,6 @@ Po polsku: poświęcenie kościoła ewangelickiego. Prechlau to dawna nazwa Prze
 Dawny kościół ewangelicki z 1911 roku, dziś Matki Boskiej Częstochowskiej. Zdjęcie: Tournasol7, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
 Kościół katolicki od lat był za mały. W maju 1894 roku zapowiadano, że za rok zacznie się rozbudowa. Parafia miała dołożyć dziesięć tysięcy marek z pożyczki i spłacać ją przez dwadzieścia pięć lat. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2) Trwało to dłużej. Katolicy powiększyli kościół około 1900 roku. Do starej nawy dobudowali ceglaną część. [2](https://de.wikipedia.org/wiki/Przechlewo) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) W 1901 roku przyjechały tu organy z Frankfurtu nad Odrą, z warsztatu Wilhelma Sauera. Miały dziesięć głosów. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
-
-![„Heute fand … zum letzten Male Gottesdienst statt”](assets/u_zamkniety1904.webp)
-
-Po polsku: dziś po raz ostatni odprawiono nabożeństwo. Wiadomość z Przechlewa z 18 grudnia. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
 
 ![Dwa kościoły w jednym](assets/anna2007.webp)
 
@@ -386,7 +410,7 @@ Kościół katolicki na liście organów z warsztatu Wilhelma Sauera. Zestawili
 
 Architekt Otto Siegler z Przechlewa wymyślił dachówkę z cementu, zabezpieczoną przed wichurą. W sierpniu 1899 roku gazeta podała, że wpisano ją do urzędowego rejestru jako wzór użytkowy. To ochrona prostsza niż patent. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_198_259443/page/n4) Dwa lata wcześniej wieś szukała dekarza. Czy ktoś pokrył nią dach, nie wiemy.
 
-Na początku kwietnia 1901 roku wichura zerwała szczyt obory w majątku Zawada. Mur spadł na robotnika, który akurat przechodził. Zginął na miejscu. [217](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4)
+Na początku kwietnia 1901 roku wichura zerwała szczyt obory w majątku Zawada. Mur spadł na robotnika, który akurat przechodził. Zginął na miejscu. [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4)
 
 ### Jabłka, orzechy i pierniki
 
@@ -402,49 +426,57 @@ Rok później chciał to powtórzyć. Rodzice nie żałowali pieniędzy na kosti
 
 W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Jego ojciec był w Przechlewie przedsiębiorcą budowlanym. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195) Antysemici rozpuścili stare kłamstwo, że Żydzi zabijają z powodów religijnych. Sprawcy nigdy nie znaleziono. [55](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
 
-W Przechlewie najgorzej było 17 kwietnia, we wtorek po Wielkanocy. Tłum rozbił wystawy i drzwi prawie wszystkich żydowskich kupców. Miejscowa policja nie umiała obronić ani ludzi, ani sklepów. Naczelnik gminy Hinz kilka razy telegrafował po pomoc. Późnym wieczorem nadszedł do Człuchowa jeszcze jeden telegram z Przechlewa, z prośbą o żandarmów. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) Urzędowy komunikat uznał część doniesień za przesadzone, ale zajścia potwierdził. Do Przechlewa przysłano dodatkowych żandarmów. [54](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) Pastor Borowski napisał do gazety, że prośby Żydów o wojsko są „po prostu śmieszne”, a krzyczą tylko wyrostki, w gruncie rzeczy nieszkodliwi. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195)
+W Przechlewie najgorzej było 17 kwietnia, we wtorek po Wielkanocy. Tłum rozbił wystawy i drzwi prawie wszystkich żydowskich kupców. Miejscowa policja nie umiała obronić ani ludzi, ani sklepów. Naczelnik gminy Hinz, najpewniej sołtys Hintz, kilka razy telegrafował po pomoc. Późnym wieczorem nadszedł do Człuchowa jeszcze jeden telegram z Przechlewa, z prośbą o żandarmów. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223) [239](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) Urzędowy komunikat uznał część doniesień za przesadzone, ale zajścia potwierdził. Do Przechlewa przysłano dodatkowych żandarmów. [54](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=142) Pastor Borowski napisał do gazety, że prośby Żydów o wojsko są „po prostu śmieszne”, a krzyczą tylko wyrostki, w gruncie rzeczy nieszkodliwi. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195)
 
-To nie był koniec. Na początku maja był w Przechlewie jarmark na bydło i kram. Zjechali ludzie z całej okolicy. Gazeta antysemitów pisała o tysięcznym tłumie, który wrzeszczał „Hep-Hep”. Tak od dawna krzyczano na Żydów. Około pięciu żandarmów nie dało sobie rady. Kilku żydowskich handlarzy, wśród nich rzeźnik, zwinęło stragany już przed południem. Gazeta zapewniała, że nikogo nie pobito i niczego nie zniszczono. [246](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) Sama jednak szczuła na Żydów, więc nie wiemy, czy to prawda.
+To nie był koniec. Na początku maja był w Przechlewie jarmark na bydło i kram. Zjechali ludzie z całej okolicy. Gazeta antysemitów pisała o tysięcznym tłumie, który wrzeszczał „Hep-Hep”. Tak od dawna krzyczano na Żydów. Około pięciu żandarmów nie dało sobie rady. Kilku żydowskich handlarzy, wśród nich rzeźnik, zwinęło stragany już przed południem. Gazeta zapewniała, że nikogo nie pobito i niczego nie zniszczono. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) Sama jednak szczuła na Żydów, więc nie wiemy, czy to prawda.
 
-Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
+W maju kupiec Sello oskarżył Hinza przed rejencją, że wspierał rozruchy, bo im nie zapobiegł. Chodziło o to, czy dość szybko wezwał żandarmów z Człuchowa. Sello chciał, żeby Hinz stracił urząd. Znamy to z gazety wrogiej Żydom. Skargę nazwała donosem i przy okazji obraziła wszystkich Żydów. Wydrukowała jednak, że zajścia w Przechlewie przebiegały „niezwykle groźnie”. Może to pomyłka w druku, bo gazeta broniła Hinza. [202](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) Co odpisała rejencja, nie wiemy.
 
-Już w maju kupiec Sello, najpewniej ten sam człowiek, oskarżył Hinza przed rejencją, że wspierał rozruchy, bo im nie zapobiegł. Chodziło o to, czy dość szybko wezwał żandarmów z Człuchowa. Sello chciał, żeby Hinz stracił urząd. Znamy to z gazety wrogiej Żydom. Skargę nazwała donosem i przy okazji obraziła wszystkich Żydów. Wydrukowała jednak, że zajścia w Przechlewie przebiegały „niezwykle groźnie”. Może to pomyłka w druku, bo gazeta broniła Hinza. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) Co odpisała rejencja, nie wiemy.
+Jesienią sąd w Chojnicach zobaczył te zajścia inaczej niż gazety wrogie Żydom. Żydowski kupiec Selo, najpewniej ten sam człowiek, powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
 
 ### Skrzynia w piwnicy
 
-Kłamstwo dotknęło też rzeźnika z Przechlewa, Josefa Eisenstädta. Był Żydem. Na początku maja 1900 roku antysemicka gazeta z Berlina dwa razy napisała, że go aresztowano. Przekręciła przy tym nazwisko. [180](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JG4WZ7OBQIPXWZ2NRTOTY3422MUMJ4V?issuepage=1) 9 maja sama to odwołała. Zatrzymano nie jego, tylko brata z Człuchowa. [181](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AVDMNBBAGF5WCQY3OADPDAHZZIAK6NHV?issuepage=7) Brat też był niewinny. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
+Kłamstwo dotknęło też rzeźnika z Przechlewa, Josefa Eisenstädta. Był Żydem. Na początku maja 1900 roku antysemicka gazeta z Berlina dwa razy napisała, że go aresztowano. Przekręciła przy tym nazwisko. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JG4WZ7OBQIPXWZ2NRTOTY3422MUMJ4V?issuepage=1) 9 maja sama to odwołała. Zatrzymano nie jego, tylko brata z Człuchowa. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AVDMNBBAGF5WCQY3OADPDAHZZIAK6NHV?issuepage=7) Brat też był niewinny. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
 
-Plotka żyła dalej. Mówiono, że Eisenstädt był w Chojnicach w dniu zabójstwa i że w piwnicy, w skrzyni, trzyma części ciała zabitego. To było kłamstwo. W październiku 1902 roku odczytano te zeznania w sądzie w Berlinie. Sądzono tam nie Eisenstädta, tylko wydawcę i redaktora tej samej antysemickiej gazety. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) Prokurator Schweigger oświadczył, że wszystko dokładnie sprawdzono i nic z tego nie jest prawdą. Eisenstädt był tego dnia w Konarzynach, a po południu wrócił do domu przez [Dąbrowę](https://adamzorib.github.io/dabrowa/). [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3) A w skrzyni był ser limburski. Gazeta dodała: „jak pokazywał już sam zapach”. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E33CRXTO23PASJEUOJ3NAX6OQW3JFRM5?issuepage=10)
+Plotka żyła dalej. Mówiono, że Eisenstädt był w Chojnicach w dniu zabójstwa i że w piwnicy, w skrzyni, trzyma części ciała zabitego. To było kłamstwo. W październiku 1902 roku odczytano te zeznania w sądzie w Berlinie. Sądzono tam nie Eisenstädta, tylko wydawcę i redaktora tej samej antysemickiej gazety. [181](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) Prokurator Schweigger oświadczył, że wszystko dokładnie sprawdzono i nic z tego nie jest prawdą. Eisenstädt był tego dnia w Konarzynach, a po południu wrócił do domu przez [Dąbrowę](https://adamzorib.github.io/dabrowa/). [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3) A w skrzyni był ser limburski. Gazeta dodała: „jak pokazywał już sam zapach”. [180](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E33CRXTO23PASJEUOJ3NAX6OQW3JFRM5?issuepage=10)
 
-W lipcu 1903 roku pięcioro świadków, w tym obaj Eisenstädtowie, wygrało w Berlinie proces z Ottonem Böcklerem. Jako redaktor wydrukował on, że pod przysięgą kłamali. Teraz był posłem z powiatu człuchowskiego. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7) Więcej o tym procesie jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
+W lipcu 1903 roku pięcioro świadków, w tym obaj Eisenstädtowie, wygrało w Berlinie proces z Ottonem Böcklerem. Jako redaktor wydrukował on, że pod przysięgą kłamali. Teraz był posłem z powiatu człuchowskiego. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7)
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Stację otwarto 1 listopada, od razu dla pasażerów i towarów. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [241](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Landrat popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Stację otwarto 1 listopada, od razu dla pasażerów i towarów. [219](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [238](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [237](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
 ### Apteka za sto tysięcy
 
-Pod koniec sierpnia 1902 roku aptekarz Reiß sprzedał przechlewską aptekę. Kupił ją aptekarz Seydell z Thiersheim, za 100 000 marek. Osiem lat wcześniej kosztowała 65 000. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1)
+Pod koniec sierpnia 1902 roku aptekarz Reiß sprzedał przechlewską aptekę. Kupił ją aptekarz Seydell z Thiersheim, za 100 000 marek. Osiem lat wcześniej kosztowała 65 000. [234](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1)
 
 ### Skok do studni
 
-W czerwcu 1903 roku gazeta opisała wypadek w zagrodzie jednego z gospodarzy. Stara studnia miała prawie trzydzieści metrów głębokości. Studniarze zakładali nową i zasypywali starą ziemią. Koło południa brakowało już tylko siedmiu metrów. Matka gospodarza weszła na deski, żeby zajrzeć do środka. Deski się zapadły i spadła. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
+W czerwcu 1903 roku gazeta opisała wypadek w zagrodzie jednego z gospodarzy. Stara studnia miała prawie trzydzieści metrów głębokości. Studniarze zakładali nową i zasypywali starą ziemią. Koło południa brakowało już tylko siedmiu metrów. Matka gospodarza weszła na deski, żeby zajrzeć do środka. Deski się zapadły i spadła. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
 
-Studniarz Balzereit od razu skoczył za nią. Uwolnił ją i chciał obwiązać liną. Wtedy ziemia osunęła się znowu i zasypała oboje. Kopano długo. Balzereita wyciągnięto żywego. Kobieta już nie żyła. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
+Studniarz Balzereit od razu skoczył za nią. Uwolnił ją i chciał obwiązać liną. Wtedy ziemia osunęła się znowu i zasypała oboje. Kopano długo. Balzereita wyciągnięto żywego. Kobieta już nie żyła. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
+
+### Dzbany na loterię
+
+W sierpniu 1903 roku berlińska gazeta napisała o loterii w Przechlewie. Ojczyźniane Towarzystwo Kobiet, po niemiecku Vaterländischer Frauenverein, szykowało ją na 8 listopada. Cesarzowa przysłała nagrody z wypalanej gliny: trzy dzbany, sześć waz i cztery talerze do powieszenia na ścianie. Na trzech talerzach był cesarz, na czwartym Maria z małym Jezusem. Na dzbanach i wazach był napis „Cadinen”. To niemiecka nazwa Kadyn koło Elbląga. Los kosztował 50 fenigów. Losy wolno było sprzedawać w całych Prusach Zachodnich. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UAGFAICMSEAUQGO6EY63QCIZFF4VYRF2?issuepage=6) To była zapowiedź. Czy loteria się odbyła i kto wygrał talerz z cesarzem, nie wiemy.
+
+![Dary cesarzowej](assets/u_loteria1903.webp)
+
+Wiadomość z berlińskiej gazety, sierpień 1903 roku: dzbany, wazy i talerze na loterię. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UAGFAICMSEAUQGO6EY63QCIZFF4VYRF2?issuepage=6)
 
 ### Dwór na sprzedaż po kawałku
 
-W styczniu 1894 roku pan Finck z Przechlewa ogłosił w gazecie, że chce podzielić swój majątek. Miał 350 hektarów pól, 50 hektarów łąk nad rzeką i 50 hektarów lasu. Chciał je sprzedawać na gospodarstwa, od pięciu hektarów w górę. Pisał, że wieś ma 1500 mieszkańców, dwa kościoły, lekarzy, aptekę, pocztę i mleczarnię parową. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8)
+W styczniu 1894 roku pan Finck z Przechlewa ogłosił w gazecie, że chce podzielić swój majątek. Miał 350 hektarów pól, 50 hektarów łąk nad rzeką i 50 hektarów lasu. Chciał je sprzedawać na gospodarstwa, od pięciu hektarów w górę. Pisał, że wieś ma 1500 mieszkańców, dwa kościoły, lekarzy, aptekę, pocztę i mleczarnię parową. [174](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8)
 
-W marcu 1902 roku gazeta podała, że majątek kupili panowie Waubke i Plut. Zapłacili 240 000 marek za 1800 mórg, czyli około 450 hektarów. [236](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) W maju Johannes Waubke zaręczył się z Margot Jahns z Bydgoszczy. W ogłoszeniu był już właścicielem majątku w Przechlewie. [239](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) Drugie nazwisko inna gazeta zapisała „Plutt”. [238](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) Może chodziło o P. Platha, który dwa lata później sprzedawał resztę majątku, ale tego nie wiemy.
+W marcu 1902 roku gazeta podała, że majątek kupili panowie Waubke i Plut. Zapłacili 240 000 marek za 1800 mórg, czyli około 450 hektarów. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) W maju Johannes Waubke zaręczył się z Margot Jahns z Bydgoszczy. W ogłoszeniu był już właścicielem majątku w Przechlewie. [236](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) Drugie nazwisko inna gazeta zapisała „Plutt”. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) Może chodziło o P. Platha, który dwa lata później sprzedawał resztę majątku, ale tego nie wiemy.
 
-W marcu 1904 roku P. Plath sprzedawał to, co zostało z majątku, najpewniej tego samego: około 520 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Dzielenie ziemi było skończone. Tym razem w ogłoszeniu Przechlewo miało już około 1900 mieszkańców i dworzec. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) Kto kupił, nie wiemy.
+W marcu 1904 roku P. Plath sprzedawał to, co zostało z majątku, najpewniej tego samego: około 520 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Dzielenie ziemi było skończone. Tym razem w ogłoszeniu Przechlewo miało już około 1900 mieszkańców i dworzec. [175](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) [176](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) Kto kupił, nie wiemy.
 
 ![Reszta majątku na sprzedaż](assets/u_resztowka1904.webp)
 
-Ogłoszenie P. Platha w berlińskiej gazecie, 21 marca 1904 roku. Prechlau to Przechlewo. [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6)
+Ogłoszenie P. Platha w berlińskiej gazecie, 21 marca 1904 roku. Prechlau to Przechlewo. [176](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6)
 
 ### Detektyw z Berlina
 
@@ -460,9 +492,9 @@ Nazwisko Flock było fałszywe. Papiery, które przy nim znaleziono, były na na
 
 ### Cegła z piasku i wapna
 
-W lipcu 1901 roku spłonął w Przechlewie tartak młynarza Butzkiego. [57](https://www.digitale-sammlungen.de/de/view/bsb12069481?page=854) W listopadzie 1905 roku sąd w Człuchowie wpisał do rejestru firmę Paula Butzkego. Był majstrem budowlanym i miał tartak parowy. Firma robiła też cegłę z wapna i piasku i prowadziła budowy. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) Czy Paul był rodziną młynarza, nie wiemy.
+W lipcu 1901 roku spłonął w Przechlewie tartak młynarza Butzkiego. [57](https://www.digitale-sammlungen.de/de/view/bsb12069481?page=854) W listopadzie 1905 roku sąd w Człuchowie wpisał do rejestru firmę Paula Butzkego. Był majstrem budowlanym i miał tartak parowy. Firma robiła też cegłę z wapna i piasku i prowadziła budowy. [220](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) Czy Paul był rodziną młynarza, nie wiemy.
 
-Cztery lata później, w listopadzie 1909 roku, firmę wykreślono. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) Dlaczego, sąd nie podał.
+Cztery lata później, w listopadzie 1909 roku, firmę wykreślono. [221](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) Dlaczego, sąd nie podał.
 
 ### Trzy sekundy
 
@@ -472,7 +504,7 @@ Wieczorem 10 września 1906 roku niebo na północny wschód od Przechlewa był
 
 W październiku 1906 roku gazeta napisała o wniosku towarzystwa rolniczego z Przechlewa. Chciało ono sprowadzać robotników z Chin. Do wniosku przyłączyło się towarzystwo rolnicze z powiatu malborskiego. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1) Dlaczego właśnie z Chin i co odpowiedziały władze, nie wiemy.
 
-W połowie listopada gazeta napisała, że nad „wnioskiem Przechlewa” radziło już towarzystwo rolnicze w Tiegenhof, czyli w dzisiejszym Nowym Dworze Gdańskim. Burmistrz Förster był przeciw. Bał się, że skorzystają na tym socjaldemokraci. Powiedzą robotnikom, że Chińczycy mają tylko zbić ich płace. Drugi powód był rasistowski. Burmistrz nie chciał, żeby Niemcy i Chińczycy mieli wspólne dzieci. Ktoś proponował zakaz takich małżeństw, ale według burmistrza zakaz nic by nie dał. Większość i tak poparła wniosek. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DIJWNBUID332WC47WBHSFFFIXP2W6FY?issuepage=2)
+W połowie listopada gazeta napisała, że nad „wnioskiem Przechlewa” radziło już towarzystwo rolnicze w Tiegenhof, czyli w dzisiejszym Nowym Dworze Gdańskim. Burmistrz Förster był przeciw. Bał się, że skorzystają na tym socjaldemokraci. Powiedzą robotnikom, że Chińczycy mają tylko zbić ich płace. Drugi powód był rasistowski. Burmistrz nie chciał, żeby Niemcy i Chińczycy mieli wspólne dzieci. Ktoś proponował zakaz takich małżeństw, ale według burmistrza zakaz nic by nie dał. Większość i tak poparła wniosek. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DIJWNBUID332WC47WBHSFFFIXP2W6FY?issuepage=2)
 
 ![„Einführung chinesischer Arbeiter”](assets/u_robotnicy1906.webp)
 
@@ -486,13 +518,13 @@ W połowie marca gazeta podała, że mistrz kowalski Karl Ost z Przechlewa str
 
 ### Nikt nie przyszedł po pieniądze
 
-8 stycznia 1909 roku sąd ogłosił upadłość kupca Adalberta Lomnitza z Przechlewa. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) Ludzie, którym był winien pieniądze, mieli się zebrać w sądzie w [Człuchowie](https://adamzorib.github.io/czluchow/). Nie zjawił się nikt. Sąd wyznaczył więc nowy termin, 25 lutego. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) Sprawę zamknięto w październiku 1910 roku. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24)
+8 stycznia 1909 roku sąd ogłosił upadłość kupca Adalberta Lomnitza z Przechlewa. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) Ludzie, którym był winien pieniądze, mieli się zebrać w sądzie w [Człuchowie](https://adamzorib.github.io/czluchow/). Nie zjawił się nikt. Sąd wyznaczył więc nowy termin, 25 lutego. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) Sprawę zamknięto w październiku 1910 roku. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24)
 
 ![Nikt nie przyszedł](assets/u_lomnryc1909.webp)
 
-Sąd pisze, że zebranie nie mogło się odbyć, bo nie zjawił się nikt, komu Lomnitz był winien pieniądze. Wyznacza nowy termin. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30)
+Sąd pisze, że zebranie nie mogło się odbyć, bo nie zjawił się nikt, komu Lomnitz był winien pieniądze. Wyznacza nowy termin. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30)
 
-Sklep nie zniknął. W latach dwudziestych firma dalej nazywała się Adalbert Lomnitz, ale jej właścicielką była Agathe Lomnitz. Kim była dla Adalberta, ogłoszenie nie mówi. I ona miała długi, których nie mogła spłacić. 11 lutego 1927 roku ułożyła się z wierzycielami, a dwa tygodnie później sąd zamknął sprawę. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24)
+Sklep nie zniknął. W latach dwudziestych firma dalej nazywała się Adalbert Lomnitz, ale jej właścicielką była Agathe Lomnitz. Kim była dla Adalberta, ogłoszenie nie mówi. I ona miała długi, których nie mogła spłacić. 11 lutego 1927 roku ułożyła się z wierzycielami, a dwa tygodnie później sąd zamknął sprawę. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24)
 
 ### Miasteczko bez praw miejskich
 
@@ -526,7 +558,7 @@ Po polsku: pożar od pioruna. Prechlau to Przechlewo, Zawadda to Zawada. [150](h
 
 W tym samym numerze gazety jest druga wiadomość, z Człuchowa. Mówi trochę co innego: burza była 19 lipca, a owiec spłonęło ponad dwieście. [151](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n8) Pierwsza wiadomość przyszła z samego Przechlewa, więc jest pewnie dokładniejsza.
 
-### Kula obok córki pastora
+### Szkielet pod płotem i kula w oknie
 
 29 kwietnia 1912 roku Brocharski stawiał płot tuż przy ulicy i wykopał szkielet dorosłego człowieka. Czaszka dobrze się zachowała, ale kości leżały tam pewnie od lat. Gazeta podejrzewała zbrodnię. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4) Kto to był, nie wiemy.
 
@@ -535,8 +567,6 @@ W środę, 9 października, ktoś strzelił w okno pastora Borowskiego. Kula p
 ![„Scharf geschossen”](assets/u_okno1912.webp)
 
 Po polsku: ostry strzał. Wiadomość z Przechlewa z 11 października 1912 roku. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
-
-20 listopada 1912 roku zmarł w Płaszczycy Robert Hilgendorff, ten, który w Berlinie prosił o kolej do Przechlewa. Miał 55 lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
 
 ### Dwadzieścia minut
 
@@ -560,21 +590,23 @@ Na listach z 1914 roku: Albert Schulz II, Franz Heldt, Franz Held, Paul Blank,
 
 Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na liście z 21 października. Pułk jest ten sam, więc to najpewniej jeden człowiek. Emil Priebe był ranny na listach z lutego 1915 i ze stycznia 1917 roku. W lipcu 1917 roku podano, że nie żyje. [153](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-5 lutego 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji posesję małżeństwa Segler z Przechlewa. Działka miała tylko 21 arów, ale stały na niej budynki. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) Czy doszło do sprzedaży, nie wiemy.
+### Posesja na licytacji
+
+5 lutego 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji posesję małżeństwa Segler z Przechlewa. Działka miała tylko 21 arów, ale stały na niej budynki. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) Czy doszło do sprzedaży, nie wiemy.
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
 ### W nocy do apteki
 
-Po pierwszej wojnie światowej Przechlewo znalazło się niedaleko nowej granicy z Polską. W czerwcu 1920 roku gazeta z Królewca napisała o synu gospodarza z tych stron. W nocy spieszył się do apteki i bez paszportu chciał przejść przez granicę. Polski strażnik strzelił i go trafił. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5) Czy przeżył, gazeta nie podała. Notatka miała tytuł „Polska szykana na granicy”. Znamy tylko tę, niemiecką stronę.
+Po pierwszej wojnie światowej Przechlewo znalazło się niedaleko nowej granicy z Polską. W czerwcu 1920 roku gazeta z Królewca napisała o synu gospodarza z tych stron. W nocy spieszył się do apteki i bez paszportu chciał przejść przez granicę. Polski strażnik strzelił i go trafił. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5) Czy przeżył, gazeta nie podała. Notatka miała tytuł „Polska szykana na granicy”. Znamy tylko tę, niemiecką stronę.
 
-Dziesięć lat później sąd w Mettmann w Nadrenii wysłał pismo do urzędu stanu cywilnego w Przechlewie. W adresie stało „Polska”, a obok „zagranica”. Przechlewo było wtedy w Niemczech. Urzędowe biuro prasowe poskarżyło się na to w gazecie. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YOUAL6HIJA5QAWTS2JLHJCB3IUMDXK7?issuepage=1)
+Dziesięć lat później sąd w Mettmann w Nadrenii wysłał pismo do urzędu stanu cywilnego w Przechlewie. W adresie stało „Polska”, a obok „zagranica”. Przechlewo było wtedy w Niemczech. Urzędowe biuro prasowe poskarżyło się na to w gazecie. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YOUAL6HIJA5QAWTS2JLHJCB3IUMDXK7?issuepage=1)
 
 ### Wezwania do Francji, Gdańska i Łodzi
 
-W 1922 roku państwo zabierało za odszkodowaniem majątek Adlig Prechlau, żeby osadzić tam rolników. Miał 265 hektarów. W księdze jako właściciel stał kupiec Moritz Weile z Człuchowa, ale już nie żył. Sąd w Człuchowie ustalił, kto po nim dziedziczy. Komisarz z Piły wezwał przez urzędową gazetę siedem osób. Pięć pochodziło z rodziny Gutkind: cztery mieszkały w Tourcoing na północy Francji, jedna w Paryżu. Szósta mieszkała w Gdańsku. Siódma, Irene Weile z Łodzi, nosiła to samo nazwisko co dawny właściciel. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
+W 1922 roku państwo zabierało za odszkodowaniem majątek Adlig Prechlau, czyli dawne dobra szlacheckie Przechlewa, żeby osadzić tam rolników. Miał 265 hektarów. W księdze jako właściciel stał kupiec Moritz Weile z Człuchowa, ale już nie żył. Sąd w Człuchowie ustalił, kto po nim dziedziczy. Komisarz z Piły wezwał przez urzędową gazetę siedem osób. Pięć pochodziło z rodziny Gutkind: cztery mieszkały w Tourcoing na północy Francji, jedna w Paryżu. Szósta mieszkała w Gdańsku. Siódma, Irene Weile z Łodzi, nosiła to samo nazwisko co dawny właściciel. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
 
-Mieli przyjechać we wtorek 8 sierpnia o dziesiątej rano do hotelu przy dworcu w Przechlewie. Tam ustalano, ile państwo zapłaci. Kto nie przyjdzie, temu policzą bez niego. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9) Czy ktoś z nich przyjechał, nie wiemy.
+Mieli przyjechać we wtorek 8 sierpnia o dziesiątej rano do hotelu przy dworcu w Przechlewie. Tam ustalano, ile państwo zapłaci. Kto nie przyjdzie, temu policzą bez niego. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9) Czy ktoś z nich przyjechał, nie wiemy.
 
 ### Dwie szkoły
 
@@ -582,33 +614,33 @@ W 1927 roku do szkoły katolickiej chodziło 199 dzieci, do ewangelickiej 98. 
 
 ### Szesnaścioro chorych
 
-W czerwcu 1927 roku szesnaście osób z Przechlewa zatruło się mięsem, niektóre ciężko. Pochodziło ze świni, którą trzeba było nagle dobić. Sklep rzeźnika zamknięto. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) Czy wszyscy wyzdrowieli, gazeta nie podała.
+W czerwcu 1927 roku szesnaście osób z Przechlewa zatruło się mięsem, niektóre ciężko. Pochodziło ze świni, którą trzeba było nagle dobić. Sklep rzeźnika zamknięto. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) Czy wszyscy wyzdrowieli, gazeta nie podała.
 
 ### Trąba powietrzna
 
-W lipcu 1927 roku przez Zawadę, majątek koło Przechlewa, przeszła trąba powietrzna. Połamała jak zapałki wszystkie stuletnie drzewa. Wyrwała ścianę szkoły. Wygięła prawie nowy komin gorzelni, zbudowany z cegły. Na małym jeziorze, przez które płynie Brda, podniósł się słup wody. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+W lipcu 1927 roku przez Zawadę, majątek koło Przechlewa, przeszła trąba powietrzna. Połamała jak zapałki wszystkie stuletnie drzewa. Wyrwała ścianę szkoły. Wygięła prawie nowy komin gorzelni, zbudowany z cegły. Na małym jeziorze, przez które płynie Brda, podniósł się słup wody. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
 
 ![„Jak zapałki”](assets/u_zawada1927.webp)
 
-Wiadomość o trąbie powietrznej w Zawadzie, gazeta z Harburga z 21 lipca 1927 roku. „Brahe” to Brda. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+Wiadomość o trąbie powietrznej w Zawadzie, gazeta z Harburga z 21 lipca 1927 roku. „Brahe” to Brda. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
 
-Dnia nie znamy. Dwie gazety, z Harburga i z Westfalii, napisały o tym 21 lipca. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) Najpewniej miały tę samą wiadomość z agencji. Czy komuś coś się stało, nie wiemy.
+Dnia nie znamy. Dwie gazety, z Harburga i z Westfalii, napisały o tym 21 lipca. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) [209](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) Najpewniej miały tę samą wiadomość z agencji. Czy komuś coś się stało, nie wiemy.
 
 ### Śmiech na sali
 
-W poniedziałek 4 kwietnia 1932 roku, w czasie kampanii wyborczej, do Przechlewa przyjechał z Berlina mówca socjaldemokratów. Na dworcu czekał na niego miejscowy szef [Reichsbanneru](https://adamzorib.github.io/czarne/slownik.html#reichsbanner). O ósmej wieczorem na sali siedziało dwustu wyborców, wśród nich wielu nazistów. Gość mówił o kryzysie, o rolnictwie, o demokracji i o faszyzmie. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+W poniedziałek 4 kwietnia 1932 roku, w czasie kampanii wyborczej, do Przechlewa przyjechał z Berlina mówca socjaldemokratów. Na dworcu czekał na niego miejscowy szef [Reichsbanneru](https://adamzorib.github.io/czarne/slownik.html#reichsbanner). O ósmej wieczorem na sali siedziało dwustu wyborców, wśród nich wielu nazistów. Gość mówił o kryzysie, o rolnictwie, o demokracji i o faszyzmie. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
-Potem głos zabrał nazista i bronił swojej partii. Jego „Heil Hitler” utonęło w głośnym śmiechu sali. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+Potem głos zabrał nazista i bronił swojej partii. Jego „Heil Hitler” utonęło w głośnym śmiechu sali. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
-Miejscowi socjaldemokraci byli bez pracy i żyli z zasiłków. Mówca sam zapłacił za wynajęcie sali. Marzyli o własnej orkiestrze, ale nie mieli na nią pieniędzy. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Tak opisał to on sam, w gazecie swojej partii. Następnego dnia dwunastu z nich pojechało z nim na rowerach do [Nowej Wsi](https://adamzorib.github.io/nowa-wies/#rowery1932). [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+Miejscowi socjaldemokraci byli bez pracy i żyli z zasiłków. Mówca sam zapłacił za wynajęcie sali. Marzyli o własnej orkiestrze, ale nie mieli na nią pieniędzy. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Tak opisał to on sam, w gazecie swojej partii. Następnego dnia dwunastu z nich pojechało z nim na rowerach do [Nowej Wsi](https://adamzorib.github.io/nowa-wies/#rowery1932). [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 ### Dziesięć gospodarstw pod młotek
 
-Na ziemi majątku Adlig Prechlau osadzono rolników. Zajmowała się tym spółka powiatowa z Człuchowa. Pod koniec 1932 roku dziesięć takich gospodarstw miało pójść na przymusową licytację. W połowie grudnia sprawa trafiła do sejmu pruskiego w Berlinie. Mówiono tam o „zagmatwanych stosunkach” między osadnikami a spółką. Bez dyskusji uchwalono, że zbada je podkomisja, a rząd ma się postarać o odłożenie licytacji. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3) Posłowie mieli przyjechać na miejsce 20 i 21 grudnia. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) Co ustalili i czy osadnicy zachowali ziemię, nie wiemy.
+Na ziemi majątku Adlig Prechlau osadzono rolników. Zajmowała się tym spółka powiatowa z Człuchowa. Pod koniec 1932 roku dziesięć takich gospodarstw miało pójść na przymusową licytację. W połowie grudnia sprawa trafiła do sejmu pruskiego w Berlinie. Mówiono tam o „zagmatwanych stosunkach” między osadnikami a spółką. Bez dyskusji uchwalono, że zbada je podkomisja, a rząd ma się postarać o odłożenie licytacji. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3) Posłowie mieli przyjechać na miejsce 20 i 21 grudnia. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) Co ustalili i czy osadnicy zachowali ziemię, nie wiemy.
 
 ![Posłowie mają przyjechać](assets/u_osadnicy1932.webp)
 
-Wiadomość z sejmu pruskiego z 15 grudnia 1932 roku. O osadnikach z Adlig Prechlau mówi koniec. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2)
+Wiadomość z sejmu pruskiego z 15 grudnia 1932 roku. O osadnikach z Adlig Prechlau mówi koniec. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2)
 
 ### Wieś na dwóch mapach
 
@@ -620,11 +652,11 @@ Złożyliśmy dwie mapy, bo ich granica biegła przez środek wsi. Bf. to dworze
 
 ### Poseł z majątku
 
-W majątku Adlig Prechlau, czyli w dawnych dobrach szlacheckich Przechlewa, gospodarował od 1927 roku Ernst Keller. W 1930 roku wstąpił do partii Hitlera i do jej bojówek, SA. W 1936 roku był już posłem i powiatowym przywódcą chłopów. [62](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203)
+W majątku Adlig Prechlau gospodarował od 1927 roku Ernst Keller. W 1930 roku wstąpił do partii Hitlera i do jej bojówek, SA. W 1936 roku był już posłem i powiatowym przywódcą chłopów. [62](https://www.digitale-sammlungen.de/de/view/bsb00000147?page=203)
 
-5 sierpnia 1937 roku gazety podały, że Hitler mianował siedmiu dowódców SA honorowymi członkami Trybunału Ludowego na pięć lat. Jednym z nich był „SA-Oberführer Keller (Prechlau, Pommern)”. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1) Ten sąd powstał, żeby karać za zdradę nazistowskiego państwa. W składzie było dwóch zawodowych sędziów i trzech honorowych, zwykle ludzi partii, oficerów albo wysokich urzędników. [196](https://de.wikipedia.org/wiki/Volksgerichtshof)
+5 sierpnia 1937 roku gazety podały, że Hitler mianował siedmiu dowódców SA honorowymi członkami Trybunału Ludowego na pięć lat. Jednym z nich był „SA-Oberführer Keller (Prechlau, Pommern)”. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1) Ten sąd powstał, żeby karać za zdradę nazistowskiego państwa. W składzie było dwóch zawodowych sędziów i trzech honorowych, zwykle ludzi partii, oficerów albo wysokich urzędników. [193](https://de.wikipedia.org/wiki/Volksgerichtshof)
 
-Imienia gazeta nie podała, ale to najpewniej Ernst Keller. Wiosną 1938 roku był na liście Hitlera do Reichstagu, już z wyższym stopniem SA i z adresem w Adlig Prechlau. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4QEGB4XV6VSMIJ7SLEE2WEIQMYYI2FI?issuepage=4) Czy brał udział w procesach, nie wiemy.
+Imienia gazeta nie podała, ale to najpewniej Ernst Keller. Wiosną 1938 roku był na liście Hitlera do Reichstagu, już z wyższym stopniem SA i z adresem w Adlig Prechlau. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4QEGB4XV6VSMIJ7SLEE2WEIQMYYI2FI?issuepage=4) Czy brał udział w procesach, nie wiemy.
 
 ### Dwie rodziny
 
@@ -632,21 +664,21 @@ Powojenna niemiecka książka o powiecie wspomina ostatnie żydowskie rodziny z
 
 Alex Todtenkopf, inwalida wojenny, prowadził w Przechlewie sklep. 10 maja 1939 roku przyjechał z żoną Florą do Holandii. Była tam już ich młodsza córka Margot. Starsza, Anneliese, zdążyła wyjechać do Palestyny i ocalała. W styczniu 1943 roku Alexa i Florę zabrano z domu do obozu Westerbork, a w kwietniu wywieziono do Theresienstadt. On zginął tam w marcu 1944 roku. Ją w październiku przewieziono do Auschwitz. Zginęła trzy dni później, według „Osoryi” w komorze gazowej. Margot zmarła 1 maja 1945 roku, dwa tygodnie po wyzwoleniu obozu Bergen-Belsen. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) [81](https://www.joodsmonument.nl/en/page/175775/alex-todtenkopf)
 
-We wrześniu 1938 roku z rejestru w Człuchowie wykreślono firmę „Amalie Todtenkopf, wdowa, Przechlewo”. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR7KXY32ZXPXBW4WRQV3SM64HXOSM3RM?issuepage=11) W sierpniu 1939 roku urzędowa gazeta wydrukowała listę ludzi, którym odebrano niemieckie obywatelstwo. Byli na niej Alex, Flora i Anneliese. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IPAG6F65ZGSH3XMRSNITNN37DQ67D34C?issuepage=2) Nazwisko Margot wydrukowano na takiej liście w lipcu 1941 roku. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPQQFRTG2PMHAEIIDZ2ME6DZONZMJQ5X?issuepage=1)
+We wrześniu 1938 roku z rejestru w Człuchowie wykreślono firmę „Amalie Todtenkopf, wdowa, Przechlewo”. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR7KXY32ZXPXBW4WRQV3SM64HXOSM3RM?issuepage=11) W sierpniu 1939 roku urzędowa gazeta wydrukowała listę ludzi, którym odebrano niemieckie obywatelstwo. Byli na niej Alex, Flora i Anneliese. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IPAG6F65ZGSH3XMRSNITNN37DQ67D34C?issuepage=2) Nazwisko Margot wydrukowano na takiej liście w lipcu 1941 roku. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPQQFRTG2PMHAEIIDZ2ME6DZONZMJQ5X?issuepage=1)
 
-24 października 1947 roku nowojorski tygodnik „Aufbau” wydrukował wśród ogłoszeń o poszukiwanych nazwisko Margot. Szukał jej doktor Max Selo z Independence w stanie Iowa. Napisał, że urodziła się w Przechlewie i że z Bergen-Belsen została uratowana. [200](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) Margot nie żyła już wtedy od ponad dwóch lat. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Selo nazywał się też żydowski kupiec z Przechlewa, o którym pisaliśmy przy 1900 roku. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918) Czy doktor był z tej rodziny, nie wiemy.
+24 października 1947 roku nowojorski tygodnik „Aufbau” wydrukował wśród ogłoszeń o poszukiwanych nazwisko Margot. Szukał jej doktor Max Selo z Independence w stanie Iowa. Napisał, że urodziła się w Przechlewie i że z Bergen-Belsen została uratowana. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) Margot nie żyła już wtedy od ponad dwóch lat. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Selo nazywał się też żydowski kupiec z Przechlewa, o którym pisaliśmy przy 1900 roku. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918) Czy doktor był z tej rodziny, nie wiemy.
 
-Co stało się z Lewinami, nadal nie wiemy.
+Co stało się z Lewinami, nie wiemy.
 
-Na listach z czasów wojny są jeszcze dwie osoby stąd. Fritze Abraham, z domu Gabbe, urodziła się w Przechlewie w 1869 roku. Mieszkała w Pile. W lutym 1940 roku aresztowano ją, a w lipcu trafiła do krewnych w Berlinie. We wrześniu 1942 roku wywieziono ją do Theresienstadt. Zmarła 8 stycznia 1943 roku. [213](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
+Na listach z czasów wojny są też inni ludzie urodzeni w Przechlewie. Fritze Abraham, z domu Gabbe, urodziła się w Przechlewie w 1869 roku. Mieszkała w Pile. W lutym 1940 roku aresztowano ją, a w lipcu trafiła do krewnych w Berlinie. We wrześniu 1942 roku wywieziono ją do Theresienstadt. Zmarła 8 stycznia 1943 roku. [210](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
 
-Nathan Baum urodził się w Przechlewie w 1885 roku. Mieszkał z żoną Hertą we Wrocławiu. W lutym 1942 roku urzędowa gazeta podała, że państwo zabiera im majątek. [214](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) Co się z nimi stało, nie wiemy.
+Nathan Baum urodził się w Przechlewie w 1885 roku. Mieszkał z żoną Hertą we Wrocławiu. W lutym 1942 roku urzędowa gazeta podała, że państwo zabiera im majątek. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) Co się z nimi stało, nie wiemy.
 
-Theophile Blanari z domu Weile urodziła się w Przechlewie w 1880 roku. Jej mąż Jacob prowadził w Hamburgu warsztat stolarski. Uczyli się tam młodzi Żydzi, którzy chcieli wyjechać do Palestyny. 8 listopada 1941 roku oboje wywieziono do getta w Mińsku. Dalszego śladu nie ma. [218](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
+Theophile Blanari z domu Weile urodziła się w Przechlewie w 1880 roku. Jej mąż Jacob prowadził w Hamburgu warsztat stolarski. Uczyli się tam młodzi Żydzi, którzy chcieli wyjechać do Palestyny. 8 listopada 1941 roku oboje wywieziono do getta w Mińsku. Dalszego śladu nie ma. [215](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
 
-Sześć dni później do Mińska wywieziono z Berlina Juliusa Lewina i jego żonę Elisabeth. Julius był kupcem. Urodził się w Przechlewie 26 grudnia 1877 roku. Przed wywózką zmuszono go do pracy w fabryce. Jak długo oboje jeszcze żyli, nie wiadomo. [219](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) Czy należał do tych Lewinów, którzy zostali w Przechlewie, nie wiemy.
+Sześć dni później do Mińska wywieziono z Berlina Juliusa Lewina i jego żonę Elisabeth. Julius był kupcem. Urodził się w Przechlewie 26 grudnia 1877 roku. Przed wywózką zmuszono go do pracy w fabryce. Jak długo oboje jeszcze żyli, nie wiadomo. [216](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) Czy należał do tych Lewinów, którzy zostali w Przechlewie, nie wiemy.
 
-Minna Hirsch też była z domu Gabbe, jak Fritze Abraham. Urodziła się w Przechlewie dwa lata przed nią, 29 kwietnia 1867 roku. 3 października 1942 roku wywieziono ją z berlińskiego domu dla przewlekle chorych do getta Theresienstadt. [220](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) Czy były siostrami, nie wiemy.
+Minna Hirsch też była z domu Gabbe, jak Fritze Abraham. Urodziła się w Przechlewie dwa lata przed nią, 29 kwietnia 1867 roku. 3 października 1942 roku wywieziono ją z berlińskiego domu dla przewlekle chorych do getta Theresienstadt. [217](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) Czy były siostrami, nie wiemy.
 
 ### Siedemdziesięciu ośmiu jeńców
 
@@ -684,17 +716,17 @@ Około siedemnastej z Człuchowa ruszył pościg. Jechało trzydziestu milicjan
 
 ### Kim był Eger Frotz
 
-Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Z Przechlewa są tam między innymi młyn, mleczarnia, cegielnia, trzy piekarnie, warsztat traktorów i wytwórnia lemoniady. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Samych stacji benzynowych jest w wykazie sześć, w tym trzy przy ulicy Człuchowskiej. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Z Przechlewa są tam między innymi młyn, mleczarnia, cegielnia, trzy piekarnie, warsztat traktorów i wytwórnia lemoniady. [244](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Samych stacji benzynowych jest w wykazie sześć, w tym trzy przy ulicy Człuchowskiej. [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
-Nazwiska właścicieli są często przekręcone. Mleczarnia należała do „Eger Frotza”. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) To najpewniej Fritz Egger, który w książce telefonicznej z 1942 roku ma mleczarnię przy Bahnhofstraße. [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Młyn miał „Schechtung”, najpewniej Emil Schlichting z tej samej książki. Piekarz Helmut „Bolz” to najpewniej Helmut Boltz, który w 1942 roku sprzedawał tytoń i słodycze. Piekarz Robert Sack nazywa się w obu drukach tak samo. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+Nazwiska właścicieli są często przekręcone. Mleczarnia należała do „Eger Frotza”. [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) To najpewniej Fritz Egger, który w książce telefonicznej z 1942 roku ma mleczarnię przy Bahnhofstraße. [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Młyn miał „Schechtung”, najpewniej Emil Schlichting z tej samej książki. Piekarz Helmut „Bolz” to najpewniej Helmut Boltz, który w 1942 roku sprzedawał tytoń i słodycze. Piekarz Robert Sack nazywa się w obu drukach tak samo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
 
-Przy cegielni nie ma nazwiska. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku cegłę z piasku i wapna robił tu majster budowlany F. Gützkow, a Gustav Damaschke wyroby z cementu i dachówki. [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Tartak w Prechlauer Mühle, dzisiejszym Przechlewku, należał do Franza Austena. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+Przy cegielni nie ma nazwiska. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku cegłę z piasku i wapna robił tu majster budowlany F. Gützkow, a Gustav Damaschke wyroby z cementu i dachówki. [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Tartak w Przechlewku należał do Franza Austena. [244](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
 
 ### Kowal i rower
 
-We wrześniu 1939 roku przyszły kolejowy kowal uciekał z kolegami na rowerach do Warszawy. Zabrakło dla niego munduru i broni, więc wziął łopatę i kopał okopy. Kiedy przyszli Niemcy, trafił na krótko do niewoli, a potem do Przechlewa, do gospodarstwa Waltera Moeka. Kiedy to było, gazeta nie podała. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
+We wrześniu 1939 roku przyszły kolejowy kowal uciekał z kolegami na rowerach do Warszawy. Zabrakło dla niego munduru i broni, więc wziął łopatę i kopał okopy. Kiedy przyszli Niemcy, trafił na krótko do niewoli, a potem do Przechlewa, do gospodarstwa Waltera Moeka. Kiedy to było, gazeta nie podała. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
 
-W styczniu 1948 roku ożenił się i zamieszkał w Przechlewie. Ponad trzydzieści lat pracował w kolejowej kuźni, a na emeryturze był gospodarzem stadionu. W 2008 roku miał 89 lat i co rano jechał na damce trzy kilometry po gazetę. „Dla mnie lepiej na rowerze jak na piechotę”, śmiał się. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
+W styczniu 1948 roku ożenił się i zamieszkał w Przechlewie. Ponad trzydzieści lat pracował w kolejowej kuźni, a na emeryturze był gospodarzem stadionu. W 2008 roku miał 89 lat i co rano jechał na damce trzy kilometry po gazetę. „Dla mnie lepiej na rowerze jak na piechotę”, śmiał się. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
 
 ### „Znów gonisz do tej straży”
 
@@ -704,19 +736,19 @@ Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo po
 
 ### Piekarnia gigant
 
-Pod koniec lat pięćdziesiątych gminna spółdzielnia miała jeden ciągnik i dwa konie, a towar rozdzielała dla jedenastu wsi. Ludzie brali koszyk i szli pieszo po chleb. Tak wspominał jej późniejszy prezes. Od 1964 roku wprowadzał swoje plany i zbudował piekarnię giganta, a ludzie dziwili się, że „zwariował”. Na początku 1986 roku pracowała na trzy zmiany i nie mogła nastarczyć. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
+Pod koniec lat pięćdziesiątych gminna spółdzielnia miała jeden ciągnik i dwa konie, a towar rozdzielała dla jedenastu wsi. Ludzie brali koszyk i szli pieszo po chleb. Tak wspominał jej późniejszy prezes. Od 1964 roku wprowadzał swoje plany i zbudował piekarnię giganta, a ludzie dziwili się, że „zwariował”. Na początku 1986 roku pracowała na trzy zmiany i nie mogła nastarczyć. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
 
-Prezes opowiadał też, że wrócił z emerytury 1 maja i zaraz się zdenerwował. Spółdzielnia płaciła 700 złotych kary dziennie za ścieki wpuszczane do jeziora. Pracownicy i mieszkańcy ułożyli więc rurę do oczyszczalni, bez zapłaty. Pod dwiema jezdniami przeciągali ją dwa dni, bez zatrzymywania ruchu. W którym roku to było, gazeta nie podała. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
+Prezes opowiadał też, że wrócił z emerytury 1 maja i zaraz się zdenerwował. Spółdzielnia płaciła 700 złotych kary dziennie za ścieki wpuszczane do jeziora. Pracownicy i mieszkańcy ułożyli więc rurę do oczyszczalni, bez zapłaty. Pod dwiema jezdniami przeciągali ją dwa dni, bez zatrzymywania ruchu. W którym roku to było, gazeta nie podała. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
 
 ### Dwie studnie
 
 W 1966 roku Przechlewo miało duży dom kultury, kawiarnię, nowoczesnego fryzjera, a nawet warsztat, w którym naprawiano telewizory. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) Brakowało wody. Gazeta pisała, że na trzy tysiące mieszkańców są dwie studnie. Dwanaście instytucji i przedsiębiorstw połączyło więc pieniądze i w czerwcu budowa wodociągu już trwała. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
-W tym samym miesiącu pod wsią stały namioty, po obu stronach szosy. Przez tydzień odpoczywało tu całe Technikum Mechaniczne z Torunia, ponad 900 uczniów i nauczycieli. Było wśród nich kilku młodych Ghańczyków, którzy uczyli się w Toruniu zawodu. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278)
+W tym samym miesiącu pod wsią stały namioty, po obu stronach szosy. Przez tydzień odpoczywało tu całe Technikum Mechaniczne z Torunia, ponad 900 uczniów i nauczycieli. Było wśród nich kilku młodych Ghańczyków, którzy uczyli się w Toruniu zawodu. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278)
 
 ### Cztery tysiące tulipanów
 
-W 1967 roku koło gospodyń w Przechlewie hodowało tulipany na cebulki. Sama przewodnicząca miała ich ponad cztery tysiące i spodziewała się z nich dziesięciu tysięcy cebulek. Miały trafić do innych kół gospodyń i do uczestniczek konkursu „Ukwiecamy wieś koszalińską”. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+W 1967 roku koło gospodyń w Przechlewie hodowało tulipany na cebulki. Sama przewodnicząca miała ich ponad cztery tysiące i spodziewała się z nich dziesięciu tysięcy cebulek. Miały trafić do innych kół gospodyń i do uczestniczek konkursu „Ukwiecamy wieś koszalińską”. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
 
 ### Piętnaście tysięcy gości
 
@@ -726,25 +758,21 @@ Za miedzą gospodarował Wojciech Gasiński. „U nas teraz dobrze, niech się 
 
 Wieś się wtedy stroiła. Już w 1965 roku reporter widział płoty malowane w „pikasy” i ponad 30 hektarów truskawek przy drodze. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
 
-### Szachiści
-
-Klub Brda Przechlewo miał drużynę szachową. Wiosną 1969 roku zremisowała z drużyną z Połczyna, która wygrała wtedy całe rozgrywki. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) Pod koniec czerwca młody szachista z Przechlewa był trzeci w mistrzostwach okręgu juniorów. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69812) W październiku 1970 roku Brda pokonała Połczyn pięć do jednego i prowadziła w lidze okręgowej. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622)
-
 ### Obiecana szkoła
 
-W 1974 roku szkołę w Przechlewie objął nauczyciel, który uczył wcześniej między innymi w [Sokolu](https://adamzorib.github.io/sokole/) i w [Rudnikach](https://adamzorib.github.io/rudniki/). Zgodził się, kiedy władze zapewniły, że będzie nowa szkoła. Na razie było ciasno, bo zamknięto szkoły w pięciu okolicznych wsiach. W nowym budynku lekcje zaczęły się dopiero w 1988 roku. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+W 1974 roku szkołę w Przechlewie objął nauczyciel, który uczył wcześniej między innymi w [Sokolu](https://adamzorib.github.io/sokole/) i w [Rudnikach](https://adamzorib.github.io/rudniki/). Zgodził się, kiedy władze zapewniły, że będzie nowa szkoła. Na razie było ciasno, bo zamknięto szkoły w pięciu okolicznych wsiach. W nowym budynku lekcje zaczęły się dopiero we wrześniu 1988 roku. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
-Kiedyś dojeżdżał do szkoły w Nowej Brdzie i na zimę przyczepił narty do motocykla. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Jak to się skończyło, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#narty).
+Kiedyś dojeżdżał do szkoły w Nowej Brdzie i na zimę przyczepił narty do motocykla. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Jak to się skończyło, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#narty).
 
 ### Kaktus na dłoni
 
-Od decyzji o nowym stadionie minęło dziesięć lat. Budowano go w czynie społecznym. Pracami kierował emeryt Eugeniusz Matuła. „Jak wam się uda, to mi kaktus…”, zaczął ktoś ze wsi. W lipcu 1985 roku gazeta napisała, że stadion jest prawie gotowy, a kaktusy na dłoni nie rosną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) We wrześniu 1988 roku otwarto też nową szkołę. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+Od decyzji o nowym stadionie minęło dziesięć lat. Budowano go w czynie społecznym. Pracami kierował emeryt Eugeniusz Matuła. „Jak wam się uda, to mi kaktus…”, zaczął ktoś ze wsi. W lipcu 1985 roku gazeta napisała, że stadion jest prawie gotowy, a kaktusy na dłoni nie rosną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
 ### Puste miejsce na aptekę
 
-W czerwcu 1985 roku gotowy był budynek nowego ośrodka zdrowia w Przechlewie. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) Zbudowano go ze składek na Narodowy Fundusz Ochrony Zdrowia. W marcu 1986 roku ośrodek już działał. Tylko tam, gdzie miała być apteka, było pusto. Starą zamknięto, nowej nie otwarto. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
+W czerwcu 1985 roku gotowy był budynek nowego ośrodka zdrowia w Przechlewie. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) Zbudowano go ze składek na Narodowy Fundusz Ochrony Zdrowia. W marcu 1986 roku ośrodek już działał. Tylko tam, gdzie miała być apteka, było pusto. Starą zamknięto, nowej nie otwarto. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
 
-Według projektu miała tylko sprzedawać gotowe leki. Kiedy budynek już stał, w województwie postanowiono, że w Przechlewie powinna być duża apteka, w której leki się także robi. Miała zająć miejsce gabinetów, a gabinety miejsce apteki. Gminna Rada Narodowa się nie zgodziła. Obawiano się, że po przeróbkach ośrodek będzie gorzej działał. Radni chcieli powiększyć aptekę bez przenoszenia gabinetów i mieli o tym rozmawiać z „Cefarmem”, czyli firmą od aptek. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) Jak to się skończyło, nie wiemy.
+Według projektu miała tylko sprzedawać gotowe leki. Kiedy budynek już stał, w województwie postanowiono, że w Przechlewie powinna być duża apteka, w której leki się także robi. Miała zająć miejsce gabinetów, a gabinety miejsce apteki. Gminna Rada Narodowa się nie zgodziła. Obawiano się, że po przeróbkach ośrodek będzie gorzej działał. Radni chcieli powiększyć aptekę bez przenoszenia gabinetów i mieli o tym rozmawiać z „Cefarmem”, czyli firmą od aptek. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) Jak to się skończyło, nie wiemy.
 
 ### Zamiast żywych świń
 
@@ -752,9 +780,9 @@ W 1989 roku tutejszy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr
 
 ### Tona w dziesięć dni
 
-W marcu 1989 roku dziennikarz poszedł w Przechlewie za chłopcami, którzy taszczyli zwoje papieru i kartonu. Doszedł do punktu skupu, gdzie za kilogram makulatury płacono 9 złotych. Uczniowie przynosili ją z domów, a stali zbieracze obchodzili sklepy i stację kolejową. Kierownik mówił, że uczniowie potrafią w dziesięć dni zebrać tonę. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+W marcu 1989 roku dziennikarz poszedł w Przechlewie za chłopcami, którzy taszczyli zwoje papieru i kartonu. Doszedł do punktu skupu, gdzie za kilogram makulatury płacono 9 złotych. Uczniowie przynosili ją z domów, a stali zbieracze obchodzili sklepy i stację kolejową. Kierownik mówił, że uczniowie potrafią w dziesięć dni zebrać tonę. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
 
-Gospodynie sprzedawały tu jajka, średnio 25–30 kilogramów dziennie, i wszystkie prześwietlano. Latem skupowano owoce. W 1988 roku do przetwórni w Miastku pojechało stąd 15 ton porzeczek. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+Gospodynie sprzedawały tu jajka, średnio 25–30 kilogramów dziennie, i wszystkie prześwietlano. Latem skupowano owoce. W 1988 roku do przetwórni w Miastku pojechało stąd 15 ton porzeczek. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
 
 ### Ostatni pociąg
 
@@ -776,15 +804,15 @@ Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia
 
 ### Sklep w autobusie
 
-Na początku 2006 roku dziennikarz wsiadł pod Urzędem Gminy do autobusu, w którym był sklep. Autobus od poniedziałku do soboty objeżdżał wsie, w których sklepów nie było. Jeden objazd trwał około ośmiu godzin. Właściciel robił to od trzynastu lat. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+Na początku 2006 roku dziennikarz wsiadł pod Urzędem Gminy do autobusu, w którym był sklep. Autobus od poniedziałku do soboty objeżdżał wsie, w których sklepów nie było. Jeden objazd trwał około ośmiu godzin. Właściciel robił to od trzynastu lat. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-Ponad rok wcześniej zamknięto sklep w Lisewie i wójt poprosił go, żeby jeździł także tam. Od tej pory miał zajęte również soboty. Na urlopie był ostatni raz jakieś dziesięć lat wcześniej. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Co kupowano w autobusie i kto na niego czekał, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#sklep2006).
+Ponad rok wcześniej zamknięto sklep w Lisewie i wójt poprosił go, żeby jeździł także tam. Od tej pory miał zajęte również soboty. Na urlopie był ostatni raz jakieś dziesięć lat wcześniej. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Co kupowano w autobusie i kto na niego czekał, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#sklep2006).
 
 ### Dziś
 
 W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [87](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
 
-W Przechlewie były dwa składowiska śmieci, stare i nowe. W październiku 2014 roku stare było już przykryte i obsiane, a prace na nowym były na ukończeniu. [215](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Robiło to razem dziesięć gmin. Więcej pisze o tym [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009).
+W Przechlewie były dwa składowiska śmieci, stare i nowe. W październiku 2014 roku stare było już przykryte i obsiane, a prace na nowym były na ukończeniu. [212](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Robiło to razem dziesięć gmin. Więcej pisze o tym [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009).
 
 W pobliskiej Suszce rośnie dąb, który ma ponad dwieście lat. Od 1978 roku jest pomnikiem przyrody. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) W marcu 2025 roku w gminie powstał nowy rezerwat przyrody, Białe Torfowisko. Ma prawie 175 hektarów. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0)
 
@@ -820,7 +848,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Przechlewie zamawia kronikę wydaną w Królewcu. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
-**29 XI 1841** — Wieś zamknięta z powodu chorób bydła i owiec. [216](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up)
+**29 XI 1841** — Wieś zamknięta z powodu chorób bydła i owiec. [213](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up)
 
 **VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
 
@@ -838,13 +866,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
-**29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
+**VIII 1883** — Gazeta podaje, że we wsi osiadł doktor Harguth. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVM2NWIMW5OWFDYUXXFC2S42GDSAQFPI?issuepage=2)
 
-**24 I 1889** — Rolnicy z Przechlewa i Pawłówka mają razem kupować nawozy. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+**29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
 
-**VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+**24 I 1889** — Rolnicy z Przechlewa i Pawłówka mają razem kupować nawozy. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
-**VIII 1890** — Gazeta pisze o rakach znad Renu w Brdzie. Związek byłych żołnierzy ma 110 członków. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+**VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+
+**VIII 1890** — Gazeta pisze o rakach znad Renu w Brdzie. Związek byłych żołnierzy ma 110 członków. [199](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
 
 **29 XI 1890** — Rozbite zebranie w gospodzie Knutha. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
 
@@ -854,6 +884,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 V 1891** — Napad na listonosza w lesie. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_107_245551/page/n2)
 
+**1892** — Ewangelicy dostają własną parafię. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
+
 **VII 1892** — Pierwsza niedziela bez handlu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902)
 
 **VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
@@ -862,11 +894,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1893** — Setki robotników przychodzą na zebranie, którego nie było. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
-**10 X 1893** — Żona pastora Hartwiga zamawia pięćdziesiąt butelek piwa z żelazem. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
+**10 X 1893** — Żona pastora Hartwiga zamawia pięćdziesiąt butelek piwa z żelazem. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12)
 
 **II 1894** — Powstaje bractwo strzeleckie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4)
 
-**III 1894** — Właściciel majątku Zawadda znajduje u siebie wapno. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2)
+**III 1894** — Właściciel majątku Zawada znajduje u siebie wapno. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2)
 
 **19 VIII 1894** — Młynarz Theullières zostaje królem strzelców. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
@@ -880,11 +912,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1896** — Rolnicy liczą straty przez wściekliznę. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4)
 
+**III 1897** — Gazeta pisze o dwóch agentach, którzy chcą kupować majątki. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1)
+
 **V 1897** — Sołtys Hintz szuka dekarza. [141](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_115_264483/page/n10)
 
-**29 VI 1897** — Poświęcenie pierwszego kościoła ewangelickiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
+**29 VI 1897** — Poświęcenie pierwszego kościoła ewangelickiego. Biblię na ołtarz daje cesarzowa. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PKX2DPBMUDBQLOT57HORUM6NLRH5IQY?issuepage=9) [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3)
 
-**XII 1897** — Pastor Borowski zastępuje pastora Hartwiga. [245](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
+**XII 1897** — Pastor Borowski zastępuje pastora Hartwiga. [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5)
 
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
@@ -894,49 +928,43 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 IX 1898** — Gazeta: z Przechlewa można już zadzwonić do Człuchowa. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
-**30 X 1898** — Pierwszy jubileusz małżeński w nowym kościele. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317)
-
 **1 IX 1899** — Kundemu płonie sześćdziesiąt krów. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
 **I 1900** — Gazeta drukuje list żydowskiego nauczyciela. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
 
-**17 IV 1900** — Tłum rozbija wystawy i drzwi żydowskich kupców. [242](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3)
+**17 IV 1900** — Tłum rozbija wystawy i drzwi żydowskich kupców. [239](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3)
 
-**początek V 1900** — Tłum krzyczy na żydowskich handlarzy na jarmarku. [246](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1)
+**początek V 1900** — Tłum krzyczy na żydowskich handlarzy na jarmarku. [243](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1)
 
-**V 1900** — Kupiec Sello skarży się na Hinza do rejencji. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3)
+**V 1900** — Kupiec Sello skarży się na Hinza do rejencji. [202](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3)
 
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
-**III 1902** — Majątek kupują Waubke i Plut. [236](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5)
+**III 1902** — Majątek kupują Waubke i Plut. [233](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5)
 
-**X 1902** — Prokurator w Berlinie: to, co mówiono o Eisenstädcie, jest nieprawdą. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3)
+**X 1902** — Prokurator w Berlinie: to, co mówiono o Eisenstädcie, jest nieprawdą. [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3)
 
-**1 XI 1902** — Otwarcie stacji. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
+**1 XI 1902** — Otwarcie stacji. [237](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
-**VI 1903** — Gazeta pisze o wypadku w studni. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
+**VI 1903** — Gazeta pisze o wypadku w studni. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
 
-**III 1904** — Plath sprzedaje resztę majątku. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11)
+**VIII 1903** — Cesarzowa przysyła dzbany, wazy i talerze na loterię. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UAGFAICMSEAUQGO6EY63QCIZFF4VYRF2?issuepage=6)
+
+**III 1904** — Plath sprzedaje resztę majątku. [175](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11)
 
 **18 XII 1904** — Ostatnie nabożeństwo w kościele zjedzonym przez grzyb. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
 
 **21 V 1905** — Fałszywy detektyw chce 5600 marek od ojca zamordowanego gimnazjalisty. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
-**18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
-
-**1 XI 1905** — Sąd wpisuje firmę Paula Butzkego: tartak, cegła i budowy. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21)
-
-**XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
+**1 XI 1905** — Sąd wpisuje firmę Paula Butzkego: tartak, cegła i budowy. [220](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21)
 
 **10 IX 1906** — Meteor oświetla okolicę na trzy sekundy. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
 
 **X 1906** — Gazeta pisze o wniosku, żeby sprowadzić robotników z Chin. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1)
 
-**XI 1906** — Gazeta: rolnicy z Tiegenhof poparli wniosek Przechlewa. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DIJWNBUID332WC47WBHSFFFIXP2W6FY?issuepage=2)
-
 **III 1907** — Dwa konie kowala Osta toną pod lodem. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
 
-**8 I 1909** — Upadłość kupca Adalberta Lomnitza. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27)
+**8 I 1909** — Upadłość kupca Adalberta Lomnitza. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27)
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -956,31 +984,31 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 35 nazwiskach słowo „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
 
-**VI 1920** — Gazeta pisze o strzale na granicy. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5)
+**VI 1920** — Gazeta pisze o strzale na granicy. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5)
 
-**23 II 1921** — Statut spółdzielni od prądu i maszyn. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
+**23 II 1921** — Statut spółdzielni od prądu i maszyn. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
 
-**8 VIII 1922** — Termin w hotelu przy dworcu: ile zapłacić za majątek. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
+**8 VIII 1922** — Termin w hotelu przy dworcu: ile zapłacić za majątek. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
-**VI 1927** — Szesnaście osób zatruwa się mięsem. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2)
+**VI 1927** — Szesnaście osób zatruwa się mięsem. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2)
 
-**VII 1927** — Trąba powietrzna w Zawadzie. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+**VII 1927** — Trąba powietrzna w Zawadzie. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
 
-**4 IV 1932** — Zebranie socjaldemokratów, dwustu wyborców. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+**4 IV 1932** — Zebranie socjaldemokratów, dwustu wyborców. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
-**XII 1932** — Sejm pruski zajmuje się osadnikami z Adlig Prechlau. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3)
+**XII 1932** — Sejm pruski zajmuje się osadnikami z Adlig Prechlau. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3)
 
-**VIII 1937** — Gazeta: Keller z Przechlewa został honorowym sędzią Trybunału Ludowego. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1)
+**VIII 1937** — Gazeta: Keller z Przechlewa został honorowym sędzią Trybunału Ludowego. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1)
 
 **V 1939** — Alex i Flora Todtenkopfowie wyjeżdżają do Holandii. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
-**8 XI 1941** — Z Hamburga do Mińska wywieziono Theophile Blanari, urodzoną w Przechlewie. [218](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
+**8 XI 1941** — Z Hamburga do Mińska wywieziono Theophile Blanari, urodzoną w Przechlewie. [215](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
 
-**3 X 1942** — Z Berlina do Theresienstadt wywieziono Minnę Hirsch, urodzoną w Przechlewie. [220](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html)
+**3 X 1942** — Z Berlina do Theresienstadt wywieziono Minnę Hirsch, urodzoną w Przechlewie. [217](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html)
 
-**8 I 1943** — Umiera Fritze Abraham, urodzona w Przechlewie, wywieziona do Theresienstadt. [213](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
+**8 I 1943** — Umiera Fritze Abraham, urodzona w Przechlewie, wywieziona do Theresienstadt. [210](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
 
 **IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [92](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
@@ -990,39 +1018,41 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 V 1946** — Partyzanci „Łupaszki” rozbijają posterunek milicji. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
-**II–III 1947** — Młyn, mleczarnia, piekarnie i sześć stacji benzynowych na wykazach przedsiębiorstw, które przejmuje państwo. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
+**II–III 1947** — Młyn, mleczarnia, piekarnie i sześć stacji benzynowych na wykazach przedsiębiorstw, które przejmuje państwo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
-**1964** — Spółdzielnia zaczyna się rozbudowywać. Powstanie wielka piekarnia. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
+**1964** — Spółdzielnia zaczyna się rozbudowywać. Powstanie wielka piekarnia. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
 
 **VI 1966** — Dwie studnie na trzy tysiące ludzi. Wodociąg jest w budowie. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
-**VIII 1967** — Gazeta o hodowli tulipanów w kole gospodyń. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+**VIII 1967** — Gazeta o hodowli tulipanów w kole gospodyń. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
 
 **15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
 
-**1974** — Nowy dyrektor szkoły. Władze zapewniają go, że będzie nowy budynek. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+**1974** — Nowy dyrektor szkoły. Władze zapewniają go, że będzie nowy budynek. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
-**VI 1985** — Gotowy budynek nowego ośrodka zdrowia. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507)
+**VI 1985** — Gotowy budynek nowego ośrodka zdrowia. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507)
 
 **VII 1985** — Nowy stadion jest prawie gotowy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
 
-**III 1986** — Gazeta o pustym miejscu na aptekę w ośrodku zdrowia. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
+**III 1986** — Gazeta o pustym miejscu na aptekę w ośrodku zdrowia. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
 
 **IX 1988** — Nowa szkoła. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
 **II 1989** — PGR buduje zakład mięsny. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923)
 
-**17 III 1989** — Gazeta: uczniowie potrafią zebrać tonę makulatury w dziesięć dni. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+**17 III 1989** — Gazeta: uczniowie potrafią zebrać tonę makulatury w dziesięć dni. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+
+**połowa 1991** — Ostatni pociąg osobowy. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 **IX 2003** — Marta Żmuda Trzebiatowska recytuje Gałczyńskiego. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 **VIII 2004** — Nurkowie zamiast samolotu znajdują wóz. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
 
-**10 II 2006** — Reportaż o sklepie w autobusie. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+**10 II 2006** — Reportaż o sklepie w autobusie. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 ## Liczby, nazwy, osoby
 
@@ -1726,263 +1756,269 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 171. [„Głos Koszaliński”, nr 145 (4282), czerwiec 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) · PL  
    S. 5, artykuł o powiecie człuchowskim: woda i wodociąg w Przechlewie — Odczyt ze skanu · XII 2026
 
-172. [„Głos Koszaliński”, nr 112 (5155), 6 V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) · PL  
-   Wyniki rozgrywek szachowych — Tekst rozpoznany maszynowo · XII 2026
-
-173. [„Głos Koszaliński”, nr 167 (5210), 30 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69812) · PL  
-   Mistrzostwa juniorów okręgu w szachach — Tekst rozpoznany maszynowo · XII 2026
-
-174. [„Głos Koszaliński”, nr 285 (5678), 13 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622) · PL  
-   Wyniki ligi okręgowej w szachach — Tekst rozpoznany maszynowo · XII 2026
-
-175. [„Die Presse”, Toruń, nr 280, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5) · DE  
+172. [„Die Presse”, Toruń, nr 280, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5) · DE  
    Wiadomość z Przechlewa z 27 listopada: doktor Wilcke odchodzi do Genthin — Odczyt ze skanu · XII 2026
 
-176. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+173. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
 
-177. [Hallesche Zeitung, 23 I 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) · DE  
+174. [Hallesche Zeitung, 23 I 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) · DE  
    s. 8: ogłoszenie Fincka z Przechlewa: ziemia na gospodarstwa, wiadomość o mleczarni parowej — Tekst rozpoznany maszynowo · XII 2026
 
-178. [Deutsche Tageszeitung (Berlin), 19 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) · DE  
+175. [Deutsche Tageszeitung (Berlin), 19 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) · DE  
    s. 11: ogłoszenie o sprzedaży reszty majątku Przechlewo. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-179. [Deutsche Tageszeitung (Berlin), 21 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) · DE  
+176. [Deutsche Tageszeitung (Berlin), 21 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) · DE  
    s. 6: to samo ogłoszenie, z podpisem. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-180. [Staatsbürger-Zeitung (Berlin), 7 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JG4WZ7OBQIPXWZ2NRTOTY3422MUMJ4V?issuepage=1) · DE  
+177. [Staatsbürger-Zeitung (Berlin), 7 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JG4WZ7OBQIPXWZ2NRTOTY3422MUMJ4V?issuepage=1) · DE  
    s. 1: gazeta antysemicka: fałszywa wiadomość o aresztowaniu rzeźnika z Przechlewa, z nazwiskiem „Eisenhardt”. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-181. [Staatsbürger-Zeitung (Berlin), 9 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AVDMNBBAGF5WCQY3OADPDAHZZIAK6NHV?issuepage=7) · DE  
+178. [Staatsbürger-Zeitung (Berlin), 9 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AVDMNBBAGF5WCQY3OADPDAHZZIAK6NHV?issuepage=7) · DE  
    s. 7: ta sama gazeta: aresztowano nie jego, tylko brata z Człuchowa. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-182. [Berliner Tageblatt, 7 X 1902, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3) · DE  
+179. [Berliner Tageblatt, 7 X 1902, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3) · DE  
    s. 3: sprawozdanie z sądu w Berlinie, oświadczenie prokuratora o Eisenstädcie. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-183. [Norddeutsche Allgemeine Zeitung (Berlin), 7 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E33CRXTO23PASJEUOJ3NAX6OQW3JFRM5?issuepage=10) · DE  
+180. [Norddeutsche Allgemeine Zeitung (Berlin), 7 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E33CRXTO23PASJEUOJ3NAX6OQW3JFRM5?issuepage=10) · DE  
    s. 10: ta sama rozprawa, skrzynia z serem limburskim. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-184. [Deutsche Zeitung (Berlin), 1 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) · DE  
+181. [Deutsche Zeitung (Berlin), 1 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) · DE  
    s. 6: początek procesu przeciw wydawcy i redaktorowi „Staatsbürger-Zeitung” — Odczyt ze skanu · XII 2026
 
-185. [Berliner Tageblatt, 19 VII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7) · DE  
+182. [Berliner Tageblatt, 19 VII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7) · DE  
    s. 7: proces pięciorga świadków przeciw Ottonowi Böcklerowi. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-186. [Der Reichsbote (Berlin), 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11) · DE  
+183. [Der Reichsbote (Berlin), 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11) · DE  
    s. 11: wypadek przy studni w Przechlewie. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-187. [Merseburger Korrespondent, 13 XI 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DIJWNBUID332WC47WBHSFFFIXP2W6FY?issuepage=2) · DE  
+184. [Merseburger Korrespondent, 13 XI 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DIJWNBUID332WC47WBHSFFFIXP2W6FY?issuepage=2) · DE  
    s. 2: towarzystwo rolnicze w Tiegenhof nad „wnioskiem Przechlewa” — Tekst rozpoznany maszynowo · XII 2026
 
-188. [Königsberger Hartungsche Zeitung, 11 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5) · DE  
+185. [Königsberger Hartungsche Zeitung, 11 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5) · DE  
    s. 5: notatka „Polnische Grenzschikane”, tylko strona niemiecka. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-189. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 VI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9) · DE  
+186. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 VI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9) · DE  
    s. 9: siedem wezwań komisarza wywłaszczeń w sprawie majątku Adlig Prechlau. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-190. [General-Anzeiger (Nadrenia), 25 III 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YOUAL6HIJA5QAWTS2JLHJCB3IUMDXK7?issuepage=1) · DE  
+187. [General-Anzeiger (Nadrenia), 25 III 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YOUAL6HIJA5QAWTS2JLHJCB3IUMDXK7?issuepage=1) · DE  
    s. 1: sąd w Mettmann adresuje pismo do Przechlewa „Polen, Ausland” — Tekst rozpoznany maszynowo · XII 2026
 
-191. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
+188. [Vorwärts (Berlin), 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
    s. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-192. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 16 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3) · DE  
+189. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 16 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3) · DE  
    s. 3: sejm pruski o osadnikach z Adlig Prechlau. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-193. [Dortmunder Zeitung, 16 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) · DE  
+190. [Dortmunder Zeitung, 16 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) · DE  
    s. 2: zapowiedź przyjazdu podkomisji 20 i 21 grudnia — Odczyt ze skanu · XII 2026
 
-194. [Hamburger Fremdenblatt, 5 VIII 1937, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1) · DE  
+191. [Hamburger Fremdenblatt, 5 VIII 1937, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1) · DE  
    s. 1: nowi honorowi członkowie Trybunału Ludowego. Prasa sterowana przez państwo. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-195. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 IV 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4QEGB4XV6VSMIJ7SLEE2WEIQMYYI2FI?issuepage=4) · DE  
+192. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 IV 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4QEGB4XV6VSMIJ7SLEE2WEIQMYYI2FI?issuepage=4) · DE  
    s. 4: lista kandydatów Hitlera do Reichstagu, numer 338. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-196. [Volksgerichtshof, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Volksgerichtshof) · DE  
+193. [Volksgerichtshof, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Volksgerichtshof) · DE  
    Po co powstał Trybunał Ludowy i kto w nim sądził — Opracowanie wtórne · odczyt XII 2026
 
-197. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 IX 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR7KXY32ZXPXBW4WRQV3SM64HXOSM3RM?issuepage=11) · DE  
+194. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 IX 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR7KXY32ZXPXBW4WRQV3SM64HXOSM3RM?issuepage=11) · DE  
    s. 11: rejestr handlowy: wykreślenie firmy Amalie Todtenkopf. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-198. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IPAG6F65ZGSH3XMRSNITNN37DQ67D34C?issuepage=2) · DE  
+195. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IPAG6F65ZGSH3XMRSNITNN37DQ67D34C?issuepage=2) · DE  
    s. 2: lista osób pozbawionych obywatelstwa, numery 139–141. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-199. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPQQFRTG2PMHAEIIDZ2ME6DZONZMJQ5X?issuepage=1) · DE  
+196. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XPQQFRTG2PMHAEIIDZ2ME6DZONZMJQ5X?issuepage=1) · DE  
    s. 1: lista osób pozbawionych obywatelstwa, numer 85. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-200. [Aufbau (Nowy Jork), 24 X 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) · DE  
+197. [Aufbau (Nowy Jork), 24 X 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) · DE  
    s. 8: ogłoszenia o poszukiwanych, strona drukowana 16. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-201. [„Der Gesellige”, Grudziądz, nr 173, 27 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) · DE  
+198. [„Der Gesellige”, Grudziądz, nr 173, 27 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) · DE  
    Wiadomość z 25 lipca: budowa kościoła ewangelickiego w Przechlewie ma się zacząć za rok — Odczyt ze skanu · XII 2026
 
-202. [„Der Gesellige”, Grudziądz, nr 192, 19 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) · DE  
+199. [„Der Gesellige”, Grudziądz, nr 192, 19 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) · DE  
    Wiadomości z 15 sierpnia: raki znad Renu, koń i pszczoły, związek byłych żołnierzy — Odczyt ze skanu · XII 2026
 
-203. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
+200. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
    Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
 
-204. [„Der Gesellige”, Grudziądz, nr 283, 3 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) · DE  
+201. [„Der Gesellige”, Grudziądz, nr 283, 3 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) · DE  
    Wiadomość z 30 listopada: rozwiązane zebranie liberalnych wyborców — Odczyt ze skanu · XII 2026
 
-205. [Der Reichsbote, 18 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) · DE  
+202. [Der Reichsbote, 18 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) · DE  
    S. 3: skarga kupca Sella na Hinza. Gazeta jest wroga Żydom. — Odczyt ze skanu · XII 2026
 
-206. [Bergedorfer Zeitung, 18 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) · DE  
+203. [Bergedorfer Zeitung, 18 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) · DE  
    S. 2: szesnaście osób zatruło się mięsem. — Odczyt ze skanu · XII 2026
 
-207. [Głos Koszaliński, 27 VI 1966, nr 152 (4289)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278) · PL  
+204. [Głos Koszaliński, 27 VI 1966, nr 152 (4289)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278) · PL  
    S. 3: obóz Technikum Mechanicznego z Torunia pod Przechlewem. — Tekst rozpoznany maszynowo · XII 2026
 
-208. [Głos Koszaliński, 3 VIII 1967, nr 185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699) · PL  
+205. [Głos Koszaliński, 3 VIII 1967, nr 185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699) · PL  
    S. 3: hodowla cebulek tulipanów w kole gospodyń w Przechlewie. Słowo przed „10 tys. cebulek” jest nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
-209. [Głos Pomorza, 27–28 VII 1985, nr 173 (10299)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) · PL  
+206. [Głos Pomorza, 27–28 VII 1985, nr 173 (10299)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) · PL  
    S. 11: nowe obiekty służby zdrowia w województwie słupskim, w czerwcu przekazano ośrodek zdrowia w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-210. [Głos Pomorza, 17 III 1986, nr 64 (10493)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) · PL  
+207. [Głos Pomorza, 17 III 1986, nr 64 (10493)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) · PL  
    S. 8: spór o aptekę w nowym ośrodku zdrowia w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-211. [Harburger Tageblatt, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) · DE  
+208. [Harburger Tageblatt, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) · DE  
    S. 8: trąba powietrzna w Zawadzie. — Odczyt ze skanu · XII 2026
 
-212. [Westfälische Zeitung, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) · DE  
+209. [Westfälische Zeitung, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) · DE  
    S. 3: krótsza wiadomość o tej samej trąbie. — Odczyt ze skanu · XII 2026
 
-213. [JewishGen, Żydzi z Piły](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html) · EN  
+210. [JewishGen, Żydzi z Piły](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html) · EN  
    lista ofiar według książki Petera Simonsteina Cullmana; Fritze Abraham z domu Gabbe z Przechlewa — Strona internetowa · XII 2026
 
-214. [Deutscher Reichsanzeiger, 10 II 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) · DE  
+211. [Deutscher Reichsanzeiger, 10 II 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) · DE  
    S. 1: państwo zabiera majątek Nathana Bauma, urodzonego w Przechlewie, i jego żony Herty. — Odczyt ze skanu · XII 2026
 
-215. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+212. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    Przechlewo Stare i Przechlewo Nowe: wykaz robót. — Strona internetowa · XII 2026
 
-216. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 384](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) · DE  
+213. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 384](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) · DE  
    choroby bydła i owiec, zamknięcie wsi 29 listopada 1841 roku — Odczyt ze skanu · XII 2026
 
-217. [„Die Presse”, Toruń, nr 83, 10 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4) · DE  
+214. [„Die Presse”, Toruń, nr 83, 10 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4) · DE  
    Wiadomość z Przechlewa z 5 kwietnia: wypadek w majątku Zawada — Odczyt ze skanu · XII 2026
 
-218. [Kamienie pamięci w Hamburgu, Theophile i Jacob Blanari](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7) · DE  
+215. [Kamienie pamięci w Hamburgu, Theophile i Jacob Blanari](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7) · DE  
    Theophile z domu Weile, ur. 1880 w Przechlewie; warsztat stolarski, wywózka do Mińska — Strona internetowa · XII 2026
 
-219. [Kamienie pamięci w Berlinie, Julius Lewin](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) · DE  
+216. [Kamienie pamięci w Berlinie, Julius Lewin](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) · DE  
    kupiec, ur. 1877 w Przechlewie, wywieziony do Mińska — Strona internetowa · XII 2026
 
-220. [Lista wywiezionych do Theresienstadt, 3 X 1942](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) · DE  
+217. [Lista wywiezionych do Theresienstadt, 3 X 1942](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) · DE  
    poz. 218: Minna Hirsch z domu Gabbe, ur. 29 IV 1867 w Przechlewie — Odczyt ze skanu · XII 2026
 
-221. [„Der Gesellige”, Grudziądz, nr 164, VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) · DE  
+218. [„Der Gesellige”, Grudziądz, nr 164, VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) · DE  
    Wiadomość z powiatu z 15 lipca: poszukiwanie mordercy i nowa poczta w Przechlewie. — Odczyt ze skanu · XII 2026
 
-222. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+219. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
    S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
 
-223. [Deutscher Reichsanzeiger, 8 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) · DE  
+220. [Deutscher Reichsanzeiger, 8 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) · DE  
    S. 21: wpis firmy P. Butzke z 1 listopada. — Odczyt ze skanu · XII 2026
 
-224. [Deutscher Reichsanzeiger, 10 XII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) · DE  
+221. [Deutscher Reichsanzeiger, 10 XII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) · DE  
    S. 28: firma P. Butzke wykreślona 28 listopada. — Odczyt ze skanu · XII 2026
 
-225. [Deutscher Reichsanzeiger, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
+222. [Deutscher Reichsanzeiger, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
    S. 15: wpis kasy pożyczkowej dla Przechlewa i Pawłówka, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
 
-226. [Deutscher Reichsanzeiger, 29 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) · DE  
+223. [Deutscher Reichsanzeiger, 29 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) · DE  
    S. 23: wpis spółdzielni mleczarskiej dla Człuchowa, Przechlewa i Konarzyn, statut i zarząd. — Odczyt ze skanu · XII 2026
 
-227. [Deutscher Reichsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
+224. [Deutscher Reichsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
    S. 45: wpis spółdzielni od prądu i maszyn w Przechlewie, cel, zarząd, statut. — Odczyt ze skanu · XII 2026
 
-228. [Deutscher Reichsanzeiger, 30 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) · DE  
+225. [Deutscher Reichsanzeiger, 30 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) · DE  
    S. 39: nowy statut kasy „Darlehnsbank Raiffeisen” w Przechlewie, numer 3 w rejestrze. — Odczyt ze skanu · XII 2026
 
-229. [Deutscher Reichsanzeiger, 12 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) · DE  
+226. [Deutscher Reichsanzeiger, 12 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) · DE  
    S. 20: zmiana w zarządzie kasy, numer 3 w rejestrze. — Odczyt ze skanu · XII 2026
 
-230. [Deutscher Reichsanzeiger, 5 III 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20) · DE  
+227. [Deutscher Reichsanzeiger, 5 III 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20) · DE  
    S. 20: nowe zasady odpowiedzialności członków kasy. — Odczyt ze skanu · XII 2026
 
-231. [Deutscher Reichsanzeiger, 3 V 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) · DE  
+228. [Deutscher Reichsanzeiger, 3 V 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) · DE  
    S. 35: wpis „Pierwszej przechlewskiej mleczarni parowej” z 22 kwietnia. — Odczyt ze skanu · XII 2026
 
-232. [Deutscher Reichsanzeiger, 9 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) · DE  
+229. [Deutscher Reichsanzeiger, 9 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) · DE  
    S. 27: upadłość kupca Adalberta Lomnitza, 8 stycznia. — Odczyt ze skanu · XII 2026
 
-233. [Deutscher Reichsanzeiger, 11 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) · DE  
+230. [Deutscher Reichsanzeiger, 11 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) · DE  
    S. 30: na zebranie nie przyszedł żaden wierzyciel, nowy termin. — Odczyt ze skanu · XII 2026
 
-234. [Deutscher Reichsanzeiger, 13 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24) · DE  
+231. [Deutscher Reichsanzeiger, 13 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24) · DE  
    S. 24: koniec tej sprawy 6 października. — Odczyt ze skanu · XII 2026
 
-235. [Deutscher Reichsanzeiger, 10 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24) · DE  
+232. [Deutscher Reichsanzeiger, 10 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24) · DE  
    S. 24: koniec drugiej upadłości, właścicielką firmy jest Agathe Lomnitz. — Odczyt ze skanu · XII 2026
 
-236. [„Die Presse”, Toruń, nr 63, 15 III 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) · DE  
+233. [„Die Presse”, Toruń, nr 63, 15 III 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) · DE  
    Wiadomość z 12 marca: Waubke i Plut kupili majątek w Przechlewie — Odczyt ze skanu · XII 2026
 
-237. [„Die Presse”, Toruń, nr 205, 2 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1) · DE  
+234. [„Die Presse”, Toruń, nr 205, 2 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1) · DE  
    Wiadomość z 29 sierpnia: aptekarz Reiß sprzedał aptekę — Odczyt ze skanu · XII 2026
 
-238. [„Norddeutsche Allgemeine Zeitung”, 15 III 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) · DE  
+235. [„Norddeutsche Allgemeine Zeitung”, 15 III 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) · DE  
    S. 6: ta sama wiadomość. Drugi nabywca zapisany „Plutt” — Odczyt ze skanu · XII 2026
 
-239. [Deutsche Tageszeitung (Berlin), 6 V 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) · DE  
+236. [Deutsche Tageszeitung (Berlin), 6 V 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) · DE  
    S. 3: ogłoszenie o zaręczynach Margot Jahns z Bydgoszczy i Johannesa Waubkego, właściciela majątku w Przechlewie — Odczyt ze skanu · XII 2026
 
-240. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+237. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
-241. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+238. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
    S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
-242. [Saale-Zeitung (Halle), 21 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) · DE  
+239. [Saale-Zeitung (Halle), 21 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LB7GZCMZE2WUK3434JCORRKMQKWZ5EI6?issuepage=3) · DE  
    S. 3, „Zum Konitzer Mord”: najgorzej było 17 kwietnia. Rozbito prawie wszystkie wystawy i drzwi żydowskich kupców. Miejscowa policja nie dała rady, późnym wieczorem przyszedł jeszcze jeden telegram z prośbą o żandarmów. — Tekst rozpoznany maszynowo · XII 2026
 
-243. [Tägliche Rundschau, 28 X 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) · DE  
+240. [Tägliche Rundschau, 28 X 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5AEXLYJ4LWHTEVIW4PME5YER7QLGPJWB?issuepage=12) · DE  
    S. 12, reklama piwa słodowego z żelazem firmy Johann Hoff. List „Frau Prediger Hartwig”, Prechlau b. Schlochau, 10 X 1893: prosi o 50 butelek, „bei Blutarmuth besser wie Medicin wirkt”. — Odczyt ze skanu · XII 2026
 
-244. [Der Reichsbote, 7 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) · DE  
+241. [Der Reichsbote, 7 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQXPAS5XNYQEOFYFOSAY6GVMNPDYKYKO?issuepage=10) · DE  
    S. 10, ta sama reklama i ten sam list, już bez daty. — Odczyt ze skanu · XII 2026
 
-245. [Königsberger Hartungsche Zeitung, 11 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5) · DE  
+242. [Königsberger Hartungsche Zeitung, 11 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A46RYVUTVQFK4DHTKU2ICLZ5HHYLU3SF?issuepage=5) · DE  
    S. 5, obsada parafii: do Sobbowitz pastor Hartwig z Prechlau, do Prechlau pastor Borowski z Sobbowitz. — Odczyt ze skanu · XII 2026
 
-246. [Staatsbürger-Zeitung, gazeta antysemitów, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) · DE  
+243. [Staatsbürger-Zeitung, gazeta antysemitów, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) · DE  
    S. 1, wiadomość z Chojnic z 2 maja: jarmark na bydło i kram w Przechlewie, tłum krzyczy „Hep-Hep”, około pięciu żandarmów, handlarze zwijają stragany przed południem. — Odczyt ze skanu · XII 2026
 
-247. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+244. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
    Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1653: tartak, „Prechlau Muehle”, Franz Austen; s. 49, nr 1721: warsztat traktorów. — Odczyt ze skanu · XII 2026
 
-248. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+245. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4161: młyn elektryczny, „Schechtung”; s. 146, nr 3724–3726: trzy piekarnie; s. 123, nr 3005: cegielnia. — Odczyt ze skanu · XII 2026
 
-249. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) · PL  
+246. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 222, nr 5817: mleczarnia, „Eger Frotz”; s. 173: wstęp i termin 30 dni; s. 185 i 186, nr 4810–4814: stacje benzynowe; s. 225, nr 5943: wytwórnia lemoniady, Hänke. — Odczyt ze skanu · XII 2026
 
-250. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
+247. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
    S. 1326, centrala Prechlau: Austen, Boltz, Damaschke, Egger, Gützkow, Sack, Schlichting. — Odczyt ze skanu · XII 2026
 
-251. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+248. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W siódmym Przechlewo i Pawłówko. — Odczyt ze skanu · XII 2026
 
-252. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494) · PL  
+249. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494) · PL  
    S. 12: „Sześćdziesiąt lat kują”, diamentowe gody kolejowego kowala z Przechlewa. — Tekst rozpoznany maszynowo · XII 2026
 
-253. [Głos Pomorza, 3 I 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522) · PL  
+250. [Głos Pomorza, 3 I 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522) · PL  
    S. 8: cykl „Ludzie 40-lecia”, Ewa Czinke o prezesie gminnej spółdzielni w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-254. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
+251. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
    S. 12: „Wueską z nartami krzewił oświatę”, o dawnym dyrektorze szkoły w Przechlewie. — Odczyt ze skanu · XII 2026
 
-255. [Głos Pomorza, 17 III 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944) · PL  
+252. [Głos Pomorza, 17 III 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944) · PL  
    S. 8: punkt skupu gminnej spółdzielni w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-256. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
+253. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
    S. 4: „W sklepie bez adresu”, reportaż Piotra Furtaka o sklepie w autobusie. — Tekst rozpoznany maszynowo · XII 2026
 
-257. [„Die Presse”, Toruń, nr 25, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) · DE  
+254. [„Die Presse”, Toruń, nr 25, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) · DE  
    Terminy przymusowych licytacji w Prusach Zachodnich w lutym 1917 roku. — Odczyt ze skanu · XII 2026
+
+255. [Deutscher Reichsanzeiger, 13 VIII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVM2NWIMW5OWFDYUXXFC2S42GDSAQFPI?issuepage=2) · DE  
+   S. 2: lekarze, którzy osiedli w nowych miejscach, między innymi Harguth w Przechlewie. — Odczyt ze skanu · XII 2026
+
+256. [Harburger Anzeigen und Nachrichten, 11 III 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AKPT7MUHVP5DF4TCGHIRVLKTY75PM7CM?issuepage=1) · DE  
+   S. 1: list z powiatu człuchowskiego do berlińskiej gazety „Post” o dwóch agentach. — Odczyt ze skanu · XII 2026
+
+257. [Der Reichsbote, 4 VII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PKX2DPBMUDBQLOT57HORUM6NLRH5IQY?issuepage=9) · DE  
+   S. 9: relacja z Przechlewa o poświęceniu kościoła 29 czerwca. — Odczyt ze skanu · XII 2026
+
+258. [Ostpreußische Zeitung, 4 VII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKUT2TOQ7AT4A63VHP46JUS6A5LDFVKW?issuepage=3) · DE  
+   S. 3: druga relacja z tej samej uroczystości, z opisem pochodu. — Odczyt ze skanu · XII 2026
+
+259. [Staatsbürger-Zeitung, 11 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UAGFAICMSEAUQGO6EY63QCIZFF4VYRF2?issuepage=6) · DE  
+   S. 6: dary cesarzowej na loterię w Przechlewie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
