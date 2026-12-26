@@ -120,6 +120,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Chore bydło i owce
+
+29 listopada 1841 roku urząd ogłosił, że w Przechlewie jest zaraza. Bydło miało pryszczycę, a owce ospę i świerzb. Wieś zamknięto dla handlu owcami, wełną, skórami, sianem i słomą. [216](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) Jak długo to trwało, nie wiemy.
+
 ### Chłopiec z jeziora
 
 W lipcu 1845 roku dziewięcioletni syn krawca Zimmerlinga wpadł do głębokiego jeziora. Wyciągnął go właściciel ziemski von Rakowski. Ponad rok później urzędowa gazeta z Kwidzyna wydrukowała dla niego pochwałę. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705) Najpewniej chodziło o Franciszka Rekowskiego, który miał wtedy w Przechlewie 550 mórg. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -347,6 +351,8 @@ Kościół katolicki na liście organów z warsztatu Wilhelma Sauera. Zestawili
 ### Dachówka na wichurę
 
 Architekt Otto Siegler z Przechlewa wymyślił dachówkę z cementu, zabezpieczoną przed wichurą. W sierpniu 1899 roku gazeta podała, że wpisano ją do urzędowego rejestru jako wzór użytkowy. To ochrona prostsza niż patent. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_198_259443/page/n4) Dwa lata wcześniej wieś szukała dekarza. Czy ktoś pokrył nią dach, nie wiemy.
+
+Na początku kwietnia 1901 roku wichura zerwała szczyt obory w majątku Zawada. Mur spadł na robotnika, który akurat przechodził. Zginął na miejscu. [217](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4)
 
 ### Jabłka, orzechy i pierniki
 
@@ -705,6 +711,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 III 1785** — Sołtys Schnase ma dawać ludzi na polowania na wilki. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1823** — Szkoła w Przechlewie zamawia kronikę wydaną w Królewcu. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+
+**29 XI 1841** — Wieś zamknięta z powodu chorób bydła i owiec. [216](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up)
 
 **VII 1845** — Von Rakowski wyciąga z jeziora syna krawca. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=705)
 
@@ -1703,6 +1711,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    Przechlewo Stare i Przechlewo Nowe: wykaz robót. — Strona internetowa · XII 2026
+
+216. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 384](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) · DE  
+   choroby bydła i owiec, zamknięcie wsi 29 listopada 1841 roku — Odczyt ze skanu · XII 2026
+
+217. [„Die Presse”, Toruń, nr 83, 10 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4) · DE  
+   Wiadomość z Przechlewa z 5 kwietnia: wypadek w majątku Zawada — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
