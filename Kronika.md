@@ -976,7 +976,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| przed 1867 | 1225 | Druk z 1868 roku. 1086 osób we wsi, 139 w dobrach szlacheckich. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1864 | 1225 | Druk z 1868 roku. 1086 osób we wsi, 139 w dobrach szlacheckich. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 1239 | Spis powszechny. 1086 osób we wsi, 153 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 1270 | 130 domów. 1112 osób we wsi, 158 w dobrach. Razem 719 katolików, 496 ewangelików, 55 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 1454 | 144 domy. 766 katolików, 649 ewangelików, 39 Żydów. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
