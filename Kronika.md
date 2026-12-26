@@ -252,6 +252,16 @@ W lutym 1894 roku w Przechlewie założono bractwo strzeleckie. Przewodniczy�
 
 W tym samym roku inspektor szkolny Katluhn otworzył bibliotekę dla wsi i okolicy. Miał w tym cel: ludzie mieli czytać jego książki, a nie pisma socjaldemokratów. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n4)
 
+### Drugi Czersk
+
+Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
+
+Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+
+19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
+
 ### Cech prostuje
 
 1 kwietnia 1895 roku Przechlewo świętowało osiemdziesiąte urodziny Bismarcka, dawnego kanclerza Niemiec. Był pochód z pochodniami, a potem piwo, muzyka i mowy. Gazeta napisała, że cech rzemieślników odmówił udziału. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_080_257310/page/n5)
@@ -263,16 +273,6 @@ Mistrz cechu Petschäk napisał do gazety sprostowanie. Musiał odmówić tylko 
 W lipcu 1895 roku gazeta opisała spór Berlina z Przechlewem. Berlin chciał zwrotu ponad tysiąca marek. Tyle wydał na dzieci tutejszego robotnika, którego gazeta nazywa D. Żona powiedziała mu kiedyś, że odchodzi. „Idź sobie, poradzę sobie i bez ciebie”, odparł. Zabrała dzieci i trafiła do Berlina. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
 
 Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sędziowie byli innego zdania. Słowa rzucone „w gorączce kłótni” niczego nie dowodzą. Przechlewo przegrało dwa razy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
-
-### Drugi Czersk
-
-Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
-
-Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
-
-19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
-
-Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
 
 ### Trzecie miejsce
 
