@@ -1633,7 +1633,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 10: ta sama rozprawa, skrzynia z serem limburskim. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 184. [Deutsche Zeitung (Berlin), 1 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) · DE  
-   s. 6: początek procesu przeciw wydawcy i redaktorowi „Staatsbürger-Zeitung” — Tekst rozpoznany maszynowo · XII 2026
+   s. 6: początek procesu przeciw wydawcy i redaktorowi „Staatsbürger-Zeitung” — Odczyt ze skanu · XII 2026
 
 185. [Berliner Tageblatt, 19 VII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7) · DE  
    s. 7: proces pięciorga świadków przeciw Ottonowi Böcklerowi. Skan obejrzany — Odczyt ze skanu · XII 2026
@@ -1717,7 +1717,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8: trąba powietrzna w Zawadzie. — Odczyt ze skanu · XII 2026
 
 212. [Westfälische Zeitung, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) · DE  
-   S. 3: krótsza wiadomość o tej samej trąbie. — Tekst rozpoznany maszynowo · XII 2026
+   S. 3: krótsza wiadomość o tej samej trąbie. — Odczyt ze skanu · XII 2026
 
 213. [JewishGen, Żydzi z Piły](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html) · EN  
    lista ofiar według książki Petera Simonsteina Cullmana; Fritze Abraham z domu Gabbe z Przechlewa — Strona internetowa · XII 2026
