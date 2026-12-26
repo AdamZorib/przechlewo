@@ -168,7 +168,7 @@ Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następn
 
 ### Stu czterdziestu dwóch uczniów
 
-W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+W 1887 roku Theodor Galow uczył w szkole ewangelickiej 142 dzieci, zupełnie sam. W katolickiej było ich 186, ale tam nauczycieli było dwóch: Adalbert Schmelter i Jakob Warmke. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W 1900 roku wieś miała cztery posady nauczycieli, o jedną więcej. [161](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 Na początku 1906 roku w szkołach okręgu Przechlewo działało dwadzieścia sześć kas oszczędności dla dzieci. W całej rejencji więcej miały ich tylko trzy z trzydziestu okręgów. [116](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592390/page/n1)
 
@@ -1338,6 +1338,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 160. [„Die Presse”, Toruń, nr 264, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4) · DE  
    Wiadomość z Człuchowa z 7 listopada: napad na samochód — Odczyt ze skanu · XII 2026
+
+161. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 66: Prechlau, oba wyznania („par.”), cztery posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
