@@ -140,6 +140,12 @@ W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https
 
 Na 23 stycznia 1868 roku sąd wyznaczył licytację wolnego sołectwa Wilhelma Trabandta. Wyceniono je na 6253 talary. Dwóch wierzycieli sąd nie umiał odnaleźć i wzywał ich przez gazetę. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
 
+### Podpis na tysiąc talarów
+
+W. Neubauer z Przechlewa żył ze swojego kapitału. Zimą z 1869 na 1870 rok zapisał się na tysiąc talarów udziałów w kolei z Węgorzyna do Chojnic. Na tyle samo zapisał się J. Hilgendorff, właściciel majątku w pobliskiej Płaszczycy. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+
+Tamta kolej powstała, ale ominęła Przechlewo. Ćwierć wieku później o osobną linię prosił w Berlinie Robert Hilgendorff, też z Płaszczycy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1) Nazwisko i majątek są te same, więc to najpewniej jedna rodzina. Robert miał w 1870 roku najwyżej trzynaście lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
+
 ### Ponad tysiąc osób
 
 1 grudnia 1871 roku we wsi królewskiej mieszkało 1112 osób w 117 domach. Dobra szlacheckie liczono osobno, było w nich 158 osób. Wśród mieszkańców wsi było 638 katolików, 421 ewangelików i 53 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -543,6 +549,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VIII 1860** — Poczta przenosi się tu z Konarzyn. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 **23 I 1868** — Wyznaczony dzień licytacji sołectwa Trabandta. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Neubauer stoi na niej z tysiącem talarów. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
 **17 II 1871** — Kapelan chowa we Francji Johanna Kobsa, najpewniej z Przechlewa. [91](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
@@ -1294,6 +1302,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+155. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
+   S. 52, poz. 435–436: J. Hilgendorff, Rittergutsbesitzer, Platzig, i W. Neubauer, Rentier, Prechlau, po 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
