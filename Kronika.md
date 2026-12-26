@@ -592,7 +592,11 @@ Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na li�
 
 ### Posesja na licytacji
 
-5 lutego 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji posesję małżeństwa Segler z Przechlewa. Działka miała tylko 21 arów, ale stały na niej budynki. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) Czy doszło do sprzedaży, nie wiemy.
+5 lutego 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji posesję małżeństwa Segler z Przechlewa. Działka miała tylko 21 arów, ale stały na niej budynki. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n7) Najpewniej do sprzedaży nie doszło, bo na 13 maja 1918 roku wyznaczono nową licytację tej samej działki. [261](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_098_170386/page/n5) Jak się skończyła, nie wiemy.
+
+### Czterdzieści lat w jednym domu
+
+Ida Longere była w Przechlewie gospodynią. U rodziny Köpke pracowała czterdzieści lat. Wiosną 1918 roku gazeta podała, że cesarzowa dała jej za to złoty krzyż. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) Podobny krzyż, też za czterdzieści lat, dostała w 1900 roku [służąca z Człuchowa](https://adamzorib.github.io/czluchow/#cesarzowa1900). Czym zajmowali się Köpke, gazeta nie napisała.
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -991,6 +995,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1913** — Mechanik Bohres wyciąga chłopaka z jeziora. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 35 nazwiskach słowo „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
+
+**V 1918** — Gazeta podaje, że gospodyni Ida Longere dostała krzyż od cesarzowej. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1)
 
 **VI 1920** — Gazeta pisze o strzale na granicy. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5)
 
@@ -2032,6 +2038,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 260. [„Dziennik Człuchowski”, 16 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
    S. 2: dzieciństwo Marii Kaczyńskiej w Nowej Brdzie, rozmowy z mieszkańcami i historykiem Marianem Frydą, fragmenty wywiadów. — Tekst rozpoznany maszynowo · XII 2026
+
+261. [„Die Presse”, Toruń, nr 98, kwiecień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_098_170386/page/n5) · DE  
+   Spis licytacji: Segler, Przechlewo, 21 arów, 13 maja o dziesiątej. — Odczyt ze skanu · XII 2026
+
+262. [„Die Presse”, Toruń, nr 103, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) · DE  
+   Wiadomość z Człuchowa z 29 kwietnia: „Treue Dienste”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
