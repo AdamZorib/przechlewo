@@ -518,6 +518,16 @@ W 1927 roku do szkoły katolickiej chodziło 199 dzieci, do ewangelickiej 98. 
 
 W czerwcu 1927 roku szesnaście osób z Przechlewa zatruło się mięsem, niektóre ciężko. Pochodziło ze świni, którą trzeba było nagle dobić. Sklep rzeźnika zamknięto. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) Czy wszyscy wyzdrowieli, gazeta nie podała.
 
+### Trąba powietrzna
+
+W lipcu 1927 roku przez Zawadę, majątek koło Przechlewa, przeszła trąba powietrzna. Połamała jak zapałki wszystkie stuletnie drzewa. Wyrwała ścianę szkoły. Wygięła prawie nowy komin gorzelni, zbudowany z cegły. Na małym jeziorze, przez które płynie Brda, podniósł się słup wody. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+
+![„Jak zapałki”](assets/u_zawada1927.webp)
+
+Wiadomość o trąbie powietrznej w Zawadzie, gazeta z Harburga z 21 lipca 1927 roku. „Brahe” to Brda. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+
+Dnia nie znamy. Dwie gazety, z Harburga i z Westfalii, napisały o tym 21 lipca. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) [212](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) Najpewniej miały tę samą wiadomość z agencji. Czy komuś coś się stało, nie wiemy.
+
 ### Śmiech na sali
 
 W poniedziałek 4 kwietnia 1932 roku, w czasie kampanii wyborczej, do Przechlewa przyjechał z Berlina mówca socjaldemokratów. Na dworcu czekał na niego miejscowy szef [Reichsbanneru](https://adamzorib.github.io/czarne/slownik.html#reichsbanner). O ósmej wieczorem na sali siedziało dwustu wyborców, wśród nich wielu nazistów. Gość mówił o kryzysie, o rolnictwie, o demokracji i o faszyzmie. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
@@ -557,6 +567,10 @@ We wrześniu 1938 roku z rejestru w Człuchowie wykreślono firmę „Amalie 
 24 października 1947 roku nowojorski tygodnik „Aufbau” wydrukował wśród ogłoszeń o poszukiwanych nazwisko Margot. Szukał jej doktor Max Selo z Independence w stanie Iowa. Napisał, że urodziła się w Przechlewie i że z Bergen-Belsen została uratowana. [200](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) Margot nie żyła już wtedy od ponad dwóch lat. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Selo nazywał się też żydowski kupiec z Przechlewa, o którym pisaliśmy przy 1900 roku. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918) Czy doktor był z tej rodziny, nie wiemy.
 
 Co stało się z Lewinami, nadal nie wiemy.
+
+Na listach z czasów wojny są jeszcze dwie osoby stąd. Fritze Abraham, z domu Gabbe, urodziła się w Przechlewie w 1869 roku. Mieszkała w Pile. W lutym 1940 roku aresztowano ją, a w lipcu trafiła do krewnych w Berlinie. We wrześniu 1942 roku wywieziono ją do Theresienstadt. Zmarła 8 stycznia 1943 roku. [213](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
+
+Nathan Baum urodził się w Przechlewie w 1885 roku. Mieszkał z żoną Hertą we Wrocławiu. W lutym 1942 roku urzędowa gazeta podała, że państwo zabiera im majątek. [214](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) Co się z nimi stało, nie wiemy.
 
 ### Siedemdziesięciu ośmiu jeńców
 
@@ -814,6 +828,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1927** — Szesnaście osób zatruwa się mięsem. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2)
 
+**VII 1927** — Trąba powietrzna w Zawadzie. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8)
+
 **4 IV 1932** — Zebranie socjaldemokratów, dwustu wyborców. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 **XII 1932** — Sejm pruski zajmuje się osadnikami z Adlig Prechlau. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3)
@@ -821,6 +837,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1937** — Gazeta: Keller z Przechlewa został honorowym sędzią Trybunału Ludowego. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1)
 
 **V 1939** — Alex i Flora Todtenkopfowie wyjeżdżają do Holandii. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
+
+**8 I 1943** — Umiera Fritze Abraham, urodzona w Przechlewie, wywieziona do Theresienstadt. [213](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
 
 **IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [92](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
@@ -912,6 +930,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Anna Mix** — służąca z Koczały, 1898 rok
 
 **Selo** — kupiec, w 1900 roku sądzony za obrazę żandarma
+
+**Fritze Abraham i Nathan Baum** — urodzeni w Przechlewie, prześladowani jako Żydzi
 
 **Feliks Grzeszkiewicz** — proboszcz w latach 1920–1958
 
@@ -1666,6 +1686,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 210. [Głos Pomorza, 17 III 1986, nr 64 (10493)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) · PL  
    S. 8: spór o aptekę w nowym ośrodku zdrowia w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+211. [Harburger Tageblatt, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV7AVU5PGJW4IV2Q4ANC6OYXQH5WGFDQ?issuepage=8) · DE  
+   S. 8: trąba powietrzna w Zawadzie. — Odczyt ze skanu · XII 2026
+
+212. [Westfälische Zeitung, 21 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C6VNHT3MTE7KK7OV23CMSB374TYISBBF?issuepage=3) · DE  
+   S. 3: krótsza wiadomość o tej samej trąbie. — Tekst rozpoznany maszynowo · XII 2026
+
+213. [JewishGen, Żydzi z Piły](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html) · EN  
+   lista ofiar według książki Petera Simonsteina Cullmana; Fritze Abraham z domu Gabbe z Przechlewa — Strona internetowa · XII 2026
+
+214. [Deutscher Reichsanzeiger, 10 II 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) · DE  
+   S. 1: państwo zabiera majątek Nathana Bauma, urodzonego w Przechlewie, i jego żony Herty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
