@@ -220,6 +220,10 @@ Wdowy starały się o odszkodowanie z ubezpieczenia od wypadków. Latem 1894 
 
 Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
 
+### Sztandar gimnastyków
+
+W lipcu 1893 roku gazeta zapowiedziała święto w Przechlewie. Męskie towarzystwo gimnastyczne miało rok. 16 lipca chciało poświęcić sztandar i urządzić wielki pokaz ćwiczeń. Mieli przyjechać między innymi gimnastycy z Człuchowa, Chojnic, Sępólna, [Debrzna](https://adamzorib.github.io/debrzno/) i Czarnego. [166](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) Jak się udało, nie wiemy.
+
 ### Drożej niż w mieście
 
 W sierpniu 1893 roku socjaldemokraci, czyli partia robotnicza, rozrzucili w Przechlewie i okolicy ulotki. Zapraszali na zebranie we wsi. Księża ostrzegali w kazaniach, żeby nie iść. Po nabożeństwie i tak przyszły setki robotników. Zebrania jednak nie było, zapewnił naczelnik okręgu, baron von der Goltz. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
@@ -290,7 +294,7 @@ W niedzielę 30 października pastor Borowski pobłogosławił w kościele Kno
 
 Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
-Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+Kościół miał gorsze szczęście. Zjadł go grzyb. W niedzielę 18 grudnia 1904 roku odprawiono w nim ostatnie nabożeństwo. Rejencja kazała zamknąć go od razu, bo groził ludziom. Trzeba było wynieść ławki. Nabożeństwa miały się odtąd odbywać w sali dla konfirmantów, którą pastor kazał zbudować latem. Naprawę kościoła wyceniono na 23 tysiące marek. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0) W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Dwa lata później kościół jednak rozebrano. Nowy poświęcono 29 czerwca 1911 roku, dokładnie czternaście lat po pierwszym. W południe ludzie pożegnali się z salą, w której uczono konfirmantów. Potem długi pochód ruszył do nowego kościoła. Śpiewano pieśń Lutra „Warownym grodem”. Na uroczysty obiad przyszło około stu osób. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) W niedzielę 9 lipca, podczas nabożeństwa, wręczono odznaczenia od cesarza. Dostali je między innymi pastor Borowski, kierownik poczty Suchland i garncarz Groß. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_162_166260/page/n4) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
 ![„Die Einweihung der evangelischen Kirche”](assets/u_kosciol1911.webp)
 
@@ -302,6 +306,10 @@ Dawny kościół ewangelicki z 1911 roku, dziś Matki Boskiej Częstochowskiej
 
 Kościół katolicki od lat był za mały. W maju 1894 roku zapowiadano, że za rok zacznie się rozbudowa. Parafia miała dołożyć dziesięć tysięcy marek z pożyczki i spłacać ją przez dwadzieścia pięć lat. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2) Trwało to dłużej. Katolicy powiększyli kościół około 1900 roku. Do starej nawy dobudowali ceglaną część. [2](https://de.wikipedia.org/wiki/Przechlewo) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) W 1901 roku przyjechały tu organy z Frankfurtu nad Odrą, z warsztatu Wilhelma Sauera. Miały dziesięć głosów. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
+![„Heute fand … zum letzten Male Gottesdienst statt”](assets/u_zamkniety1904.webp)
+
+Po polsku: dziś po raz ostatni odprawiono nabożeństwo. Wiadomość z Przechlewa z 18 grudnia. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
+
 ![Dwa kościoły w jednym](assets/anna2007.webp)
 
 Z przodu ceglana część z końca XIX wieku, za nią stara nawa z wieżą. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [78](https://commons.wikimedia.org/wiki/File:Przechlewo_-_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny.jpg)
@@ -309,6 +317,10 @@ Z przodu ceglana część z końca XIX wieku, za nią stara nawa z wieżą. Z
 ![Dziesięć głosów dla Przechlewa](assets/organy1901.webp)
 
 Kościół katolicki na liście organów z warsztatu Wilhelma Sauera. Zestawiliśmy trzy fragmenty jednej strony. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
+
+### Dachówka na wichurę
+
+Architekt Otto Siegler z Przechlewa wymyślił dachówkę z cementu, zabezpieczoną przed wichurą. W sierpniu 1899 roku gazeta podała, że wpisano ją do urzędowego rejestru jako wzór użytkowy. To ochrona prostsza niż patent. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_198_259443/page/n4) Dwa lata wcześniej wieś szukała dekarza. Czy ktoś pokrył nią dach, nie wiemy.
 
 ### Jabłka, orzechy i pierniki
 
@@ -357,6 +369,14 @@ Nazwisko Flock było fałszywe. Papiery, które przy nim znaleziono, były na na
 ### Trzy sekundy
 
 Wieczorem 10 września 1906 roku niebo na północny wschód od Przechlewa było prawie całe w chmurach. Spadł tam meteor. Przez trzy sekundy oświetlał okolicę. Następnego dnia ktoś wysłał ze wsi wiadomość o „widowisku natury”. Wydrukowała ją gazeta w Toruniu. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
+
+### Robotnicy z Chin
+
+W październiku 1906 roku gazeta napisała o wniosku towarzystwa rolniczego z Przechlewa. Chciało ono sprowadzać robotników z Chin. Do wniosku przyłączyło się towarzystwo rolnicze z powiatu malborskiego. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1) Dlaczego właśnie z Chin i co odpowiedziały władze, nie wiemy.
+
+![„Einführung chinesischer Arbeiter”](assets/u_robotnicy1906.webp)
+
+Po polsku: sprowadzenie chińskich robotników. Wiadomość z Malborka z 26 października. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1)
 
 ### Konie pod lodem
 
@@ -418,7 +438,7 @@ Po polsku: z narażeniem własnego życia. Prechlau to Przechlewo, a „Dorfse
 
 ### Syn piekarza i syn doktora
 
-Dwaj chłopcy aptekarza Boiego chodzili w 1882 i 1883 roku do progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [98](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n17) [99](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) Szkoła zbierała stare rzeczy. Właściciel majątku Rudnick z Przechlewa dał jej mapę z 1786 roku, a kupiec Zander tom dzieł Gerarda Noodta, dawnego prawnika. [100](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) [101](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+Dwaj chłopcy aptekarza Boiego chodzili w 1882 i 1883 roku do progimnazjum w Debrznie. [98](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n17) [99](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) Szkoła zbierała stare rzeczy. Właściciel majątku Rudnick z Przechlewa dał jej mapę z 1786 roku, a kupiec Zander tom dzieł Gerarda Noodta, dawnego prawnika. [100](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) [101](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
 Ernst Eilers, syn piekarza, zdał w 1898 roku maturę w Chojnicach i wybrał prawo. [102](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12) Kurt Harguth, syn lekarza, zdał ją w sierpniu 1914 roku. Był to przyspieszony egzamin dla tych, którzy szli na wojnę. Miał osiemnaście lat. [103](https://archive.org/details/kpbc.umk.pl.600_konitz_konigliches_1915_001_213417/page/n17) Czy z niej wrócił, nie wiemy.
 
@@ -496,6 +516,10 @@ Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ci�
 
 Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo podejrzewało, że był oficerem. „Bałem się aresztowania, a jednocześnie chciałem coś zrobić dla Przechlewa”. W 1951 roku objął podupadłą straż pożarną. Z 36 ochotnikami zbudował remizę. „A ty znów gonisz do tej straży. Nigdy cię nie ma w domu”, powtarzała żona Weronika. W 2002 roku skończył 90 lat. Grał na skrzypcach, malował i hodował pszczoły. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
+### Dwie studnie
+
+W 1966 roku Przechlewo miało duży dom kultury, kawiarnię, nowoczesnego fryzjera, a nawet warsztat, w którym naprawiano telewizory. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) Brakowało wody. Gazeta pisała, że na trzy tysiące mieszkańców są dwie studnie. Dwanaście instytucji i przedsiębiorstw połączyło więc pieniądze i w czerwcu budowa wodociągu już trwała. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
 ### Piętnaście tysięcy gości
 
 15 września 1968 roku w Przechlewie odbyły się dożynki całego województwa. Przyjechało około 15 tysięcy ludzi. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Czekano na sześć tysięcy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699) Tego samego dnia uruchomiono wodociąg za prawie trzy miliony złotych. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Chleb upiekła żona Antoniego Wróbla, jednego z najlepszych rolników we wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
@@ -503,6 +527,10 @@ Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo po
 Za miedzą gospodarował Wojciech Gasiński. „U nas teraz dobrze, niech się ta ichniejsza Ameryka schowa”, mówił dziennikarzowi. Dwaj przechlewianie spróbowali tam żyć i szybko wrócili. Martwiło go jedno. Miał czterech synów i żaden nie chciał gospodarstwa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
 
 Wieś się wtedy stroiła. Już w 1965 roku reporter widział płoty malowane w „pikasy” i ponad 30 hektarów truskawek przy drodze. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
+
+### Szachiści
+
+Klub Brda Przechlewo miał drużynę szachową. Wiosną 1969 roku zremisowała z drużyną z Połczyna, która wygrała wtedy całe rozgrywki. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) Pod koniec czerwca młody szachista z Przechlewa był trzeci w mistrzostwach okręgu juniorów. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69812) W październiku 1970 roku Brda pokonała Połczyn pięć do jednego i prowadziła w lidze okręgowej. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622)
 
 ### Kaktus na dłoni
 
@@ -596,6 +624,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1893** — Dwaj tracze giną w pożarze chaty. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_137_156636)
 
+**16 VII 1893** — Zapowiedziane święto gimnastyków i poświęcenie sztandaru. [166](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1)
+
 **VIII 1893** — Setki robotników przychodzą na zebranie, którego nie było. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
 **II 1894** — Powstaje bractwo strzeleckie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_038_246691/page/n4)
@@ -638,6 +668,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
+**18 XII 1904** — Ostatnie nabożeństwo w kościele zjedzonym przez grzyb. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0)
+
 **21 V 1905** — Fałszywy detektyw chce 5600 marek od ojca zamordowanego gimnazjalisty. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
@@ -645,6 +677,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
 **10 IX 1906** — Meteor oświetla okolicę na trzy sekundy. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592377/page/n1)
+
+**X 1906** — Gazeta pisze o wniosku, żeby sprowadzić robotników z Chin. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1)
 
 **III 1907** — Dwa konie kowala Osta toną pod lodem. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
 
@@ -681,6 +715,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+
+**VI 1966** — Dwie studnie na trzy tysiące ludzi. Wodociąg jest w budowie. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
 
@@ -1369,6 +1405,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 165. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
    Wiadomość z Człuchowa z 10 maja: mieszkańcy usuwają paliki planowanej kolei Człuchów–Słosinko — Odczyt ze skanu · XII 2026
+
+166. [„Der Gesellige”, Grudziądz, nr 162, 13 VII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) · DE  
+   Zapowiedź święta gimnastyków w Przechlewie, wiadomość z Człuchowa z 11 lipca — Odczyt ze skanu · XII 2026
+
+167. [„Der Gesellige”, Grudziądz, nr 198, 24 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_198_259443/page/n4) · DE  
+   Wzór użytkowy dla Ottona Sieglera z Przechlewa — Odczyt ze skanu · XII 2026
+
+168. [„Thorner Zeitung”, Toruń, nr 298, drugi arkusz, 20 XII 1904](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539873/page/n0) · DE  
+   Ostatnie nabożeństwo w kościele ewangelickim, wiadomość z 18 grudnia — Odczyt ze skanu · XII 2026
+
+169. [„Thorner Zeitung”, Toruń, nr 252, 27 X 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592447/page/n1) · DE  
+   Powiat malborski popiera wniosek Przechlewa o robotników z Chin — Odczyt ze skanu · XII 2026
+
+170. [„Głos Koszaliński”, nr 137 (4274), 9 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) · PL  
+   O komitetach członkowskich w gminnych spółdzielniach, między innymi w Przechlewie — Tekst rozpoznany maszynowo · XII 2026
+
+171. [„Głos Koszaliński”, nr 145 (4282), czerwiec 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) · PL  
+   S. 5, artykuł o powiecie człuchowskim: woda i wodociąg w Przechlewie — Odczyt ze skanu · XII 2026
+
+172. [„Głos Koszaliński”, nr 112 (5155), 6 V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) · PL  
+   Wyniki rozgrywek szachowych — Tekst rozpoznany maszynowo · XII 2026
+
+173. [„Głos Koszaliński”, nr 167 (5210), 30 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69812) · PL  
+   Mistrzostwa juniorów okręgu w szachach — Tekst rozpoznany maszynowo · XII 2026
+
+174. [„Głos Koszaliński”, nr 285 (5678), 13 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622) · PL  
+   Wyniki ligi okręgowej w szachach — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
