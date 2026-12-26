@@ -602,6 +602,12 @@ Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo po
 
 W 1966 roku Przechlewo miało duży dom kultury, kawiarnię, nowoczesnego fryzjera, a nawet warsztat, w którym naprawiano telewizory. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) Brakowało wody. Gazeta pisała, że na trzy tysiące mieszkańców są dwie studnie. Dwanaście instytucji i przedsiębiorstw połączyło więc pieniądze i w czerwcu budowa wodociągu już trwała. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
+W tym samym miesiącu pod wsią stały namioty, po obu stronach szosy. Przez tydzień odpoczywało tu całe Technikum Mechaniczne z Torunia, ponad 900 uczniów i nauczycieli. Było wśród nich kilku młodych Ghańczyków, którzy uczyli się w Toruniu zawodu. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278)
+
+### Cztery tysiące tulipanów
+
+W 1967 roku koło gospodyń w Przechlewie hodowało tulipany na cebulki. Sama przewodnicząca miała ich ponad cztery tysiące i spodziewała się z nich dziesięciu tysięcy cebulek. Miały trafić do innych kół gospodyń i do uczestniczek konkursu „Ukwiecamy wieś koszalińską”. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+
 ### Piętnaście tysięcy gości
 
 15 września 1968 roku w Przechlewie odbyły się dożynki całego województwa. Przyjechało około 15 tysięcy ludzi. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Czekano na sześć tysięcy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699) Tego samego dnia uruchomiono wodociąg za prawie trzy miliony złotych. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700) Chleb upiekła żona Antoniego Wróbla, jednego z najlepszych rolników we wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68699)
@@ -617,6 +623,12 @@ Klub Brda Przechlewo miał drużynę szachową. Wiosną 1969 roku zremisowała 
 ### Kaktus na dłoni
 
 Od decyzji o nowym stadionie minęło dziesięć lat. Budowano go w czynie społecznym. Pracami kierował emeryt Eugeniusz Matuła. „Jak wam się uda, to mi kaktus…”, zaczął ktoś ze wsi. W lipcu 1985 roku gazeta napisała, że stadion jest prawie gotowy, a kaktusy na dłoni nie rosną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) We wrześniu 1988 roku otwarto też nową szkołę. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
+### Puste miejsce na aptekę
+
+W czerwcu 1985 roku gotowy był budynek nowego ośrodka zdrowia w Przechlewie. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) Zbudowano go ze składek na Narodowy Fundusz Ochrony Zdrowia. W marcu 1986 roku ośrodek już działał. Tylko tam, gdzie miała być apteka, było pusto. Starą zamknięto, nowej nie otwarto. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
+
+Według projektu miała tylko sprzedawać gotowe leki. Kiedy budynek już stał, w województwie postanowiono, że w Przechlewie powinna być duża apteka, w której leki się także robi. Miała zająć miejsce gabinetów, a gabinety miejsce apteki. Gminna Rada Narodowa się nie zgodziła. Obawiano się, że po przeróbkach ośrodek będzie gorzej działał. Radni chcieli powiększyć aptekę bez przenoszenia gabinetów i mieli o tym rozmawiać z „Cefarmem”, czyli firmą od aptek. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) Jak to się skończyło, nie wiemy.
 
 ### Zamiast żywych świń
 
@@ -824,9 +836,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1966** — Dwie studnie na trzy tysiące ludzi. Wodociąg jest w budowie. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
+**VIII 1967** — Gazeta o hodowli tulipanów w kole gospodyń. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+
 **15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
 
+**VI 1985** — Gotowy budynek nowego ośrodka zdrowia. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507)
+
 **VII 1985** — Nowy stadion jest prawie gotowy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499)
+
+**III 1986** — Gazeta o pustym miejscu na aptekę w ośrodku zdrowia. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584)
 
 **IX 1988** — Nowa szkoła. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
@@ -1636,6 +1654,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 206. [Bergedorfer Zeitung, 18 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) · DE  
    S. 2: szesnaście osób zatruło się mięsem. — Odczyt ze skanu · XII 2026
+
+207. [Głos Koszaliński, 27 VI 1966, nr 152 (4289)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66278) · PL  
+   S. 3: obóz Technikum Mechanicznego z Torunia pod Przechlewem. — Tekst rozpoznany maszynowo · XII 2026
+
+208. [Głos Koszaliński, 3 VIII 1967, nr 185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699) · PL  
+   S. 3: hodowla cebulek tulipanów w kole gospodyń w Przechlewie. Słowo przed „10 tys. cebulek” jest nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
+
+209. [Głos Pomorza, 27–28 VII 1985, nr 173 (10299)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507) · PL  
+   S. 11: nowe obiekty służby zdrowia w województwie słupskim, w czerwcu przekazano ośrodek zdrowia w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+210. [Głos Pomorza, 17 III 1986, nr 64 (10493)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3584) · PL  
+   S. 8: spór o aptekę w nowym ośrodku zdrowia w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
