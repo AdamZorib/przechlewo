@@ -392,7 +392,7 @@ Ernst Eilers, syn piekarza, zdał w 1898 roku maturę w Chojnicach i wybrał
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 226 wpisów z miejscem Prechlau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Preschlau. To 186 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 35 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Albert Schulz II, Franz Heldt, Franz Held, Paul Blank, Bernhard Ahlbrecht, Karl Müller I. Z 1915 roku: Leo Bonin, Robert Spohrs, Albert Gospodarek, Gottlieb Priewe, Johannes Kilian, Johann Fritz, Alfred Reifs. Z 1916 roku: Albert Völzke, Albert Blaurock. Z 1917 roku: Emil Priebe, Albert Wotschke, Hugo Voelzke, Willy Hellwich, Michael Szypritt, Hubert Werner, Walter Bansemer, Albert Gräber III. Z 1918 roku: Johannes Petznick, Paul Müller, Amandus Kanserski, Wilhelm Voß, Otto Lietzau, Wilhelm Matz, Wilhelm Paetz, Bernhard Gohr, Albert Paetz. Z 1919 roku: Emil Stolpmann, Johann Semrau, Johann Ladwig. [153](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Albert Schulz II, Franz Heldt, Franz Held, Paul Blank, Bernhard Ahlbrecht, Karl Müller I. Z 1915 roku: Leo Bonin, Robert Spohrs, Albert Gospodarek, Gottlieb Priewe, Johannes Kilian, Johann Fritz, Alfred Reifs. Z 1916 roku: Albert Völzke, Albert Blaurock. Z 1917 roku: Emil Priebe, Albert Wotschke, Hugo Voelzke, Willy Hellwich, Michael Szypritt, Hubert Werner, Walter Bansemer, Albert Gräber III. Z 1918 roku: Johannes Petznick, Paul Müller, Amandus Kanserski, Wilhelm Voß, Otto Lietzau, Wilhelm Matz, Wilhelm Paetz, Bernhard Gohr, Albert Paetz. Z 1919 roku: Emil Stolpmann, Johann Semrau, Johann Ladwig. [153](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na liście z 21 października. Pułk jest ten sam, więc to najpewniej jeden człowiek. Emil Priebe był ranny na listach z lutego 1915 i ze stycznia 1917 roku. W lipcu 1917 roku podano, że nie żyje. [153](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -1286,7 +1286,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Przechlewa z 5 sierpnia: ratunek z jeziora — Odczyt ze skanu · XII 2026
 
 153. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 226 wpisów z miejscem Prechlau, Kreis Schlochau, 186 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Preschlau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 226 wpisów z miejscem Prechlau, Kreis Schlochau, 186 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Preschlau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
