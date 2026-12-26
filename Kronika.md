@@ -264,6 +264,8 @@ Wiadomość o dziewczynie z Koczały w gazecie z Elbląga. [47](https://arch
 
 24 września 1898 roku w Przechlewie wybuchł pożar. Do Człuchowa poszła depesza i przyjechała miejska sikawka. Spłonął budynek ze zwierzętami w majątku Kundego, zginęły dwa konie i cztery cielęta. Resztę udało się uratować. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287) Dwadzieścia dwa lata wcześniej wieś dopiero prosiła o telegraf.
 
+30 września, sześć dni po pożarze, gazeta z Grudziądza ogłosiła, że z Przechlewa można już także zadzwonić. Były połączenia z Człuchowem, [Białym Borem](https://adamzorib.github.io/bialy-bor/) i ponad trzydziestoma innymi miejscowościami. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów, a powyżej 50 kilometrów markę. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 Rok później u Kundego paliło się znowu. W nocy na 1 września 1899 roku spłonęła murowana stodoła. Po pierwszym pożarze trzymał w niej bydło, około sześćdziesięciu krów. Nie uratowano ani jednej. Wiał wiatr, ale mieszkańcy nie pozwolili ogniowi przejść dalej. Gazeta napisała, że wieś potrzebuje drugiej, nowoczesnej sikawki. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
 ### Grzyb i organy
@@ -585,6 +587,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 **24 IX 1898** — Pożar w majątku Kundego. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287)
+
+**30 IX 1898** — Gazeta: z Przechlewa można już zadzwonić do Człuchowa. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **1 IX 1899** — Kundemu płonie sześćdziesiąt krów. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
@@ -1287,6 +1291,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 226 wpisów z miejscem Prechlau, Kreis Schlochau, 186 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Preschlau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+154. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
