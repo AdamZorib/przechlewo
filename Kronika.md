@@ -356,6 +356,10 @@ W środę 17 lipca 1912 roku nad Zawadą, majątkiem koło Przechlewa, przesz�
 
 Piorun podpalił stodołę. Pasterz leżał ogłuszony. Pies w ostatniej chwili wypędził na dwór 176 owiec. Sam spłonął. Zginęły też 123 owce i sześć źrebiąt. Pasterz wkrótce doszedł do siebie. [150](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5)
 
+![„Feuer durch Blitzschlag”](assets/u_burza1912.webp)
+
+Po polsku: pożar od pioruna. Prechlau to Przechlewo, Zawadda to Zawada. [150](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5)
+
 W tym samym numerze gazety jest druga wiadomość, z Człuchowa. Mówi trochę co innego: burza była 19 lipca, a owiec spłonęło ponad dwieście. [151](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n8) Pierwsza wiadomość przyszła z samego Przechlewa, więc jest pewnie dokładniejsza.
 
 ### Kula obok córki pastora
@@ -363,6 +367,10 @@ W tym samym numerze gazety jest druga wiadomość, z Człuchowa. Mówi trochę
 29 kwietnia 1912 roku Brocharski stawiał płot tuż przy ulicy i wykopał szkielet dorosłego człowieka. Czaszka dobrze się zachowała, ale kości leżały tam pewnie od lat. Gazeta podejrzewała zbrodnię. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4) Kto to był, nie wiemy.
 
 W środę, 9 października, ktoś strzelił w okno pastora Borowskiego. Kula przebiła dwie szyby, przeleciała tuż obok jego córki i trafiła w gzyms pieca. Nie wiadomo było, czy to zemsta, czy ktoś bezmyślnie strzelał koło domów. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
+
+![„Scharf geschossen”](assets/u_okno1912.webp)
+
+Po polsku: ostry strzał. Wiadomość z Przechlewa z 11 października 1912 roku. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
 
 20 listopada 1912 roku zmarł w Płaszczycy Robert Hilgendorff, ten, który w Berlinie prosił o kolej do Przechlewa. Miał 55 lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
 
