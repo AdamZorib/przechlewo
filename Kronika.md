@@ -514,7 +514,7 @@ W 1927 roku do szkoły katolickiej chodziło 199 dzieci, do ewangelickiej 98. 
 
 ### Śmiech na sali
 
-W poniedziałek 4 kwietnia 1932 roku, w czasie kampanii wyborczej, do Przechlewa przyjechał z Berlina mówca socjaldemokratów. Na dworcu czekał na niego miejscowy szef [Reichsbanneru](https://adamzorib.github.io/czarne/slownik.html#Reichsbanner). O ósmej wieczorem na sali siedziało dwustu wyborców, wśród nich wielu nazistów. Gość mówił o kryzysie, o rolnictwie, o demokracji i o faszyzmie. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+W poniedziałek 4 kwietnia 1932 roku, w czasie kampanii wyborczej, do Przechlewa przyjechał z Berlina mówca socjaldemokratów. Na dworcu czekał na niego miejscowy szef [Reichsbanneru](https://adamzorib.github.io/czarne/slownik.html#reichsbanner). O ósmej wieczorem na sali siedziało dwustu wyborców, wśród nich wielu nazistów. Gość mówił o kryzysie, o rolnictwie, o demokracji i o faszyzmie. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 Potem głos zabrał nazista i bronił swojej partii. Jego „Heil Hitler” utonęło w głośnym śmiechu sali. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
