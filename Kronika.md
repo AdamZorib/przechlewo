@@ -582,6 +582,12 @@ Na listach z czasów wojny są jeszcze dwie osoby stąd. Fritze Abraham, z dom
 
 Nathan Baum urodził się w Przechlewie w 1885 roku. Mieszkał z żoną Hertą we Wrocławiu. W lutym 1942 roku urzędowa gazeta podała, że państwo zabiera im majątek. [214](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) Co się z nimi stało, nie wiemy.
 
+Theophile Blanari z domu Weile urodziła się w Przechlewie w 1880 roku. Jej mąż Jacob prowadził w Hamburgu warsztat stolarski. Uczyli się tam młodzi Żydzi, którzy chcieli wyjechać do Palestyny. 8 listopada 1941 roku oboje wywieziono do getta w Mińsku. Dalszego śladu nie ma. [218](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
+
+Sześć dni później do Mińska wywieziono z Berlina Juliusa Lewina i jego żonę Elisabeth. Julius był kupcem. Urodził się w Przechlewie 26 grudnia 1877 roku. Przed wywózką zmuszono go do pracy w fabryce. Jak długo oboje jeszcze żyli, nie wiadomo. [219](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) Czy należał do tych Lewinów, którzy zostali w Przechlewie, nie wiemy.
+
+Minna Hirsch też była z domu Gabbe, jak Fritze Abraham. Urodziła się w Przechlewie dwa lata przed nią, 29 kwietnia 1867 roku. 3 października 1942 roku wywieziono ją z berlińskiego domu dla przewlekle chorych do getta Theresienstadt. [220](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) Czy były siostrami, nie wiemy.
+
 ### Siedemdziesięciu ośmiu jeńców
 
 Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [92](http://stalag2b.free.fr/KO5caen%20063.jpg)
@@ -852,6 +858,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1939** — Alex i Flora Todtenkopfowie wyjeżdżają do Holandii. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
+**8 XI 1941** — Z Hamburga do Mińska wywieziono Theophile Blanari, urodzoną w Przechlewie. [218](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7)
+
+**3 X 1942** — Z Berlina do Theresienstadt wywieziono Minnę Hirsch, urodzoną w Przechlewie. [220](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html)
+
 **8 I 1943** — Umiera Fritze Abraham, urodzona w Przechlewie, wywieziona do Theresienstadt. [213](https://kehilalinks.jewishgen.org/Pila/inmemoriam.html)
 
 **IX 1944** — 78 francuskich jeńców w okręgu Przechlewo. [92](http://stalag2b.free.fr/KO5caen%20063.jpg)
@@ -946,6 +956,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Selo** — kupiec, w 1900 roku sądzony za obrazę żandarma
 
 **Fritze Abraham i Nathan Baum** — urodzeni w Przechlewie, prześladowani jako Żydzi
+
+**Minna Hirsch, Theophile Blanari, Julius Lewin** — urodzeni w Przechlewie, wywiezieni w latach 1941–1942
 
 **Feliks Grzeszkiewicz** — proboszcz w latach 1920–1958
 
@@ -1721,6 +1733,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 217. [„Die Presse”, Toruń, nr 83, 10 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_083_163655/page/n4) · DE  
    Wiadomość z Przechlewa z 5 kwietnia: wypadek w majątku Zawada — Odczyt ze skanu · XII 2026
+
+218. [Kamienie pamięci w Hamburgu, Theophile i Jacob Blanari](https://www.stolpersteine-hamburg.de/index.php?BIO_ID=1392&MAIN_ID=7) · DE  
+   Theophile z domu Weile, ur. 1880 w Przechlewie; warsztat stolarski, wywózka do Mińska — Strona internetowa · XII 2026
+
+219. [Kamienie pamięci w Berlinie, Julius Lewin](https://www.stolpersteine-berlin.de/de/karl-marx-strasse/76/julius-lewin) · DE  
+   kupiec, ur. 1877 w Przechlewie, wywieziony do Mińska — Strona internetowa · XII 2026
+
+220. [Lista wywiezionych do Theresienstadt, 3 X 1942](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) · DE  
+   poz. 218: Minna Hirsch z domu Gabbe, ur. 29 IV 1867 w Przechlewie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
