@@ -270,7 +270,7 @@ Rok później u Kundego paliło się znowu. W nocy na 1 września 1899 roku s
 
 Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
 
-Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Sześć lat później poświęcono jednak nowy kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
+Kościół miał gorsze szczęście. Zjadł go grzyb. W lipcu 1905 roku minister pozwolił go naprawić. Przyznano na to 18 600 marek, a resztę miała dopłacić parafia. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549611/page/n1) Sześć lat później poświęcono jednak nowy kościół. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html) Dziś to kościół Matki Boskiej Częstochowskiej. [79](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Czestochowa_church_in_Przechlewo_(1).jpg)
 
 ![Drzwi drugiego kościoła](assets/portal2026.webp)
 
@@ -365,6 +365,14 @@ W tym samym numerze gazety jest druga wiadomość, z Człuchowa. Mówi trochę
 W środę, 9 października, ktoś strzelił w okno pastora Borowskiego. Kula przebiła dwie szyby, przeleciała tuż obok jego córki i trafiła w gzyms pieca. Nie wiadomo było, czy to zemsta, czy ktoś bezmyślnie strzelał koło domów. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
 
 20 listopada 1912 roku zmarł w Płaszczycy Robert Hilgendorff, ten, który w Berlinie prosił o kolej do Przechlewa. Miał 55 lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
+
+### Dwadzieścia minut
+
+Na początku sierpnia 1913 roku w wiejskim jeziorze tonął chłopak, który służył u gospodarza Hoffmanna. Wyciągnął go mechanik Bohres. Ryzykował przy tym własne życie. Potem chłopaka cucono. Udało się po około dwudziestu minutach. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5)
+
+![„Mit Einsetzung des eigenen Leben”](assets/u_bohres1913.webp)
+
+Po polsku: z narażeniem własnego życia. Prechlau to Przechlewo, a „Dorfsee” to wiejskie jezioro. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5)
 
 ### Syn piekarza i syn doktora
 
@@ -591,6 +599,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 VII 1912** — Piorun podpala stodołę. Pies ratuje 176 owiec. [150](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5)
 
 **9 X 1912** — Strzał w okno pastora Borowskiego. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
+
+**VIII 1913** — Mechanik Bohres wyciąga chłopaka z jeziora. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -820,7 +830,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 348 i 440 (nr 346): „Przechlewy (Prechlau). Grodz, niewiadomego typu”, za sprawozdaniem Muzeum Gdańskiego z 1896 r. — Tekst rozpoznany maszynowo · XII 2026
 
 7. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000: Prechlau nad jeziorem, drogi rozchodzące się promieniście. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000: Prechlau nad jeziorem, drogi rozchodzące się promieniście. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 8. [Meßtischblatt 1:25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Arkusz nosi nazwę wsi: jezioro „Dorf-See”, dworzec, cegielnia, cmentarz, zagrody „zu Prechlau”. Egzemplarz University of California, Berkeley, w serwisie Mapster. — Odczyt ze skanu · XII 2026
@@ -949,7 +959,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dziewięcioosobowa rodzina pastora w Przechlewie w wilgotnej chacie. — Odczyt ze skanu · XII 2026
 
 50. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1900, s. 89](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91) · DE  
-   Nieznany czytelnik „Märkischer Bote” daje 1000 marek i pożycza 13 000 na plebanię w Przechlewie. — Odczyt ze skanu · XII 2026
+   Nieznany czytelnik „Märkischer Bote” daje 1000 marek i pożycza 13 000 na plebanię w Przechlewie. — Odczyt ze skanu · XII 2026
 
 51. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, I 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19) · DE  
    List żydowskiego nauczyciela z Przechlewa o przedstawieniu dla ubogich. — Odczyt ze skanu · XII 2026
@@ -1253,6 +1263,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 151. [„Die Presse”, Toruń, nr 170, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n8) · DE  
    Wiadomość z Człuchowa z 20 lipca o tej samej burzy, z innymi liczbami — Odczyt ze skanu · XII 2026
+
+152. [„Die Presse”, Toruń, nr 185, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5) · DE  
+   Wiadomość z Przechlewa z 5 sierpnia: ratunek z jeziora — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
