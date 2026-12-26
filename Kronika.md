@@ -180,11 +180,27 @@ Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko B
 
 6 września wyjechał dalej na północ. Dwanaście dni później zginął w wypadku. [109](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
 
+### Raki znad Renu
+
+W 1890 roku w Brdzie i w jeziorach nad nią prawie nie było raków. Wyniszczyła je zaraza. Kilku większych właścicieli sprowadziło raki aż znad Renu i wpuściło je do wody. Dużo zdechło po drodze. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+
+![Raki, pszczoły i 110 członków](assets/u_raki1890.webp)
+
+Wiadomości z powiatu człuchowskiego z 15 sierpnia 1890 roku. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+
+W tej samej wiadomości, z sierpnia, są też nowiny z Przechlewa. Jeden z najlepszych koni gospodarza L. pasł się za blisko uli. Pszczoły tak go pożądliły, że wkrótce padł. Związek byłych żołnierzy miał już 110 członków. Postanowił, że 7 września razem ze szkołami z okolicy uczci w lesie majątku Zawada rocznicę bitwy pod Sedanem. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) W tej bitwie, w 1870 roku, Niemcy pokonali Francję.
+
+Jesienią powiatowe towarzystwo rolnicze postanowiło kupić dla Przechlewa maszynę do czyszczenia zboża i urządzić tu stację knurów. [203](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
+
 ### Rozbite zebranie
 
 29 listopada 1890 roku ksiądz Welnitz zwołał w gospodzie Knutha zebranie wyborców liberalnych. Przyszedł też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) Kersten, a z nim gromada konserwatystów. „Chcę zobaczyć, kto nam zabroni wejść”, powiedział. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
 
 Ksiądz powołał się na urzędowe potwierdzenie zgłoszenia. „Mam to tutaj czarno na białym”, odpowiedział i kazał obcym wyjść. Nikt się nie ruszył. Poprosił więc landrata o pomoc. „Rozwiązuję zebranie”, usłyszał. Gdy ktoś powtórzył to głośno, landrat zaprzeczył: „Nie rozwiązałem”. Tak opisali to ci, którzy złożyli protest. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Landrat mówił potem, że wcale nie zamierzał rozbijać zebrania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+
+Zebranie opisano też w wiadomości do gazety, napisanej następnego dnia. Wchodziło się na nie z kartą wstępu. Część przybyłych jej nie miała. Ksiądz i sam kandydat liberałów, Neukirch z Chojnic, kazali im wyjść. Neukirch ostrzegł, że kto zostanie, będzie miał sprawę w prokuraturze. „W takim razie muszę rozwiązać zebranie”, powiedział landrat. „Rozwiązuję zebranie w imieniu policji”, dodał sołtys Hintz. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Słowa sołtysa są także w proteście. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704) Zebrani uważali, że mówi to na polecenie landrata. Trzy razy krzyknęli na cześć kandydata i powoli wyszli. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) W 1892 roku Hintz zeznał, że landrat go nie namawiał. Sala była pełna i bał się zamieszania. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
+
+Drugie zebranie miało być o siódmej wieczorem. Też się nie odbyło. Naczelnik okręgu poświadczył najpierw na piśmie, że zgłoszenie jest w porządku. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Potem uznał, że przyszło za późno. Trzeba je było złożyć dobę wcześniej. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
 ![Protest w parlamencie](assets/zebranie1890.webp)
 
@@ -282,7 +298,7 @@ W 1911 roku we wsi działała już straż ochotnicza. Budowała remizę albo d
 
 ### Grzyb i organy
 
-Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515)
+Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Latem 1890 roku gazeta pisała, że budowa zacznie się już za rok. Dużą sumę obiecało Towarzystwo Gustawa Adolfa, a część zebrano w kościelnych zbiórkach. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2)
 
 We wtorek 20 września 1898 roku w nowym kościele miał doroczne święto powiatowy oddział Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. Cała wieś była we flagach. Pastorzy, landrat i rada kościelna przeszli razem z plebanii do kościoła. Zebrano 50 marek. Dary dostali ewangelicy z Przechlewa, [Brzezia](https://adamzorib.github.io/brzezie/) i [Międzyborza](https://adamzorib.github.io/miedzyborz/). [162](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
@@ -672,6 +688,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
+**VIII 1890** — Gazeta pisze o rakach znad Renu w Brdzie. Związek byłych żołnierzy ma 110 członków. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
+
 **29 XI 1890** — Rozbite zebranie w gospodzie Knutha. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
 
 **I 1891** — Zapowiedź mleczarni nad jeziorem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1)
@@ -858,6 +876,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wilhelm Trabandt** — właściciel wolnego sołectwa w 1867 roku
 
 **Welnitz** — ksiądz, zwołał zebranie w 1890 roku
+
+**Hintz** — sołtys, rozwiązał zebranie wyborców
 
 **Knuth** — gospodarz sali z 1890 roku
 
@@ -1588,6 +1608,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 200. [Aufbau (Nowy Jork), 24 X 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XVNONXTBIHYI7VNMONP5J2HO6AALJD6?issuepage=8) · DE  
    s. 8: ogłoszenia o poszukiwanych, strona drukowana 16. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+201. [„Der Gesellige”, Grudziądz, nr 173, 27 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_173_232216/page/n2) · DE  
+   Wiadomość z 25 lipca: budowa kościoła ewangelickiego w Przechlewie ma się zacząć za rok — Odczyt ze skanu · XII 2026
+
+202. [„Der Gesellige”, Grudziądz, nr 192, 19 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2) · DE  
+   Wiadomości z 15 sierpnia: raki znad Renu, koń i pszczoły, związek byłych żołnierzy — Odczyt ze skanu · XII 2026
+
+203. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
+   Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
+
+204. [„Der Gesellige”, Grudziądz, nr 283, 3 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) · DE  
+   Wiadomość z 30 listopada: rozwiązane zebranie liberalnych wyborców — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
