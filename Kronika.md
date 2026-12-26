@@ -140,6 +140,8 @@ W 1847 roku nauczyciel Haub z Chojnic wydał spis dzikich roślin z okolicy.
 
 W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z [Konarzyn](https://adamzorib.github.io/konarzyny/) pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
+Po trzydziestu latach poczcie było za ciasno. Wynajmowała pomieszczenia, które już nie wystarczały. W lipcu 1890 roku gazeta podała, że w Przechlewie zaczęto stawiać nowy budynek pocztowy. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+
 ### Sołectwo pod młotkiem
 
 Na 23 stycznia 1868 roku sąd wyznaczył licytację wolnego sołectwa Wilhelma Trabandta. Wyceniono je na 6253 talary. Dwóch wierzycieli sąd nie umiał odnaleźć i wzywał ich przez gazetę. [28](https://www.digitale-sammlungen.de/de/view/bsb10486500?page=61)
@@ -183,6 +185,16 @@ Na początku 1906 roku w szkołach okręgu Przechlewo działało dwadzieścia 
 Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko Bolland. Jego brzeg tworzył pływający mech. Rosły na nim obok siebie trzy gatunki rosiczki, rośliny, która łapie owady. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) W pobliskich jeziorach profesor znajdował też rośliny bardzo czystej wody. O jednym, przy przechlewskim młynie, zanotował, że nigdy nie widział jeziora z takim ich mnóstwem. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
 6 września wyjechał dalej na północ. Dwanaście dni później zginął w wypadku. [109](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
+
+### Dwustu ludzi w zbożu
+
+W niedzielę 13 lipca 1890 roku po okolicy rozeszła się wieść, że w zbożu ukrywa się morderca. Miał siedzieć na polach dwóch majątków: Prechlauermühle, dzisiejszego Przechlewka, i Eichenfelde. Rok wcześniej wyznaczono za niego 300 marek nagrody. Ostatnio widziano go podobno w Przechlewku i w Żołnie, wtedy Eisenbrück. Prosił tam o jedzenie. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+
+Szukało go trzech żandarmów i około dwustu ludzi. Nie znaleźli nikogo. Gazeta z Grudziądza napisała, że cała okolica jest wzburzona. Podała też opis: człowiek krępy, z twarzą opuchniętą i pełną blizn. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) Kim był i czy naprawdę to jego widziano, nie wiemy.
+
+![„Drei Gendarme und gegen zweihundert Menschen”](assets/u_oblawa1890.webp)
+
+Po polsku: trzech żandarmów i około dwustu ludzi. Wiadomość z 15 lipca 1890 roku. Na końcu jest zdanie o nowej poczcie. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
 ### Raki znad Renu
 
@@ -384,7 +396,7 @@ W lipcu 1903 roku pięcioro świadków, w tym obaj Eisenstädtowie, wygrało 
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Kolej zapowiedziała otwarcie stacji na 1 listopada. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
@@ -415,6 +427,12 @@ Nazwisko Flock było fałszywe. Papiery, które przy nim znaleziono, były na na
 ### Czy on jest ochrzczony?
 
 18 września 1905 roku w Przechlewie zdarzyło się coś, co gazeta uznała za rzadki przypadek. Chłopiec miał już iść do konfirmacji, a trzeba go było najpierw ochrzcić. Nie dało się ustalić, czy był już chrzczony i gdzie. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1) Imienia gazeta nie podała.
+
+### Cegła z piasku i wapna
+
+W lipcu 1901 roku spłonął w Przechlewie tartak młynarza Butzkiego. [57](https://www.digitale-sammlungen.de/de/view/bsb12069481?page=854) W listopadzie 1905 roku sąd w Człuchowie wpisał do rejestru firmę Paula Butzkego. Był majstrem budowlanym i miał tartak parowy. Firma robiła też cegłę z wapna i piasku i prowadziła budowy. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) Czy Paul był rodziną młynarza, nie wiemy.
+
+Cztery lata później, w listopadzie 1909 roku, firmę wykreślono. [224](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) Dlaczego, sąd nie podał.
 
 ### Trzy sekundy
 
@@ -740,6 +758,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
+**VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
+
 **VIII 1890** — Gazeta pisze o rakach znad Renu w Brdzie. Związek byłych żołnierzy ma 110 członków. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
 
 **29 XI 1890** — Rozbite zebranie w gospodzie Knutha. [35](https://www.digitale-sammlungen.de/de/view/bsb11502738?page=704)
@@ -802,6 +822,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1902** — Prokurator w Berlinie: to, co mówiono o Eisenstädcie, jest nieprawdą. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3)
 
+**1 XI 1902** — Zapowiedziane otwarcie stacji. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+
 **VI 1903** — Gazeta pisze o wypadku w studni. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
 
 **III 1904** — Plath sprzedaje resztę majątku. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11)
@@ -811,6 +833,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 V 1905** — Fałszywy detektyw chce 5600 marek od ojca zamordowanego gimnazjalisty. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549579/page/n1)
 
 **18 IX 1905** — Chrzest tuż przed konfirmacją. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549642/page/n1)
+
+**1 XI 1905** — Sąd wpisuje firmę Paula Butzkego: tartak, cegła i budowy. [223](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21)
 
 **XII 1905** — Gazeta pisze o wypadku na dworcu. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
@@ -1742,6 +1766,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 220. [Lista wywiezionych do Theresienstadt, 3 X 1942](https://www.statistik-des-holocaust.de/list_ger_ber_gat3.html) · DE  
    poz. 218: Minna Hirsch z domu Gabbe, ur. 29 IV 1867 w Przechlewie — Odczyt ze skanu · XII 2026
+
+221. [„Der Gesellige”, Grudziądz, nr 164, VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2) · DE  
+   Wiadomość z powiatu z 15 lipca: poszukiwanie mordercy i nowa poczta w Przechlewie. — Odczyt ze skanu · XII 2026
+
+222. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+223. [Deutscher Reichsanzeiger, 8 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6J34QXCGFHA4B2BYCH62W5DALGZJEI4E?issuepage=21) · DE  
+   S. 21: wpis firmy P. Butzke z 1 listopada. — Odczyt ze skanu · XII 2026
+
+224. [Deutscher Reichsanzeiger, 10 XII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) · DE  
+   S. 28: firma P. Butzke wykreślona 28 listopada. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
