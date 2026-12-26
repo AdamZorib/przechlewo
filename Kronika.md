@@ -388,6 +388,14 @@ Dwaj chłopcy aptekarza Boiego chodzili w 1882 i 1883 roku do progimnazjum w 
 
 Ernst Eilers, syn piekarza, zdał w 1898 roku maturę w Chojnicach i wybrał prawo. [102](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12) Kurt Harguth, syn lekarza, zdał ją w sierpniu 1914 roku. Był to przyspieszony egzamin dla tych, którzy szli na wojnę. Miał osiemnaście lat. [103](https://archive.org/details/kpbc.umk.pl.600_konitz_konigliches_1915_001_213417/page/n17) Czy z niej wrócił, nie wiemy.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 226 wpisów z miejscem Prechlau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Preschlau. To 186 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 35 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Albert Schulz II, Franz Heldt, Franz Held, Paul Blank, Bernhard Ahlbrecht, Karl Müller I. Z 1915 roku: Leo Bonin, Robert Spohrs, Albert Gospodarek, Gottlieb Priewe, Johannes Kilian, Johann Fritz, Alfred Reifs. Z 1916 roku: Albert Völzke, Albert Blaurock. Z 1917 roku: Emil Priebe, Albert Wotschke, Hugo Voelzke, Willy Hellwich, Michael Szypritt, Hubert Werner, Walter Bansemer, Albert Gräber III. Z 1918 roku: Johannes Petznick, Paul Müller, Amandus Kanserski, Wilhelm Voß, Otto Lietzau, Wilhelm Matz, Wilhelm Paetz, Bernhard Gohr, Albert Paetz. Z 1919 roku: Emil Stolpmann, Johann Semrau, Johann Ladwig. [153](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na liście z 21 października. Pułk jest ten sam, więc to najpewniej jeden człowiek. Emil Priebe był ranny na listach z lutego 1915 i ze stycznia 1917 roku. W lipcu 1917 roku podano, że nie żyje. [153](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
 ### Dwie szkoły
@@ -609,6 +617,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 X 1912** — Strzał w okno pastora Borowskiego. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
 
 **VIII 1913** — Mechanik Bohres wyciąga chłopaka z jeziora. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5)
+
+**1914–1919** — Listy strat z wojny. Przy 35 nazwiskach słowo „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -1274,6 +1284,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [„Die Presse”, Toruń, nr 185, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_185_168431/page/n5) · DE  
    Wiadomość z Przechlewa z 5 sierpnia: ratunek z jeziora — Odczyt ze skanu · XII 2026
+
+153. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 226 wpisów z miejscem Prechlau, Kreis Schlochau, 186 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Preschlau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
