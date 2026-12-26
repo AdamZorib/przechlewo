@@ -366,6 +366,8 @@ W Przechlewie tłum wybił okna i drzwi żydowskich kupców. Naczelnik gminy H
 
 Jesienią sąd w Chojnicach zobaczył to inaczej. Żydowski kupiec Selo powiedział, że żandarm skłamał, i za obrazę miał zapłacić 500 marek. Sąd obniżył karę do stu. Uznał, że wzburzenie tutejszych Żydów było prawdziwe. W kwietniu codziennie słyszeli na ulicy wrogie okrzyki. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_240_260918)
 
+Już w maju kupiec Sello, najpewniej ten sam człowiek, oskarżył Hinza przed rejencją, że wspierał rozruchy, bo im nie zapobiegł. Chodziło o to, czy dość szybko wezwał żandarmów z Człuchowa. Sello chciał, żeby Hinz stracił urząd. Znamy to z gazety wrogiej Żydom. Skargę nazwała donosem i przy okazji obraziła wszystkich Żydów. Wydrukowała jednak, że zajścia w Przechlewie przebiegały „niezwykle groźnie”. Może to pomyłka w druku, bo gazeta broniła Hinza. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) Co odpisała rejencja, nie wiemy.
+
 ### Skrzynia w piwnicy
 
 Kłamstwo dotknęło też rzeźnika z Przechlewa, Josefa Eisenstädta. Był Żydem. Na początku maja 1900 roku antysemicka gazeta z Berlina dwa razy napisała, że go aresztowano. Przekręciła przy tym nazwisko. [180](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JG4WZ7OBQIPXWZ2NRTOTY3422MUMJ4V?issuepage=1) 9 maja sama to odwołała. Zatrzymano nie jego, tylko brata z Człuchowa. [181](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AVDMNBBAGF5WCQY3OADPDAHZZIAK6NHV?issuepage=7) Brat też był niewinny. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
@@ -511,6 +513,10 @@ Mieli przyjechać we wtorek 8 sierpnia o dziesiątej rano do hotelu przy dworcu
 ### Dwie szkoły
 
 W 1927 roku do szkoły katolickiej chodziło 199 dzieci, do ewangelickiej 98. W obu uczyło w sumie dziewięć osób. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+### Szesnaścioro chorych
+
+W czerwcu 1927 roku szesnaście osób z Przechlewa zatruło się mięsem, niektóre ciężko. Pochodziło ze świni, którą trzeba było nagle dobić. Sklep rzeźnika zamknięto. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) Czy wszyscy wyzdrowieli, gazeta nie podała.
 
 ### Śmiech na sali
 
@@ -742,6 +748,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **wiosna 1900** — Tłum wybija okna żydowskich kupców. [52](https://www.digitale-sammlungen.de/de/view/bsb12042667?page=223)
 
+**V 1900** — Kupiec Sello skarży się na Hinza do rejencji. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3)
+
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
 **1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
@@ -791,6 +799,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VIII 1922** — Termin w hotelu przy dworcu: ile zapłacić za majątek. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**VI 1927** — Szesnaście osób zatruwa się mięsem. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2)
 
 **4 IV 1932** — Zebranie socjaldemokratów, dwustu wyborców. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
@@ -1620,6 +1630,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 204. [„Der Gesellige”, Grudziądz, nr 283, 3 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) · DE  
    Wiadomość z 30 listopada: rozwiązane zebranie liberalnych wyborców — Odczyt ze skanu · XII 2026
+
+205. [Der Reichsbote, 18 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HJCQEAJGHWRJ6KZIMYICVDF5HJY6SR6H?issuepage=3) · DE  
+   S. 3: skarga kupca Sella na Hinza. Gazeta jest wroga Żydom. — Odczyt ze skanu · XII 2026
+
+206. [Bergedorfer Zeitung, 18 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KATWW3I6P2JJWDYOCTGYFLWGTSGX3ZBL?issuepage=2) · DE  
+   S. 2: szesnaście osób zatruło się mięsem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
