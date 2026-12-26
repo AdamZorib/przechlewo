@@ -670,6 +670,8 @@ Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia
 
 W 2021 roku w Przechlewie mieszkały 2863 osoby, ponad dwa razy więcej niż w 1871 roku. [87](https://www.polskawliczbach.pl/wies_Przechlewo) [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W szkole jest izba pamięci z kamienną siekierką i dzwonem z 1912 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81645) Praw miejskich wieś wciąż nie ma.
 
+W Przechlewie były dwa składowiska śmieci, stare i nowe. W październiku 2014 roku stare było już przykryte i obsiane, a prace na nowym były na ukończeniu. [215](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) Robiło to razem dziesięć gmin. Więcej pisze o tym [kronika Dębnicy](https://adamzorib.github.io/debnica/#smieci2009).
+
 W pobliskiej Suszce rośnie dąb, który ma ponad dwieście lat. Od 1978 roku jest pomnikiem przyrody. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) W marcu 2025 roku w gminie powstał nowy rezerwat przyrody, Białe Torfowisko. Ma prawie 175 hektarów. [93](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0)
 
 ## Kalendarium
@@ -1698,6 +1700,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 214. [Deutscher Reichsanzeiger, 10 II 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC325XOC3GS3EKDEF5LN4XCS7Z6IKYJN?issuepage=1) · DE  
    S. 1: państwo zabiera majątek Nathana Bauma, urodzonego w Przechlewie, i jego żony Herty. — Odczyt ze skanu · XII 2026
+
+215. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+   Przechlewo Stare i Przechlewo Nowe: wykaz robót. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
