@@ -350,6 +350,22 @@ Przechlewo ma w tej tabeli numer 66. Nagłówek i wiersze zestawiliśmy z jed
 
 W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Trochę ponad połowa mieszkańców to byli katolicy mówiący po niemiecku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
+### Pies ratuje owce
+
+W środę 17 lipca 1912 roku nad Zawadą, majątkiem koło Przechlewa, przeszła burza. W stodole na polu leżały siano i koniczyna. Schowały się tam przed deszczem owce i źrebięta.
+
+Piorun podpalił stodołę. Pasterz leżał ogłuszony. Pies w ostatniej chwili wypędził na dwór 176 owiec. Sam spłonął. Zginęły też 123 owce i sześć źrebiąt. Pasterz wkrótce doszedł do siebie. [150](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5)
+
+W tym samym numerze gazety jest druga wiadomość, z Człuchowa. Mówi trochę co innego: burza była 19 lipca, a owiec spłonęło ponad dwieście. [151](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n8) Pierwsza wiadomość przyszła z samego Przechlewa, więc jest pewnie dokładniejsza.
+
+### Kula obok córki pastora
+
+29 kwietnia 1912 roku Brocharski stawiał płot tuż przy ulicy i wykopał szkielet dorosłego człowieka. Czaszka dobrze się zachowała, ale kości leżały tam pewnie od lat. Gazeta podejrzewała zbrodnię. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4) Kto to był, nie wiemy.
+
+W środę, 9 października, ktoś strzelił w okno pastora Borowskiego. Kula przebiła dwie szyby, przeleciała tuż obok jego córki i trafiła w gzyms pieca. Nie wiadomo było, czy to zemsta, czy ktoś bezmyślnie strzelał koło domów. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
+
+20 listopada 1912 roku zmarł w Płaszczycy Robert Hilgendorff, ten, który w Berlinie prosił o kolej do Przechlewa. Miał 55 lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
+
 ### Syn piekarza i syn doktora
 
 Dwaj chłopcy aptekarza Boiego chodzili w 1882 i 1883 roku do progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [98](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n17) [99](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) Szkoła zbierała stare rzeczy. Właściciel majątku Rudnick z Przechlewa dał jej mapę z 1786 roku, a kupiec Zander tom dzieł Gerarda Noodta, dawnego prawnika. [100](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) [101](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
@@ -569,6 +585,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1911** — Poświęcenie drugiego kościoła ewangelickiego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/przechlewo.html)
+
+**29 IV 1912** — Szkielet pod płotem. [147](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4)
+
+**17 VII 1912** — Piorun podpala stodołę. Pies ratuje 176 owiec. [150](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5)
+
+**9 X 1912** — Strzał w okno pastora Borowskiego. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9)
 
 **1927** — Dwie szkoły, razem 297 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -1216,6 +1238,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [„Der Gesellige”, Grudziądz, nr 167, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 16 lipca: pomiary kolei stanęły pod Przechlewem — Odczyt ze skanu · XII 2026
+
+147. [„Die Presse”, Toruń, nr 102, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_102_166587/page/n4) · DE  
+   Wiadomość z Przechlewa z 29 kwietnia: szkielet przy ulicy — Odczyt ze skanu · XII 2026
+
+148. [„Die Presse”, Toruń, nr 244, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_244_166742/page/n9) · DE  
+   Wiadomość z Przechlewa z 11 października: strzał w okno pastora — Odczyt ze skanu · XII 2026
+
+149. [„Die Presse”, Toruń, nr 275, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1) · DE  
+   Wiadomość o śmierci Roberta Hilgendorffa z Płaszczycy — Odczyt ze skanu · XII 2026
+
+150. [„Die Presse”, Toruń, nr 170, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n5) · DE  
+   Wiadomość z Przechlewa z 18 lipca: piorun podpala stodołę w Zawadzie — Odczyt ze skanu · XII 2026
+
+151. [„Die Presse”, Toruń, nr 170, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_170_166655/page/n8) · DE  
+   Wiadomość z Człuchowa z 20 lipca o tej samej burzy, z innymi liczbami — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
