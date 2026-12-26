@@ -164,7 +164,7 @@ Jednym ze zmarłych był najpewniej Joseph Gatz. Maturę zdał w Chojnicach w 
 
 Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawał maturę w Chojnicach, jego ojciec już nie żył. Konrad też wybrał medycynę. [97](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78)
 
-Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3)
+Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) W listopadzie 1910 roku gazeta podała, że doktor Wilcke odchodzi. Pomagał tu lekarzowi powiatowemu. Od 1 grudnia miał sam być lekarzem powiatowym w Genthin. [175](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5)
 
 ### Stu czterdziestu dwóch uczniów
 
@@ -1432,6 +1432,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 174. [„Głos Koszaliński”, nr 285 (5678), 13 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622) · PL  
    Wyniki ligi okręgowej w szachach — Tekst rozpoznany maszynowo · XII 2026
+
+175. [„Die Presse”, Toruń, nr 280, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5) · DE  
+   Wiadomość z Przechlewa z 27 listopada: doktor Wilcke odchodzi do Genthin — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
