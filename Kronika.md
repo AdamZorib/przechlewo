@@ -546,6 +546,10 @@ Miejscowi socjaldemokraci byli bez pracy i żyli z zasiłków. Mówca sam zap�
 
 Na ziemi majątku Adlig Prechlau osadzono rolników. Zajmowała się tym spółka powiatowa z Człuchowa. Pod koniec 1932 roku dziesięć takich gospodarstw miało pójść na przymusową licytację. W połowie grudnia sprawa trafiła do sejmu pruskiego w Berlinie. Mówiono tam o „zagmatwanych stosunkach” między osadnikami a spółką. Bez dyskusji uchwalono, że zbada je podkomisja, a rząd ma się postarać o odłożenie licytacji. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKX4LL2NPJTU4CBKBODTMSKOPCI7VUEW?issuepage=3) Posłowie mieli przyjechać na miejsce 20 i 21 grudnia. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) Co ustalili i czy osadnicy zachowali ziemię, nie wiemy.
 
+![Posłowie mają przyjechać](assets/u_osadnicy1932.webp)
+
+Wiadomość z sejmu pruskiego z 15 grudnia 1932 roku. O osadnikach z Adlig Prechlau mówi koniec. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2)
+
 ### Wieś na dwóch mapach
 
 Na mapie z 1935 roku Przechlewo ma dworzec, cegielnię, dwa tartaki, boisko i dwór. Na polach stoją rozrzucone zagrody. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) W 1942 roku można było zadzwonić do apteki, dwóch hoteli, piekarni, dentysty, weterynarza i położnej. [63](https://archive.org/details/rtb-1-aach-berlichingen) Położna nazywała się Ballermann, tak jak dzierżawca z 1713 roku. Czy byli rodziną, nie wiemy.
@@ -1644,7 +1648,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 3: sejm pruski o osadnikach z Adlig Prechlau. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 193. [Dortmunder Zeitung, 16 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/76LYSK7FZTEIPGNXZDATVH2QEB5DML2C?issuepage=2) · DE  
-   s. 2: zapowiedź przyjazdu podkomisji 20 i 21 grudnia — Tekst rozpoznany maszynowo · XII 2026
+   s. 2: zapowiedź przyjazdu podkomisji 20 i 21 grudnia — Odczyt ze skanu · XII 2026
 
 194. [Hamburger Fremdenblatt, 5 VIII 1937, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DJYYOHFFH6E4NFRE6NENXTWDDVMWYJZG?issuepage=1) · DE  
    s. 1: nowi honorowi członkowie Trybunału Ludowego. Prasa sterowana przez państwo. Skan obejrzany — Odczyt ze skanu · XII 2026
