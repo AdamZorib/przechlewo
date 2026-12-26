@@ -688,11 +688,23 @@ Nazwiska właścicieli są często przekręcone. Mleczarnia należała do „Ege
 
 Przy cegielni nie ma nazwiska. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku cegłę z piasku i wapna robił tu majster budowlany F. Gützkow, a Gustav Damaschke wyroby z cementu i dachówki. [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Tartak w Prechlauer Mühle, dzisiejszym Przechlewku, należał do Franza Austena. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
 
+### Kowal i rower
+
+We wrześniu 1939 roku przyszły kolejowy kowal uciekał z kolegami na rowerach do Warszawy. Zabrakło dla niego munduru i broni, więc wziął łopatę i kopał okopy. Kiedy przyszli Niemcy, trafił na krótko do niewoli, a potem do Przechlewa, do gospodarstwa Waltera Moeka. Kiedy to było, gazeta nie podała. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
+
+W styczniu 1948 roku ożenił się i zamieszkał w Przechlewie. Ponad trzydzieści lat pracował w kolejowej kuźni, a na emeryturze był gospodarzem stadionu. W 2008 roku miał 89 lat i co rano jechał na damce trzy kilometry po gazetę. „Dla mnie lepiej na rowerze jak na piechotę”, śmiał się. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
+
 ### „Znów gonisz do tej straży”
 
 Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ciężko ranny. Gdy Rosjanie otoczyli szpital, lekarz poradził oficerom, żeby udawali podoficerów. On posłuchał. Oficerów, którzy się przyznali, zabrano. Zginęli w Katyniu, opowiadał po latach. Jego wywieziono do pracy w lesie koło Archangielska. Wrócił po dziewięciu miesiącach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
 Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo podejrzewało, że był oficerem. „Bałem się aresztowania, a jednocześnie chciałem coś zrobić dla Przechlewa”. W 1951 roku objął podupadłą straż pożarną. Z 36 ochotnikami zbudował remizę. „A ty znów gonisz do tej straży. Nigdy cię nie ma w domu”, powtarzała żona Weronika. W 2002 roku skończył 90 lat. Grał na skrzypcach, malował i hodował pszczoły. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
+
+### Piekarnia gigant
+
+Pod koniec lat pięćdziesiątych gminna spółdzielnia miała jeden ciągnik i dwa konie, a towar rozdzielała dla jedenastu wsi. Ludzie brali koszyk i szli pieszo po chleb. Tak wspominał jej późniejszy prezes. Od 1964 roku wprowadzał swoje plany i zbudował piekarnię giganta, a ludzie dziwili się, że „zwariował”. Na początku 1986 roku pracowała na trzy zmiany i nie mogła nastarczyć. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
+
+Prezes opowiadał też, że wrócił z emerytury 1 maja i zaraz się zdenerwował. Spółdzielnia płaciła 700 złotych kary dziennie za ścieki wpuszczane do jeziora. Pracownicy i mieszkańcy ułożyli więc rurę do oczyszczalni, bez zapłaty. Pod dwiema jezdniami przeciągali ją dwa dni, bez zatrzymywania ruchu. W którym roku to było, gazeta nie podała. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
 
 ### Dwie studnie
 
@@ -716,6 +728,12 @@ Wieś się wtedy stroiła. Już w 1965 roku reporter widział płoty malowane 
 
 Klub Brda Przechlewo miał drużynę szachową. Wiosną 1969 roku zremisowała z drużyną z Połczyna, która wygrała wtedy całe rozgrywki. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) Pod koniec czerwca młody szachista z Przechlewa był trzeci w mistrzostwach okręgu juniorów. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69812) W październiku 1970 roku Brda pokonała Połczyn pięć do jednego i prowadziła w lidze okręgowej. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70622)
 
+### Obiecana szkoła
+
+W 1974 roku szkołę w Przechlewie objął nauczyciel, który uczył wcześniej między innymi w [Sokolu](https://adamzorib.github.io/sokole/) i w [Rudnikach](https://adamzorib.github.io/rudniki/). Zgodził się, kiedy władze zapewniły, że będzie nowa szkoła. Na razie było ciasno, bo zamknięto szkoły w pięciu okolicznych wsiach. W nowym budynku lekcje zaczęły się dopiero w 1988 roku. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
+Kiedyś dojeżdżał do szkoły w Nowej Brdzie i na zimę przyczepił narty do motocykla. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) Jak to się skończyło, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#narty).
+
 ### Kaktus na dłoni
 
 Od decyzji o nowym stadionie minęło dziesięć lat. Budowano go w czynie społecznym. Pracami kierował emeryt Eugeniusz Matuła. „Jak wam się uda, to mi kaktus…”, zaczął ktoś ze wsi. W lipcu 1985 roku gazeta napisała, że stadion jest prawie gotowy, a kaktusy na dłoni nie rosną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3499) We wrześniu 1988 roku otwarto też nową szkołę. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
@@ -729,6 +747,12 @@ Według projektu miała tylko sprzedawać gotowe leki. Kiedy budynek już stał,
 ### Zamiast żywych świń
 
 W 1989 roku tutejszy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) budował własny zakład mięsny. Co roku sprzedawał 4200 ton świń i bydła, a chciał sprzedawać gotowe wędliny. „Będą jednymi z najnowocześniejszych w Polsce”, mówił o nowych zakładach dyrektor Krzysztof Jałtuszewski. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923)
+
+### Tona w dziesięć dni
+
+W marcu 1989 roku dziennikarz poszedł w Przechlewie za chłopcami, którzy taszczyli zwoje papieru i kartonu. Doszedł do punktu skupu, gdzie za kilogram makulatury płacono 9 złotych. Uczniowie przynosili ją z domów, a stali zbieracze obchodzili sklepy i stację kolejową. Kierownik mówił, że uczniowie potrafią w dziesięć dni zebrać tonę. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+
+Gospodynie sprzedawały tu jajka, średnio 25–30 kilogramów dziennie, i wszystkie prześwietlano. Latem skupowano owoce. W 1988 roku do przetwórni w Miastku pojechało stąd 15 ton porzeczek. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
 
 ### Ostatni pociąg
 
@@ -747,6 +771,12 @@ We wrześniu 2003 roku studentka pierwszego roku szkoły aktorskiej recytowała
 Mówiono, że w lutym 1945 roku do jeziora spadł niemiecki samolot transportowy Rohrbach. Podobno zahaczył wcześniej o wieżę kościoła. Latem 2004 roku szukano go cztery dni. Za poszukiwania zapłaciło muzeum z Berlina. Miejscowy historyk Wiktor Zybajło od początku nie wierzył. „Pamięć ludzka jest zawodna”, powiedział. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
 
 Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia i wóz drabiniasty. Jedni mówią, że wpadł z nim do wody rozpędzony żołnierz radziecki. Inni, że rodzina, która zdołała się uratować. Zaprzęg został na dnie, bo wyciąganie byłoby za drogie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+### Sklep w autobusie
+
+Na początku 2006 roku dziennikarz wsiadł pod Urzędem Gminy do autobusu, w którym był sklep. Autobus od poniedziałku do soboty objeżdżał wsie, w których sklepów nie było. Jeden objazd trwał około ośmiu godzin. Właściciel robił to od trzynastu lat. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+
+Ponad rok wcześniej zamknięto sklep w Lisewie i wójt poprosił go, żeby jeździł także tam. Od tej pory miał zajęte również soboty. Na urlopie był ostatni raz jakieś dziesięć lat wcześniej. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Co kupowano w autobusie i kto na niego czekał, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#sklep2006).
 
 ### Dziś
 
@@ -964,11 +994,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
+**1964** — Spółdzielnia zaczyna się rozbudowywać. Powstanie wielka piekarnia. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
+
 **VI 1966** — Dwie studnie na trzy tysiące ludzi. Wodociąg jest w budowie. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **VIII 1967** — Gazeta o hodowli tulipanów w kole gospodyń. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
 
 **15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
+
+**1974** — Nowy dyrektor szkoły. Władze zapewniają go, że będzie nowy budynek. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
 
 **VI 1985** — Gotowy budynek nowego ośrodka zdrowia. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3507)
 
@@ -980,9 +1014,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1989** — PGR buduje zakład mięsny. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3923)
 
+**17 III 1989** — Gazeta: uczniowie potrafią zebrać tonę makulatury w dziesięć dni. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944)
+
 **IX 2003** — Marta Żmuda Trzebiatowska recytuje Gałczyńskiego. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 **VIII 2004** — Nurkowie zamiast samolotu znajdują wóz. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
+
+**10 II 2006** — Reportaż o sklepie w autobusie. [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 ## Liczby, nazwy, osoby
 
@@ -1925,6 +1963,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 251. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W siódmym Przechlewo i Pawłówko. — Odczyt ze skanu · XII 2026
+
+252. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494) · PL  
+   S. 12: „Sześćdziesiąt lat kują”, diamentowe gody kolejowego kowala z Przechlewa. — Tekst rozpoznany maszynowo · XII 2026
+
+253. [Głos Pomorza, 3 I 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522) · PL  
+   S. 8: cykl „Ludzie 40-lecia”, Ewa Czinke o prezesie gminnej spółdzielni w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+254. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
+   S. 12: „Wueską z nartami krzewił oświatę”, o dawnym dyrektorze szkoły w Przechlewie. — Odczyt ze skanu · XII 2026
+
+255. [Głos Pomorza, 17 III 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3944) · PL  
+   S. 8: punkt skupu gminnej spółdzielni w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+256. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
+   S. 4: „W sklepie bez adresu”, reportaż Piotra Furtaka o sklepie w autobusie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
