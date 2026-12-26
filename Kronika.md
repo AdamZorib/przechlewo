@@ -232,10 +232,6 @@ W czerwcu 1893 roku do Przechlewa przyszła wiadomość z lasu. Lietz i Rehw
 
 Wdowy starały się o odszkodowanie z ubezpieczenia od wypadków. Latem 1894 roku odmówiono im ostatecznie. Gazeta podała tylko pierwsze litery nazwisk, L. i F. Druga nie pasuje do Rehwinkla, więc to najpewniej pomyłka w druku. Uznano, że ich mężowie pracowali na własny rachunek, za zapłatę od sztuki. Nikt im też nie kazał mieszkać w tej chacie. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n2)
 
-### Wapno pod stopami
-
-Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
-
 ### Sztandar gimnastyków
 
 W lipcu 1893 roku gazeta zapowiedziała święto w Przechlewie. Męskie towarzystwo gimnastyczne miało rok. 16 lipca chciało poświęcić sztandar i urządzić wielki pokaz ćwiczeń. Mieli przyjechać między innymi gimnastycy z Człuchowa, Chojnic, Sępólna, [Debrzna](https://adamzorib.github.io/debrzno/) i Czarnego. [166](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_162_246230/page/n1) Jak się udało, nie wiemy.
@@ -245,6 +241,10 @@ W lipcu 1893 roku gazeta zapowiedziała święto w Przechlewie. Męskie towar
 W sierpniu 1893 roku socjaldemokraci, czyli partia robotnicza, rozrzucili w Przechlewie i okolicy ulotki. Zapraszali na zebranie we wsi. Księża ostrzegali w kazaniach, żeby nie iść. Po nabożeństwie i tak przyszły setki robotników. Zebrania jednak nie było, zapewnił naczelnik okręgu, baron von der Goltz. [143](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n4)
 
 Tej jesieni brakowało w Przechlewie mieszkań. Dlatego nie przeniesiono tu z Człuchowa urzędu podatkowego. Lepsze mieszkania były też dużo droższe niż w mieście. [144](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_252_246326/page/n4)
+
+### Wapno pod stopami
+
+Na początku 1894 roku pan Kluge znalazł wapno w swoim majątku Zawadda pod Przechlewem. Leżało średnio trzydzieści centymetrów pod ziemią. Warstwa miała półtora metra, a samego wapna było w niej 93 procent. W marcu miały stanąć dwie duże szopy do suszenia. Potem miały ruszyć młyny i mleć je na nawóz, ponad dwadzieścia ton dziennie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_053_246723/page/n2) Czy ruszyły, nie wiemy.
 
 ### Pierwszy król strzelców
 
@@ -263,6 +263,16 @@ Mistrz cechu Petschäk napisał do gazety sprostowanie. Musiał odmówić tylko 
 W lipcu 1895 roku gazeta opisała spór Berlina z Przechlewem. Berlin chciał zwrotu ponad tysiąca marek. Tyle wydał na dzieci tutejszego robotnika, którego gazeta nazywa D. Żona powiedziała mu kiedyś, że odchodzi. „Idź sobie, poradzę sobie i bez ciebie”, odparł. Zabrała dzieci i trafiła do Berlina. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
 
 Wieś tłumaczyła, że skoro mąż się zgodził, płacić powinien Berlin. Sędziowie byli innego zdania. Słowa rzucone „w gorączce kłótni” niczego nie dowodzą. Przechlewo przegrało dwa razy. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_153_257416)
+
+### Drugi Czersk
+
+Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
+
+Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+
+19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
+
+Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
 
 ### Trzecie miejsce
 
@@ -363,16 +373,6 @@ Kłamstwo dotknęło też rzeźnika z Przechlewa, Josefa Eisenstädta. Był Ży
 Plotka żyła dalej. Mówiono, że Eisenstädt był w Chojnicach w dniu zabójstwa i że w piwnicy, w skrzyni, trzyma części ciała zabitego. To było kłamstwo. W październiku 1902 roku odczytano te zeznania w sądzie w Berlinie. Sądzono tam nie Eisenstädta, tylko wydawcę i redaktora tej samej antysemickiej gazety. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWSVTC3UMYA6CZXB5ADCDTNF727FOWFC?issuepage=6) Prokurator Schweigger oświadczył, że wszystko dokładnie sprawdzono i nic z tego nie jest prawdą. Eisenstädt był tego dnia w Konarzynach, a po południu wrócił do domu przez [Dąbrowę](https://adamzorib.github.io/dabrowa/). [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3) A w skrzyni był ser limburski. Gazeta dodała: „jak pokazywał już sam zapach”. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E33CRXTO23PASJEUOJ3NAX6OQW3JFRM5?issuepage=10)
 
 W lipcu 1903 roku pięcioro świadków, w tym obaj Eisenstädtowie, wygrało w Berlinie proces z Ottonem Böcklerem. Jako redaktor wydrukował on, że pod przysięgą kłamali. Teraz był posłem z powiatu człuchowskiego. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3F63YPNXZDE22ESJJU5ZVTQ3UG6TER3?issuepage=7) Więcej o tym procesie jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
-
-### Drugi Czersk
-
-Na początku 1895 roku Przechlewo nie miało jeszcze kolei. Powiat człuchowski od ponad dziesięciu lat prosił o linię z Chojnic przez Przechlewo do Bytowa. W 1883 roku minister obiecał ją, kiedy tylko skończy się budowa linii z Nakła do Chojnic. Tamte pociągi już jeździły, ale kolei przez Przechlewo nie było także w rządowym projekcie na 1895 rok. W styczniu 1895 roku następny minister powiedział delegacji z powiatu, że przez najbliższe lata nie ma na to widoków. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4)
-
-Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Płaszczycy. 16 marca 1894 roku powiedział w sejmie, że panują tu „przedpotopowe stosunki”. Młyn parowy w Prechlauermühle wysyła codziennie wagon towaru, choć do stacji ma cztery mile, czyli trzydzieści kilometrów. Młyn w Nowej Brdzie położył sobie do szosy piętnaście kilometrów torów. Wagoniki ciągną po nich konie. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_073_246760/page/n8) Prywatnych lasów było jednak coraz mniej. Już na początku 1891 roku pisano, że w Nowej Brdzie wycięto wszystko. Tartak na razie stanął i ponad stu robotników straciło pracę. W Prechlauermühle drzew miało wystarczyć tylko do końca roku. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
-
-19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
-
-Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
 
 ### Dworzec
 
