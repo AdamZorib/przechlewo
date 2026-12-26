@@ -264,6 +264,8 @@ Wiadomość o dziewczynie z Koczały w gazecie z Elbląga. [47](https://arch
 
 24 września 1898 roku w Przechlewie wybuchł pożar. Do Człuchowa poszła depesza i przyjechała miejska sikawka. Spłonął budynek ze zwierzętami w majątku Kundego, zginęły dwa konie i cztery cielęta. Resztę udało się uratować. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287) Dwadzieścia dwa lata wcześniej wieś dopiero prosiła o telegraf.
 
+Rok później u Kundego paliło się znowu. W nocy na 1 września 1899 roku spłonęła murowana stodoła. Po pierwszym pożarze trzymał w niej bydło, około sześćdziesięciu krów. Nie uratowano ani jednej. Wiał wiatr, ale mieszkańcy nie pozwolili ogniowi przejść dalej. Gazeta napisała, że wieś potrzebuje drugiej, nowoczesnej sikawki. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
+
 ### Grzyb i organy
 
 Ewangelicy dostali w 1892 roku własną parafię, a w 1897 roku własny kościół. [39](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_143_264515) Pastor z rodziną, w sumie dziewięć osób, mieszkał w wilgotnej chacie. Przeczytał o tym nieznany nam czytelnik jednej z gazet. Dał tysiąc marek i zaproponował pożyczkę, trzynaście tysięcy na dom. [49](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) [50](https://www.digitale-sammlungen.de/de/view/bsb12078235?page=91)
@@ -312,7 +314,7 @@ Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Pł
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
 
@@ -543,6 +545,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I–II 1898** — Anna Mix udaje porwaną. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 **24 IX 1898** — Pożar w majątku Kundego. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_226_259287)
+
+**1 IX 1899** — Kundemu płonie sześćdziesiąt krów. [145](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
 
 **I 1900** — Gazeta drukuje list żydowskiego nauczyciela. [51](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=19)
 
@@ -1206,6 +1210,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [„Der Gesellige”, Grudziądz, nr 252, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_252_246326/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 24 października: brak mieszkań w Przechlewie — Odczyt ze skanu · XII 2026
+
+145. [„Der Gesellige”, Grudziądz, nr 207, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4) · DE  
+   Wiadomość z Przechlewa z 1 września: drugi pożar u Kundego — Odczyt ze skanu · XII 2026
+
+146. [„Der Gesellige”, Grudziądz, nr 167, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 16 lipca: pomiary kolei stanęły pod Przechlewem — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
