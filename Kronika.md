@@ -722,6 +722,14 @@ Nazwiska właścicieli są często przekręcone. Mleczarnia należała do „Ege
 
 Przy cegielni nie ma nazwiska. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku cegłę z piasku i wapna robił tu majster budowlany F. Gützkow, a Gustav Damaschke wyroby z cementu i dachówki. [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Tartak w Przechlewku należał do Franza Austena. [244](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [247](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
 
+### Leśniczówka w Nowej Brdzie
+
+W Nowej Brdzie, małej wsi w gminie Przechlewo, mieszkała po wojnie rodzina Mackiewiczów z Wileńszczyzny. Czesław Mackiewicz był leśniczym. Jego córka Maria to późniejsza Maria Kaczyńska, żona prezydenta. Historyk Marian Fryda z muzeum w Człuchowie oceniał, że Mackiewiczowie przyjechali w te strony w 1945 albo 1946 roku. Według niego Czesław był leśniczym w Nowej Brdzie do 1952 roku. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
+
+„Moje najwcześniejsze wspomnienia z dzieciństwa wiążą się z leśniczówką w Nowej Brdzie”, mówiła Maria Kaczyńska w wywiadzie, który ukazał się w grudniu 2009 roku. Ojciec zabierał ją na spacery do lasu. Zbierali grzyby, a on uczył ją rozpoznawać ptaki po głosie. Jej brat odwiedził Nową Brdę po latach. Mieszkaniec, z którym rozmawiał, zapamiętał jego opowieść, że ojciec woził rodzinę bryczką do kościoła w Przechlewie. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
+
+Czy rodzina mieszkała w leśniczówce przez cały ten czas, nie wiadomo. Dziennikarz przypuszczał, że także w Człuchowie. Artykuł wyszedł 16 kwietnia 2010 roku, kilka dni po katastrofie samolotu pod Smoleńskiem, w której Maria Kaczyńska zginęła. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
+
 ### Kowal i rower
 
 We wrześniu 1939 roku przyszły kolejowy kowal uciekał z kolegami na rowerach do Warszawy. Zabrakło dla niego munduru i broni, więc wziął łopatę i kopał okopy. Kiedy przyszli Niemcy, trafił na krótko do niewoli, a potem do Przechlewa, do gospodarstwa Waltera Moeka. Kiedy to było, gazeta nie podała. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82494)
@@ -1021,6 +1029,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II–III 1947** — Młyn, mleczarnia, piekarnie i sześć stacji benzynowych na wykazach przedsiębiorstw, które przejmuje państwo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**30 IV 1949** — Pożegnanie leśniczego w Nowej Brdzie. Na zdjęciu jest mała Maria Mackiewicz, później Kaczyńska. Jej rodzina mieszkała tam do 1952 roku. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
@@ -2019,6 +2029,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 259. [Staatsbürger-Zeitung, 11 VIII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UAGFAICMSEAUQGO6EY63QCIZFF4VYRF2?issuepage=6) · DE  
    S. 6: dary cesarzowej na loterię w Przechlewie. — Odczyt ze skanu · XII 2026
+
+260. [„Dziennik Człuchowski”, 16 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
+   S. 2: dzieciństwo Marii Kaczyńskiej w Nowej Brdzie, rozmowy z mieszkańcami i historykiem Marianem Frydą, fragmenty wywiadów. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
