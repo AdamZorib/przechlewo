@@ -348,6 +348,8 @@ Rok wcześniej o kolej prosił w Berlinie poseł Hilgendorff z pobliskiej Pł
 
 19 marca 1895 roku Hilgendorff mówił o tym w sejmie jeszcze raz. Na tę linię czekało siedem dużych wsi i trzydzieści majątków. Do najbliższej stacji było stąd trzy, a z niektórych miejsc pięć mil, czyli od ponad dwudziestu do prawie czterdziestu kilometrów. Poseł przypomniał Czersk. Mówił, że to stara kaszubska wieś, a odkąd ma dworzec, działa tam siedem wielkich tartaków parowych. „Tak samo byłoby w Przechlewie”, przekonywał. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) Na pociąg wieś czekała jeszcze siedem lat. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
+Wcześniej powiat szukał też innego wyjścia. Jesienią 1892 roku sejmik postanowił zapytać firmę Orenstein i Koppel o małą, tanią kolejkę. Miała iść przez [Sąpolno](https://adamzorib.github.io/sapolno/#przystanek), Nową Wieś i Przechlewko, a więc obok Przechlewa. [176](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) Nie powstała.
+
 ### Dworzec
 
 Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
@@ -1435,6 +1437,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 175. [„Die Presse”, Toruń, nr 280, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5) · DE  
    Wiadomość z Przechlewa z 27 listopada: doktor Wilcke odchodzi do Genthin — Odczyt ze skanu · XII 2026
+
+176. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
