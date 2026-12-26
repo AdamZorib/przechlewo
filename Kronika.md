@@ -138,7 +138,7 @@ W 1847 roku nauczyciel Haub z Chojnic wydał spis dzikich roślin z okolicy.
 
 ### Apteka i poczta
 
-W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z [Konarzyn](https://adamzorib.github.io/konarzyny/) pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 Po trzydziestu latach poczcie było za ciasno. Wynajmowała pomieszczenia, które już nie wystarczały. W lipcu 1890 roku gazeta podała, że w Przechlewie zaczęto stawiać nowy budynek pocztowy. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
@@ -171,6 +171,14 @@ Jednym ze zmarłych był najpewniej Joseph Gatz. Maturę zdał w Chojnicach w 
 Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawał maturę w Chojnicach, jego ojciec już nie żył. Konrad też wybrał medycynę. [97](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n78)
 
 Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) W listopadzie 1910 roku gazeta podała, że doktor Wilcke odchodzi. Pomagał tu lekarzowi powiatowemu. Od 1 grudnia miał sam być lekarzem powiatowym w Genthin. [175](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5)
+
+### Wspólna kasa i wspólny prąd
+
+29 stycznia 1884 roku w Przechlewie powstała wspólna kasa pożyczkowa dla Przechlewa i [Pawłówka](https://adamzorib.github.io/pawlowko/). Przyjmowała oszczędności i pożyczała na procent. Członkowie razem ręczyli za jej długi. Na czele stanął właściciel ziemski Julius Wendt, a zastępcą był zarządca Wilhelm Klein z Pawłówka. W zarządzie zasiedli też Carl Rudnick, Johann Lietz i stolarz Carl Knop. Rachunki prowadził nauczyciel. Gazeta wydrukowała nazwisko Galor, ale to najpewniej Theodor Galow z tutejszej szkoły. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
+W maju 1901 roku do zarządu wszedł majster budowlany Paul Butzke, właściciel tartaku. Kasa miała wtedy w księdze sądu numer trzeci. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) Pod tym samym numerem była w 1935 roku „Darlehnsbank Raiffeisen”. To najpewniej ta sama kasa pod nową nazwą. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Pośredniczyła wtedy też w handlu i pomagała wspólnie używać maszyn. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) Ostatnie ogłoszenie, jakie znamy, jest z marca 1942 roku. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20)
+
+Prąd też sprowadzano razem. 23 lutego 1921 roku spisano w Przechlewie statut spółdzielni, która miała rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. Prowadził ją Bolislaus von Zworowsky, a zastępował go Georg Hotter. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) Kiedy we wsi zaświeciły pierwsze żarówki, nie wiemy.
 
 ### Stu czterdziestu dwóch uczniów
 
@@ -227,6 +235,8 @@ Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod
 ### Osiem fenigów za litr
 
 W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W styczniu 1894 roku wieś miała już mleczarnię parową. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) Pewnie była to ta sama.
+
+2 marca 1904 roku spisano statut spółdzielni, która miała jak najlepiej sprzedawać mleko swoich członków. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/), a siedzibę w Przechlewie. W zarządzie byli sami właściciele dużych majątków. Przewodniczył Hans Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/), a pomagał mu Robert Hilgendorff z Płaszczycy. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) W 1912 roku Hieronymus Landmesser miał we wsi własną „Pierwszą przechlewską mleczarnię parową”. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) Czy to ta z 1891 roku, nie wiemy.
 
 ### Kula spod Torgau
 
@@ -396,9 +406,13 @@ W lipcu 1903 roku pięcioro świadków, w tym obaj Eisenstädtowie, wygrało 
 
 ### Dworzec
 
-Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Kolej zapowiedziała otwarcie stacji na 1 listopada. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Jesienią 1898 roku gazeta ogłosiła, że miejsce na dworzec jest już ostatecznie wybrane, przy szosie do Sąpolna. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317) W następnym roku sprawa jednak wróciła. W lipcu pomiary stanęły właśnie pod Przechlewem, bo właściciele wielkich majątków zgłaszali coraz to nowe życzenia. Spór miała rozstrzygnąć komisja z ministerstwa. [146](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_167_259412/page/n4) 11 sierpnia 1899 roku komisja z Berlina i Gdańska słuchała w sali hotelu Knutha, czego chcą ludzie z okolicy. Starosta popierał trasę przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). Zebrani zgodzili się na inną, przez Przechlewo, i zaproponowali ją komisji. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) W maju 1900 roku gazeta pisała, że ludzie, przez których ziemię miał iść tor, [ciągle usuwają paliki](https://adamzorib.github.io/czluchow/#paliki1900) z wytyczonej linii. [165](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Pierwszy pociąg przyjechał w 1902 roku. [2](https://de.wikipedia.org/wiki/Przechlewo) Stację otwarto 1 listopada, od razu dla pasażerów i towarów. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [241](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Wieś szybko rosła. W 1895 roku miała 1537 mieszkańców, a dziesięć lat później 1864. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 Na przełomie listopada i grudnia 1905 roku robotnik Bruschke z Dąbrowy wyskoczył na dworcu z ruszającego pociągu. Upadł, a jego lewa dłoń dostała się pod koła. W szpitalu w Człuchowie musiano ją odjąć. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549686/page/n1)
+
+### Apteka za sto tysięcy
+
+Pod koniec sierpnia 1902 roku aptekarz Reiß sprzedał przechlewską aptekę. Kupił ją aptekarz Seydell z Thiersheim, za 100 000 marek. Osiem lat wcześniej kosztowała 65 000. [237](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1)
 
 ### Skok do studni
 
@@ -410,7 +424,9 @@ Studniarz Balzereit od razu skoczył za nią. Uwolnił ją i chciał obwiązać
 
 W styczniu 1894 roku pan Finck z Przechlewa ogłosił w gazecie, że chce podzielić swój majątek. Miał 350 hektarów pól, 50 hektarów łąk nad rzeką i 50 hektarów lasu. Chciał je sprzedawać na gospodarstwa, od pięciu hektarów w górę. Pisał, że wieś ma 1500 mieszkańców, dwa kościoły, lekarzy, aptekę, pocztę i mleczarnię parową. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8)
 
-Dziesięć lat później P. Plath sprzedawał to, co zostało z majątku, najpewniej tego samego: około 520 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Dzielenie ziemi było skończone. Tym razem w ogłoszeniu Przechlewo miało już około 1900 mieszkańców i dworzec. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) Kto kupił, nie wiemy.
+W marcu 1902 roku gazeta podała, że majątek kupili panowie Waubke i Plut. Zapłacili 240 000 marek za 1800 mórg, czyli około 450 hektarów. [236](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) W maju Johannes Waubke zaręczył się z Margot Jahns z Bydgoszczy. W ogłoszeniu był już właścicielem majątku w Przechlewie. [239](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) Drugie nazwisko inna gazeta zapisała „Plutt”. [238](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) Może chodziło o P. Platha, który dwa lata później sprzedawał resztę majątku, ale tego nie wiemy.
+
+W marcu 1904 roku P. Plath sprzedawał to, co zostało z majątku, najpewniej tego samego: około 520 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Dzielenie ziemi było skończone. Tym razem w ogłoszeniu Przechlewo miało już około 1900 mieszkańców i dworzec. [178](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UJSI4NFRCCYQYYPPRC7I6RGP6GBPDVE7?issuepage=11) [179](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCGZVSJEFX6R7APCFM4Q24KD2BQBINYL?issuepage=6) Kto kupił, nie wiemy.
 
 ![Reszta majątku na sprzedaż](assets/u_resztowka1904.webp)
 
@@ -453,6 +469,16 @@ Po polsku: sprowadzenie chińskich robotników. Wiadomość z Malborka z 26 pa
 Pod koniec lutego 1907 roku śnieżyca zatrzymała pociągi z Człuchowa w stronę Miastka. Ta linia szła przez Przechlewo. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1) [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Dopiero po kilku dniach pociągi zaczęły znowu jeździć. [118](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599151/page/n1)
 
 W połowie marca gazeta podała, że mistrz kowalski Karl Ost z Przechlewa stracił dwa cenne konie. Wożono wodę z wiejskiego jeziora. Konie trafiły na miejsce bez lodu, wpadły pod lód i utonęły. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
+
+### Nikt nie przyszedł po pieniądze
+
+8 stycznia 1909 roku sąd ogłosił upadłość kupca Adalberta Lomnitza z Przechlewa. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) Ludzie, którym był winien pieniądze, mieli się zebrać w sądzie w [Człuchowie](https://adamzorib.github.io/czluchow/). Nie zjawił się nikt. Sąd wyznaczył więc nowy termin, 25 lutego. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) Sprawę zamknięto w październiku 1910 roku. [234](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24)
+
+![Nikt nie przyszedł](assets/u_lomnryc1909.webp)
+
+Sąd pisze, że zebranie nie mogło się odbyć, bo nie zjawił się nikt, komu Lomnitz był winien pieniądze. Wyznacza nowy termin. [233](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30)
+
+Sklep nie zniknął. W latach dwudziestych firma dalej nazywała się Adalbert Lomnitz, ale jej właścicielką była Agathe Lomnitz. Kim była dla Adalberta, ogłoszenie nie mówi. I ona miała długi, których nie mogła spłacić. 11 lutego 1927 roku ułożyła się z wierzycielami, a dwa tygodnie później sąd zamknął sprawę. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24)
 
 ### Miasteczko bez praw miejskich
 
@@ -758,6 +784,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
+**29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
+
 **VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
 **VIII 1890** — Gazeta pisze o rakach znad Renu w Brdzie. Związek byłych żołnierzy ma 110 członków. [202](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
@@ -818,11 +846,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1901** — Nowe organy w kościele katolickim. [56](https://www.digitale-sammlungen.de/de/view/bsb00004247?page=455)
 
+**III 1902** — Majątek kupują Waubke i Plut. [236](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5)
+
 **1902** — Przyjeżdża pierwszy pociąg. [2](https://de.wikipedia.org/wiki/Przechlewo)
 
 **X 1902** — Prokurator w Berlinie: to, co mówiono o Eisenstädcie, jest nieprawdą. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGSZYLQAY3XDTI2FDU3FMQWZTCXHY7NW?issuepage=3)
 
-**1 XI 1902** — Zapowiedziane otwarcie stacji. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Otwarcie stacji. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **VI 1903** — Gazeta pisze o wypadku w studni. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VLRHHIOQIVHWSRWKBFIO5PW4TSJDNLN2?issuepage=11)
 
@@ -846,6 +876,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1907** — Dwa konie kowala Osta toną pod lodem. [119](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599173/page/n1)
 
+**8 I 1909** — Upadłość kupca Adalberta Lomnitza. [232](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27)
+
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **29 VI 1911** — Poświęcenie drugiego kościoła ewangelickiego. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
@@ -865,6 +897,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 35 nazwiskach słowo „nie żyje”. [153](https://doi.org/10.5281/zenodo.18330751)
 
 **VI 1920** — Gazeta pisze o strzale na granicy. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJBBGQS7KLGBFKKTMZQREC2CVKGVBLIV?issuepage=5)
+
+**23 II 1921** — Statut spółdzielni od prądu i maszyn. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45)
 
 **8 VIII 1922** — Termin w hotelu przy dworcu: ile zapłacić za majątek. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR3MM2ELU2XNB5LN4JRRTKDW4PBOE2JN?issuepage=9)
 
@@ -974,6 +1008,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Hintz** — sołtys, rozwiązał zebranie wyborców
 
 **Knuth** — gospodarz sali z 1890 roku
+
+**Adalbert i Agathe Lomnitzowie** — prowadzili sklep, 1909 i 1927 rok
 
 **Anna Mix** — służąca z Koczały, 1898 rok
 
@@ -1778,6 +1814,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 224. [Deutscher Reichsanzeiger, 10 XII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZDGHV64G2GXH2DD7GIHRFYMRX652MGKB?issuepage=28) · DE  
    S. 28: firma P. Butzke wykreślona 28 listopada. — Odczyt ze skanu · XII 2026
+
+225. [Deutscher Reichsanzeiger, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
+   S. 15: wpis kasy pożyczkowej dla Przechlewa i Pawłówka, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+226. [Deutscher Reichsanzeiger, 29 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQV35GS7NGMRBU3TCQM74XBNJHW2JJUA?issuepage=23) · DE  
+   S. 23: wpis spółdzielni mleczarskiej dla Człuchowa, Przechlewa i Konarzyn, statut i zarząd. — Odczyt ze skanu · XII 2026
+
+227. [Deutscher Reichsanzeiger, 4 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U55XYJJP557J2QEV5GZSL7J4WWH67UM7?issuepage=45) · DE  
+   S. 45: wpis spółdzielni od prądu i maszyn w Przechlewie, cel, zarząd, statut. — Odczyt ze skanu · XII 2026
+
+228. [Deutscher Reichsanzeiger, 30 IV 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7QMS72ZKTEJFS2RWKSF3YML3UUJUXPGY?issuepage=39) · DE  
+   S. 39: nowy statut kasy „Darlehnsbank Raiffeisen” w Przechlewie, numer 3 w rejestrze. — Odczyt ze skanu · XII 2026
+
+229. [Deutscher Reichsanzeiger, 12 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KR6CQA2MP5H5ZWKAS5LIJDIHER4TDS6H?issuepage=20) · DE  
+   S. 20: zmiana w zarządzie kasy, numer 3 w rejestrze. — Odczyt ze skanu · XII 2026
+
+230. [Deutscher Reichsanzeiger, 5 III 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DPU54KN7UI6BOX2GCRK7NCUW4FPMTJN7?issuepage=20) · DE  
+   S. 20: nowe zasady odpowiedzialności członków kasy. — Odczyt ze skanu · XII 2026
+
+231. [Deutscher Reichsanzeiger, 3 V 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6L7472UNR3OEUHS3JGKIEINRDVVAH47N?issuepage=35) · DE  
+   S. 35: wpis „Pierwszej przechlewskiej mleczarni parowej” z 22 kwietnia. — Odczyt ze skanu · XII 2026
+
+232. [Deutscher Reichsanzeiger, 9 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27) · DE  
+   S. 27: upadłość kupca Adalberta Lomnitza, 8 stycznia. — Odczyt ze skanu · XII 2026
+
+233. [Deutscher Reichsanzeiger, 11 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NCEPUAKANGIEI4NXKCZKZO3G5Y7N2IDN?issuepage=30) · DE  
+   S. 30: na zebranie nie przyszedł żaden wierzyciel, nowy termin. — Odczyt ze skanu · XII 2026
+
+234. [Deutscher Reichsanzeiger, 13 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NRTCOWYKW3Z4SDJUEARILJFVQO26VMPH?issuepage=24) · DE  
+   S. 24: koniec tej sprawy 6 października. — Odczyt ze skanu · XII 2026
+
+235. [Deutscher Reichsanzeiger, 10 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H56Y753BXUEADYQ6DXMTGBU4BSKE57OX?issuepage=24) · DE  
+   S. 24: koniec drugiej upadłości, właścicielką firmy jest Agathe Lomnitz. — Odczyt ze skanu · XII 2026
+
+236. [„Die Presse”, Toruń, nr 63, 15 III 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_063_163878/page/n5) · DE  
+   Wiadomość z 12 marca: Waubke i Plut kupili majątek w Przechlewie — Odczyt ze skanu · XII 2026
+
+237. [„Die Presse”, Toruń, nr 205, 2 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_205_164099/page/n1) · DE  
+   Wiadomość z 29 sierpnia: aptekarz Reiß sprzedał aptekę — Odczyt ze skanu · XII 2026
+
+238. [„Norddeutsche Allgemeine Zeitung”, 15 III 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYP2B23AUD6JN3TJKWBBJ3DAHW6WW5GQ?issuepage=6) · DE  
+   S. 6: ta sama wiadomość. Drugi nabywca zapisany „Plutt” — Odczyt ze skanu · XII 2026
+
+239. [Deutsche Tageszeitung (Berlin), 6 V 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WDM6QKRF6B4ZSFPLTMEO6WHQ7SRJDQ5L?issuepage=3) · DE  
+   S. 3: ogłoszenie o zaręczynach Margot Jahns z Bydgoszczy i Johannesa Waubkego, właściciela majątku w Przechlewie — Odczyt ze skanu · XII 2026
+
+240. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+241. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
