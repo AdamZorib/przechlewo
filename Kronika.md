@@ -194,6 +194,10 @@ Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko B
 
 6 września wyjechał dalej na północ. Dwanaście dni później zginął w wypadku. [109](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Przechlewo połączono z [Pawłówkiem](https://adamzorib.github.io/pawlowko/#zwiazki1889). Przewodniczył Hintz z Przechlewa. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Tak samo nazywał się sołtys, który w listopadzie 1890 roku rozwiązał zebranie wyborców. [204](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1)
+
 ### Dwustu ludzi w zbożu
 
 W niedzielę 13 lipca 1890 roku po okolicy rozeszła się wieść, że w zbożu ukrywa się morderca. Miał siedzieć na polach dwóch majątków: Prechlauermühle, dzisiejszego Przechlewka, i Eichenfelde. Rok wcześniej wyznaczono za niego 300 marek nagrody. Ostatnio widziano go podobno w Przechlewku i w Żołnie, wtedy Eisenbrück. Prosił tam o jedzenie. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
@@ -676,6 +680,14 @@ Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy.
 
 Około siedemnastej z Człuchowa ruszył pościg. Jechało trzydziestu milicjantów i funkcjonariuszy bezpieczeństwa oraz pięćdziesięciu radzieckich żołnierzy z samochodami pancernymi. Szukali prawie do północy i nikogo nie znaleźli. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
+### Kim był Eger Frotz
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Z Przechlewa są tam między innymi młyn, mleczarnia, cegielnia, trzy piekarnie, warsztat traktorów i wytwórnia lemoniady. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Samych stacji benzynowych jest w wykazie sześć, w tym trzy przy ulicy Człuchowskiej. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
+
+Nazwiska właścicieli są często przekręcone. Mleczarnia należała do „Eger Frotza”. [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) To najpewniej Fritz Egger, który w książce telefonicznej z 1942 roku ma mleczarnię przy Bahnhofstraße. [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Młyn miał „Schechtung”, najpewniej Emil Schlichting z tej samej książki. Piekarz Helmut „Bolz” to najpewniej Helmut Boltz, który w 1942 roku sprzedawał tytoń i słodycze. Piekarz Robert Sack nazywa się w obu drukach tak samo. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+
+Przy cegielni nie ma nazwiska. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1942 roku cegłę z piasku i wapna robił tu majster budowlany F. Gützkow, a Gustav Damaschke wyroby z cementu i dachówki. [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) Tartak w Prechlauer Mühle, dzisiejszym Przechlewku, należał do Franza Austena. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [250](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up)
+
 ### „Znów gonisz do tej straży”
 
 Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ciężko ranny. Gdy Rosjanie otoczyli szpital, lekarz poradził oficerom, żeby udawali podoficerów. On posłuchał. Oficerów, którzy się przyznali, zabrano. Zginęli w Katyniu, opowiadał po latach. Jego wywieziono do pracy w lesie koło Archangielska. Wrócił po dziewięciu miesiącach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
@@ -795,6 +807,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
 **29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
+
+**24 I 1889** — Rolnicy z Przechlewa i Pawłówka mają razem kupować nawozy. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
@@ -943,6 +957,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 IX 1945** — Franciszek Gospodarek otwiera polską szkołę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 **21 V 1946** — Partyzanci „Łupaszki” rozbijają posterunek milicji. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+**II–III 1947** — Młyn, mleczarnia, piekarnie i sześć stacji benzynowych na wykazach przedsiębiorstw, które przejmuje państwo. [248](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [249](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1894,6 +1910,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 246. [Staatsbürger-Zeitung, gazeta antysemitów, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZMYIBTIIBU4USJL7ZSFJ2V5QXFDPN6KN?issuepage=1) · DE  
    S. 1, wiadomość z Chojnic z 2 maja: jarmark na bydło i kram w Przechlewie, tłum krzyczy „Hep-Hep”, około pięciu żandarmów, handlarze zwijają stragany przed południem. — Odczyt ze skanu · XII 2026
+
+247. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1653: tartak, „Prechlau Muehle”, Franz Austen; s. 49, nr 1721: warsztat traktorów. — Odczyt ze skanu · XII 2026
+
+248. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4161: młyn elektryczny, „Schechtung”; s. 146, nr 3724–3726: trzy piekarnie; s. 123, nr 3005: cegielnia. — Odczyt ze skanu · XII 2026
+
+249. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 222, nr 5817: mleczarnia, „Eger Frotz”; s. 173: wstęp i termin 30 dni; s. 185 i 186, nr 4810–4814: stacje benzynowe; s. 225, nr 5943: wytwórnia lemoniady, Hänke. — Odczyt ze skanu · XII 2026
+
+250. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1357/mode/1up) · DE  
+   S. 1326, centrala Prechlau: Austen, Boltz, Damaschke, Egger, Gützkow, Sack, Schlichting. — Odczyt ze skanu · XII 2026
+
+251. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W siódmym Przechlewo i Pawłówko. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
