@@ -696,6 +696,8 @@ Pod koniec września 1944 roku w okręgu Przechlewo było 78 francuskich jeńc
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej mężczyźni z Przechlewa: robotnik Johann Buchholz, cieśla Leo Buikowski i rolnik Albert Mathews. Mieli 43, 47 i 54 lata. Trafili do Volkssturmu, czyli do oddziałów z cywilów, które powołano pod koniec wojny. Zaginęli między styczniem a marcem 1945 roku. [94](https://archive.org/details/vc-vermiss/page/n3)
 
+W 2010 roku gazeta przypomniała, co Armia Czerwona miała wywieźć z Przechlewa i okolicy jako zdobycz wojenną. Były to urządzenia z tartaku, stolarni, krochmalni i młyna, 300 maszyn do szycia, 28 fortepianów, a do tego meble, obrazy i lustra. Gazeta powołała się na „statystyki” i na książkę o dziejach wsi. Kto i kiedy to policzył, nie napisała. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
+
 ## Od 1945 · Koń Maks i wóz z jeziora
 
 ### Jedna krowa na trzy rodziny
@@ -717,6 +719,14 @@ Do połowy 1946 roku większość mieszkańców gminy stanowili jeszcze Niemcy.
 21 maja partyzanci wrócili, tym razem całym szwadronem. Dowodził podporucznik Zdzisław Badocha „Żelazny”. Rozbili w Przechlewie posterunek milicji i zabrali karabin maszynowy. Ze spółdzielni „Samopomoc Chłopska” wzięli jedzenie i sześć tysięcy złotych. Odjechali w stronę [Koczały](https://adamzorib.github.io/koczala/#oblawa1946). [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) Wcześniej tego samego dnia rozstrzelali [między Olszanowem a Bińczem](https://adamzorib.github.io/olszanowo/#maj46) dwóch ludzi z Urzędu Bezpieczeństwa. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 Około siedemnastej z Człuchowa ruszył pościg. Jechało trzydziestu milicjantów i funkcjonariuszy bezpieczeństwa oraz pięćdziesięciu radzieckich żołnierzy z samochodami pancernymi. Szukali prawie do północy i nikogo nie znaleźli. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+### Latarka
+
+W 2001 roku mieszkaniec Przechlewa opowiedział gazecie, jak tu trafił. Urodził się w Kamionkach Wielkich koło Kołomyi. W nocy 10 lutego 1940 roku do wsi wpadło NKWD, czyli radziecka policja polityczna. Miał wtedy pięć lat. Rodzina dostała dwie godziny na spakowanie. Mama chciała wziąć latarkę. „U nas wsio jest”, usłyszała. Do Kraju Krasnojarskiego jechali ze dwa miesiące, w bydlęcym wagonie. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572)
+
+Mama, siostra, ciotka i dziadek zmarli w Związku Radzieckim. Chłopiec został z babcią. Raz nazbierała do bańki prosa, które leżało przy drodze. Siedziała za to dwa dni w areszcie. Kiedy miał osiem lat, chodził z nią do pracy, a za cały dzień dostawali kromkę chleba. Miejscowych Rosjan wspominał dobrze. „Dzięki nim żyję”, mówił. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572)
+
+Ojciec poszedł z polskim wojskiem na front i został ranny. Po wojnie dostał w Przechlewie dom i dziesięć hektarów. W czerwcu 1946 roku babcia i jedenastoletni wnuk wrócili do Polski i zamieszkali u niego. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572)
 
 ### Kim był Eger Frotz
 
@@ -746,6 +756,12 @@ Józef Baranowski urodził się w Witebsku. We wrześniu 1939 roku został ci�
 
 Do Przechlewa przyjechał w 1946 roku. Przez kilka lat nękało go NKWD, bo podejrzewało, że był oficerem. „Bałem się aresztowania, a jednocześnie chciałem coś zrobić dla Przechlewa”. W 1951 roku objął podupadłą straż pożarną. Z 36 ochotnikami zbudował remizę. „A ty znów gonisz do tej straży. Nigdy cię nie ma w domu”, powtarzała żona Weronika. W 2002 roku skończył 90 lat. Grał na skrzypcach, malował i hodował pszczoły. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
+### Izba porodowa w willi
+
+Na początku lipca 1951 roku gazeta doniosła, że w Przechlewie uroczyście otwarto izbę porodową, czyli dom, w którym kobiety z okolicy mogły urodzić dziecko. Mieściła się „w pięknej willi” i miała najnowocześniejsze narzędzia. Według gazety udało się ją szybko uruchomić w dużej mierze dzięki doktorowi Bruskiemu z Człuchowa. Znamy tę wiadomość z 1966 roku, kiedy gazeta przypominała, co pisała piętnaście lat wcześniej. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66184) Która to była willa, nie wiemy.
+
+Jak wyglądało wtedy leczenie na wsiach, opisuje [kronika Człuchowa](https://adamzorib.github.io/czluchow/#felczer1950).
+
 ### Piekarnia gigant
 
 Pod koniec lat pięćdziesiątych gminna spółdzielnia miała jeden ciągnik i dwa konie, a towar rozdzielała dla jedenastu wsi. Ludzie brali koszyk i szli pieszo po chleb. Tak wspominał jej późniejszy prezes. Od 1964 roku wprowadzał swoje plany i zbudował piekarnię giganta, a ludzie dziwili się, że „zwariował”. Na początku 1986 roku pracowała na trzy zmiany i nie mogła nastarczyć. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
@@ -761,6 +777,16 @@ W tym samym miesiącu pod wsią stały namioty, po obu stronach szosy. Przez ty
 ### Cztery tysiące tulipanów
 
 W 1967 roku koło gospodyń w Przechlewie hodowało tulipany na cebulki. Sama przewodnicząca miała ich ponad cztery tysiące i spodziewała się z nich dziesięciu tysięcy cebulek. Miały trafić do innych kół gospodyń i do uczestniczek konkursu „Ukwiecamy wieś koszalińską”. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+
+### Dwadzieścia kominów
+
+„Dziennikarzy tu jeszcze nie było”, usłyszał reporter, który wiosną 1968 roku opisał Przechlewko. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751) Do Przechlewa było stąd sześć kilometrów kiepską drogą. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70227) Wieś miała „wszystkiego 20 kominów” i sto kilka osób. Właśnie dostała wojewódzką nagrodę, 100 tysięcy złotych, dla najgospodarniejszej i najpiękniejszej wsi 1967 roku. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751)
+
+Najważniejsza była szkoła. Stara miała cztery walące się ściany i groziło jej zamknięcie. Władze obiecały pomoc, jeśli wieś też się dołoży. W czerwcu 1966 roku wysadzono komin po starym tartaku i cała wieś czyściła cegłę. Trochę cegieł dały rozebrane obórki i kurniki. Pustaki wożono ze stacji nawet w nocy, bo w dzień była robota w polu. Na budowę często zaglądał siedemdziesięciodwuletni mieszkaniec. Samą szkołę postawili rzemieślnicy. Kosztowała około 400 tysięcy złotych. Mniej więcej połowę dało państwo, a resztę policzono jako pracę mieszkańców. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751)
+
+W nowym budynku były jedna klasa, świetlica dla całej wsi i mieszkanie nauczyciela z centralnym ogrzewaniem. Lekcje miało tam 26 dzieci z czterech klas. Uczył je magister historii Jan Mielcarz. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751) W 1970 roku starał się już o doktorat. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70227) Szkołę potem zamknięto, tak jak cztery inne w okolicy. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
+Sołtys Jan Szydłowski pochodził stąd. Przybyszów z różnych stron uczył gospodarować na piaskach. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70227) Swoje pole odgrodził od lasu płotem na dwa i pół metra, żeby nie wchodziły dziki i jelenie. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751) Za nagrodę chciał doprowadzić wodę do wszystkich mieszkań. Część rolników wolała lampy przy drodze. W końcu założył wodę u siebie, za własne pieniądze. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70227)
 
 ### Piętnaście tysięcy gości
 
@@ -798,7 +824,7 @@ Gospodynie sprzedawały tu jajka, średnio 25–30 kilogramów dziennie, i wszy
 
 ### Ostatni pociąg
 
-Ostatni pociąg osobowy z Człuchowa do Słosinka przejechał w połowie 1991 roku, a rok później ostatni towarowy. W 2006 roku zaczęto rozbierać tory od Przechlewa na północ. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Dworzec stoi. Między płytami peronu rośnie trawa. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
+Ostatni pociąg osobowy z Człuchowa do Słosinka przejechał w połowie 1991 roku, a rok później ostatni towarowy do Słosinka. W 2006 roku zaczęto rozbierać tory od Przechlewa na północ. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Dworzec stoi. Między płytami peronu rośnie trawa. [80](https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Przechlewo.jpg)
 
 ![Dworzec bez pasażerów](assets/stacja2025.webp)
 
@@ -1044,6 +1070,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 V 1946** — Partyzanci „Łupaszki” rozbijają posterunek milicji. [111](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
+**VI 1946** — Z zesłania wraca do ojca w Przechlewie jedenastoletni chłopiec z babcią. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572)
+
 **II–III 1947** — Młyn, mleczarnia, piekarnie i sześć stacji benzynowych na wykazach przedsiębiorstw, które przejmuje państwo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
 **14 IX 1947** — 217 rodzin polskich i 28 ukraińskich. [85](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
@@ -1052,11 +1080,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1951** — Józef Baranowski obejmuje straż pożarną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67406)
 
+**VII 1951** — Gazeta donosi o otwarciu izby porodowej. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66184)
+
 **1964** — Spółdzielnia zaczyna się rozbudowywać. Powstanie wielka piekarnia. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3522)
 
 **VI 1966** — Dwie studnie na trzy tysiące ludzi. Wodociąg jest w budowie. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **VIII 1967** — Gazeta o hodowli tulipanów w kole gospodyń. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66699)
+
+**IV 1968** — Gazeta opisuje nową szkołę w Przechlewku i nagrodę dla wsi. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751)
 
 **15 IX 1968** — Dożynki całego województwa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68700)
 
@@ -2066,6 +2098,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 264. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253) · PL  
    S. 2: „Lot z miękkim lądowaniem”, młody bocian przy nadleśnictwie w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+265. [„Głos Koszaliński”, nr 81 (4811), 3 IV 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68751) · PL  
+   S. 3: T. Kwaśniewski, reportaż z Przechlewka o nowej szkole i nagrodzie dla wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+266. [„Głos Koszaliński”, nr 46 (5439), 15 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70227) · PL  
+   S. 5: Kazimierz Kozłowski o sołtysie i nauczycielu z Przechlewka. Artykuł o pracy partii, pisany jej językiem. — Tekst rozpoznany maszynowo · XII 2026
+
+267. [„Głos Koszaliński”, nr 163 (4300), 9–10 VII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66184) · PL  
+   S. 6: rubryka „Przed 15 laty »Głos« donosił”, otwarcie izby porodowej w Przechlewie. Obok wiadomości z 5 i 7 lipca i o pożyczce państwowej z lata 1951 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+268. [„Dziennik Człuchowski”, 30 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624) · PL  
+   S. 6: ramka „Z historii wsi”. Gazeta powołuje się na „statystyki”, a jako źródło podaje książkę M. Wikaryjczaka „Przechlewo i okolice - okruchy z dziejów”. — Tekst rozpoznany maszynowo · XII 2026
+
+269. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 II 2001, nr 6 (119)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572) · PL  
+   S. 8: „Długa droga do Polski”, wspomnienie mieszkańca Przechlewa z zesłania. Powrót w czerwcu 1946 roku: tak na początku artykułu, zgadza się też z wiekiem chłopca i z „przeszło sześcioma latami” zesłania. Pod koniec wydrukowano 1964, najpewniej przez przestawienie cyfr. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
