@@ -578,6 +578,14 @@ Przechlewo ma w tej tabeli numer 66. Nagłówek i wiersze zestawiliśmy z jed
 
 W 1910 roku prawie wszyscy podali język niemiecki. Polski podało dwadzieścia osób, kaszubski dziesięć. [60](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Trochę ponad połowa mieszkańców to byli katolicy mówiący po niemiecku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
+### Karuzela, koń i cesarzowa
+
+W niedzielę 1 sierpnia 1909 roku w Przechlewie był odpust. Przyjechało dużo gości, na rynku kręciła się karuzela. Podpity mężczyzna spadł z niej na siedmioletniego syna strażnika celnego Lemkego i złamał chłopcu prawą rękę. [279](https://pbc.gda.pl/dlibra/publication/edition/41923)
+
+5 sierpnia korespondent z Przechlewa doniósł, że w jeziorze utonął cenny koń rzeźnika Mischkego. Chłopiec woził nim wodę. Nie znał głębokiego miejsca i sam ledwo się uratował. [280](https://pbc.gda.pl/dlibra/publication/edition/41926) Dwa lata wcześniej, też przy wożeniu wody z jeziora, stracił dwa konie kowal Ost.
+
+Gazeta z 12 sierpnia podała, że Ojczyźniane Towarzystwo Kobiet dostało zgodę na nową loterię. Miała być w listopadzie. Wolno było sprzedać 1200 losów po 50 fenigów. Cesarzowa znów przysłała rzeczy z warsztatów w Kadynach, tak jak na loterię w 1903 roku. [281](https://pbc.gda.pl/dlibra/publication/edition/41930)
+
 ### Cech z nakazu
 
 Pod koniec czerwca 1911 roku gazeta podała, że naczelnik rejencji zarządził wspólny cech dla młynarzy z całego powiatu. Był to cech przymusowy. Każdy młynarz musiał do niego należeć. Cech miał ruszyć 1 października, z siedzibą w Przechlewie. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_153_166251/page/n5) Czy naprawdę zaczął działać, nie wiemy.
@@ -1073,6 +1081,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 I 1909** — Upadłość kupca Adalberta Lomnitza. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HNMITHNWC2HYOWINDC2GERQIFTIGBWYI?issuepage=27)
 
 **1909** — „Jakoby małe miasteczko”. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1 VIII 1909** — Wypadek przy karuzeli w dniu odpustu. [279](https://pbc.gda.pl/dlibra/publication/edition/41923)
 
 **29 VI 1911** — Poświęcenie drugiego kościoła ewangelickiego. [156](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_156_166254/page/n5)
 
@@ -2196,6 +2206,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 278. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10838](https://www.deutsche-digitale-bibliothek.de/item/SDXODKPNZQM7AWWN257C72WD2L2TUKZ5) · DE  
    List komtura z Człuchowa do wielkiego mistrza, 22 VII 1451: skargi wsi „Prechlaw” na niego. — Opis w katalogu archiwum · XII 2026
+
+279. [„Konitzer Tageblatt”, Chojnice, nr 180, 4 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41923) · DE  
+   S. 2, wiadomość z Przechlewa z 2 sierpnia: odpust i wypadek przy karuzeli. — Odczyt ze skanu · XII 2026
+
+280. [„Konitzer Tageblatt”, Chojnice, nr 183, 7 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41926) · DE  
+   S. 3, wiadomość z Przechlewa z 5 sierpnia. — Odczyt ze skanu · XII 2026
+
+281. [„Konitzer Tageblatt”, Chojnice, nr 187, 12 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41930) · DE  
+   S. 2, wiadomość z Przechlewa z 10 sierpnia: zgoda na loterię. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
