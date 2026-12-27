@@ -172,6 +172,10 @@ Konrad Dunker był synem lekarza z Przechlewa. Kiedy w marcu 1886 roku zdawa�
 
 Na początku 1891 roku lekarz wyjechał i wieś znowu bardzo chciała następnego. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W maju osiadł tu doktor Rosentreter. Był już drugim lekarzem we wsi. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_111_245555/page/n1) W lipcu 1898 roku osiadł tu doktor Leitzbach. Na razie przyjmował w domu kupca Knutha. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_161_259217/page/n3) W listopadzie 1910 roku gazeta podała, że doktor Wilcke odchodzi. Pomagał tu lekarzowi powiatowemu. Od 1 grudnia miał sam być lekarzem powiatowym w Genthin. [172](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_280_165435/page/n5)
 
+### Węgiel dla producentów wódki
+
+W lutym 1878 roku A. Köpke dał ogłoszenie do gazety w Gdańsku. Miał w Przechlewie fabrykę, a w niej towar dla tych, którzy robią wódkę. Był to węgiel wyprażany dwa razy, w proszku i w ziarnach różnej wielkości. Najpewniej czyszczono nim spirytus. Pięćdziesiąt kilogramów kosztowało siedem albo dziewięć marek. Zależnie od zamówionej ilości cena obejmowała dowóz do Chojnic albo [Czarnego](https://adamzorib.github.io/czarne/miasto/). [274](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665468/page/n3) W obu miastach była już kolej, a w Przechlewie jeszcze nie.
+
 ### Wspólna kasa i wspólny prąd
 
 29 stycznia 1884 roku w Przechlewie powstała wspólna kasa pożyczkowa dla Przechlewa i [Pawłówka](https://adamzorib.github.io/pawlowko/). Przyjmowała oszczędności i pożyczała na procent. Członkowie razem ręczyli za jej długi. Na czele stanął właściciel ziemski Julius Wendt, a zastępcą był zarządca Wilhelm Klein z Pawłówka. W zarządzie zasiedli też Carl Rudnick, Johann Lietz i stolarz Carl Knop. Rachunki prowadził nauczyciel. Gazeta wydrukowała nazwisko Galor, ale to najpewniej Theodor Galow z tutejszej szkoły. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
@@ -197,6 +201,18 @@ Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko B
 ### Nawóz na spółkę
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Przechlewo połączono z [Pawłówkiem](https://adamzorib.github.io/pawlowko/#zwiazki1889). Przewodniczył Hintz z Przechlewa. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Tak samo nazywał się sołtys, który w listopadzie 1890 roku rozwiązał zebranie wyborców. [201](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1)
+
+### Bank się wycofał
+
+Na poniedziałek 4 marca 1889 roku zapowiedziano sprzedaż majątku Przechlewo. Miał ponad 2000 mórg, czyli ponad 500 hektarów. Wcześniej podobno chciał go kupić polski bank i osiedlić tu Polaków. Gazeta nazwała go „bankiem ratunkowym”. Rozmowy nic nie dały. Cena i długi majątku wydały się bankowi za wysokie. [271](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_055_154172/page/n1) Czy go wtedy sprzedano i komu, gazeta nie podała.
+
+### Piorun i pszczoły
+
+W niedzielę 16 czerwca 1889 roku piorun uderzył w murowany dom w Przechlewie. Uszkodził dach i wybił wszystkie szyby. Mieszkańcowi sparaliżował jedną stronę ciała. Żona siedziała przy stole i piła kawę. Zostały jej tylko czerwone plamy na piersi. Piorun zranił też kobietę, która mieszkała po drugiej stronie domu. [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_141_154355/page/n1)
+
+W sierpniu na innym dachu pracował dekarz. Posłał swojego robotnika do uli po kilka plastrów miodu. Kiedy robotnik chciał już odejść, ruszył za nim rój. Pszczoły rzuciły się też na dekarza. Zszedł szybko na dół i oganiał się od nich, ale użądliły go tyle razy, że na ulicy stracił przytomność. Do domu trzeba go było zanieść. Dopiero pod wieczór dał znak życia. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_195_154462/page/n2)
+
+Pszczoły goniły potem jeszcze innych ludzi. Najgorzej pożądliły jedno dziecko. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_195_154462/page/n2) Czyje to były ule, gazeta nie napisała. Rok później pszczoły zabiły w Przechlewie konia. [199](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_192_232234/page/n2)
 
 ### Dwustu ludzi w zbożu
 
@@ -600,7 +616,7 @@ Franz Heldt jest na liście z 13 października 1914 roku, a Franz Held na li�
 
 ### Czterdzieści lat w jednym domu
 
-Ida Longere była w Przechlewie gospodynią. U rodziny Köpke pracowała czterdzieści lat. Wiosną 1918 roku gazeta podała, że cesarzowa dała jej za to złoty krzyż. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) Podobny krzyż, też za czterdzieści lat, dostała w 1900 roku [służąca z Człuchowa](https://adamzorib.github.io/czluchow/#cesarzowa1900). Czym zajmowali się Köpke, gazeta nie napisała.
+Ida Longere była w Przechlewie gospodynią. U rodziny Köpke pracowała czterdzieści lat. Wiosną 1918 roku gazeta podała, że cesarzowa dała jej za to złoty krzyż. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) Podobny krzyż, też za czterdzieści lat, dostała w 1900 roku [służąca z Człuchowa](https://adamzorib.github.io/czluchow/#cesarzowa1900). Czym zajmowali się Köpke, gazeta nie napisała. Czterdzieści lat wcześniej A. Köpke miał we wsi fabrykę, która sprzedawała węgiel producentom wódki. [274](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665468/page/n3) Czy to ta sama rodzina, nie wiemy.
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -918,6 +934,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1871** — Spis: 1112 osób we wsi i 158 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
+**II 1878** — A. Köpke ogłasza w gazecie węgiel ze swojej fabryki, dla producentów wódki. [274](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665468/page/n3)
+
 **1883** — Wieś szuka nowego lekarza. [33](https://www.digitale-sammlungen.de/de/view/bsb11463930?page=941)
 
 **VIII 1883** — Gazeta podaje, że we wsi osiadł doktor Harguth. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVM2NWIMW5OWFDYUXXFC2S42GDSAQFPI?issuepage=2)
@@ -925,6 +943,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
 
 **24 I 1889** — Rolnicy z Przechlewa i Pawłówka mają razem kupować nawozy. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+**4 III 1889** — Na ten dzień zapowiedziano sprzedaż majątku. [271](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_055_154172/page/n1)
+
+**16 VI 1889** — Piorun uderza w dom. [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_141_154355/page/n1)
+
+**VIII 1889** — Pszczoły atakują dekarza na dachu. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_195_154462/page/n2)
 
 **VII 1890** — Dwustu ludzi szuka mordercy w zbożu. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
@@ -2120,6 +2144,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 270. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Prechlau, 1454 mieszkańców, 39 wyjeżdżających, 2,6 procent. — Odczyt ze skanu · XII 2026
+
+271. [„Thorner Presse”, Toruń, nr 55, marzec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_055_154172/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 2 marca: majątek Przechlewo idzie na sprzedaż. — Odczyt ze skanu · XII 2026
+
+272. [„Thorner Presse”, Toruń, nr 141, czerwiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_141_154355/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 czerwca: „Blitzschlag”. — Odczyt ze skanu · XII 2026
+
+273. [„Thorner Presse”, Toruń, nr 195, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_195_154462/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 19 sierpnia: „Wüthende Bienen”. — Odczyt ze skanu · XII 2026
+
+274. [„Danziger Zeitung”, nr 10809, 16 II 1878, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665468/page/n3) · DE  
+   Ogłoszenie „Für Destillateure”: węgiel z fabryki A. Köpkego w Przechlewie, 7 i 9 marek za 50 kilogramów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
