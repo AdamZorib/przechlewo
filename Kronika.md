@@ -236,6 +236,10 @@ Opis rozbitego zebrania w drukach Reichstagu, z cytatami landrata i księdza.
 
 Sprawa trafiła do Reichstagu. W lutym 1892 roku gospodarz Knuth zeznawał pod przysięgą. Salę dał za darmo. Wziął jednak dziesięć marek, bo usłyszał, że zapłaci partia. [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) Wybór konserwatysty uznano za ważny jeszcze przed tymi zeznaniami. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_068_245511) [37](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86)
 
+### Na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Przechlewa jeździło 39 osób na 1454 mieszkańców. Z [Koczały](https://adamzorib.github.io/koczala/#saksy1890) wyjeżdżało 213. [270](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 ### Osiem fenigów za litr
 
 W styczniu 1891 roku zapowiadano w Przechlewie mleczarnię. Przedsiębiorca z Malborka kupił budynki Semraua nad jeziorem. Chciał tam postawić dwie maszyny parowe. Duże majątki z okolicy obiecały dostarczać mleko po siedem i pół albo osiem fenigów za litr. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_008_245419/page/n1) W styczniu 1894 roku wieś miała już mleczarnię parową. [174](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KCPBD52LNSEBR43SQUMRRPOWADACPIV?issuepage=8) Pewnie była to ta sama.
@@ -2113,6 +2117,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 269. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 II 2001, nr 6 (119)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67572) · PL  
    S. 8: „Długa droga do Polski”, wspomnienie mieszkańca Przechlewa z zesłania. Powrót w czerwcu 1946 roku: tak na początku artykułu, zgadza się też z wiekiem chłopca i z „przeszło sześcioma latami” zesłania. Pod koniec wydrukowano 1964, najpewniej przez przestawienie cyfr. — Tekst rozpoznany maszynowo · XII 2026
+
+270. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Prechlau, 1454 mieszkańców, 39 wyjeżdżających, 2,6 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
