@@ -808,6 +808,12 @@ Tory, zarośnięty peron i budynek stacji. Zdjęcie: Arbvter, CC0, Wikimedia Co
 
 We wrześniu 2003 roku studentka pierwszego roku szkoły aktorskiej recytowała w gminnej bibliotece Gałczyńskiego. Nazywała się Marta Żmuda Trzebiatowska. Rodzice chcieli, żeby została prawniczką albo ekonomistką. „To były dziecięce marzenia”, śmiała się jej mama Ewa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583) Dziś jest znaną aktorką. [1](https://pl.wikipedia.org/wiki/Przechlewo)
 
+### Karp rekordzista
+
+W maju 2004 roku gazeta opisała wędkarza z Przechlewa. Pojechał wcześnie rano nad Rąbki i rozłożył leżaczek. Kiedy odezwał się sygnalizator, karp wyciągnął prawie 120 metrów żyłki. Walka trwała około pół godziny. Ryba ważyła 19,75 kilograma i miała 103 centymetry. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
+Wędkarz mówił, że szykował się do tego od 1993 roku. Dokarmiał ryby w jednym miejscu i o stałych porach. Poprzedni rekord koła wędkarskiego z Przechlewa był z 1978 roku i wynosił 17,5 kilograma. Większego karpia miał w powiecie wędkarz z [Człuchowa](https://adamzorib.github.io/czluchow/). Jego ryba ważyła 21,60 kilograma. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
 ### Miał być samolot
 
 Mówiono, że w lutym 1945 roku do jeziora spadł niemiecki samolot transportowy Rohrbach. Podobno zahaczył wcześniej o wieżę kościoła. Latem 2004 roku szukano go cztery dni. Za poszukiwania zapłaciło muzeum z Berlina. Miejscowy historyk Wiktor Zybajło od początku nie wierzył. „Pamięć ludzka jest zawodna”, powiedział. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
@@ -819,6 +825,12 @@ Nurkowie znaleźli dwie śruby z mechanizmu śmigła, kilka kawałków poszycia
 Na początku 2006 roku dziennikarz wsiadł pod Urzędem Gminy do autobusu, w którym był sklep. Autobus od poniedziałku do soboty objeżdżał wsie, w których sklepów nie było. Jeden objazd trwał około ośmiu godzin. Właściciel robił to od trzynastu lat. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 Ponad rok wcześniej zamknięto sklep w Lisewie i wójt poprosił go, żeby jeździł także tam. Od tej pory miał zajęte również soboty. Na urlopie był ostatni raz jakieś dziesięć lat wcześniej. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Co kupowano w autobusie i kto na niego czekał, opisuje [kronika Rudnik](https://adamzorib.github.io/rudniki/#sklep2006).
+
+### Bocian Wojtek
+
+W lipcu 2007 roku gazeta opisała młodego bociana z Przechlewa. Przez kilka dni chodził koło biura nadleśnictwa. Nadleśniczy przypuszczał, że ptak spróbował pierwszego lotu i miękko wylądował. Nic mu nie było. Wyjadł z okolicy ślimaki i owady, a od jednej z mieszkanek dostał patelnię rybek i zjadł wszystkie. Ludzie nazwali go Wojtkiem. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
+
+Nadleśnictwo zapytało o radę Ptasi Azyl w Warszawie. Potem strażacy z Człuchowa przyjechali wozem z wysuwaną drabiną i wsadzili bociana do gniazda na słupie przy ulicy Dworcowej. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
 ### Dziś
 
@@ -1066,9 +1078,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2003** — Marta Żmuda Trzebiatowska recytuje Gałczyńskiego. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
+**21 V 2004** — Gazeta o karpiu, który ważył 19,75 kilograma. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
 **VIII 2004** — Nurkowie zamiast samolotu znajdują wóz. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78243)
 
 **10 II 2006** — Reportaż o sklepie w autobusie. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+
+**20 VII 2007** — Gazeta: strażacy wsadzili młodego bociana do gniazda. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253)
 
 ## Liczby, nazwy, osoby
 
@@ -2044,6 +2060,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 262. [„Die Presse”, Toruń, nr 103, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_103_170392/page/n1) · DE  
    Wiadomość z Człuchowa z 29 kwietnia: „Treue Dienste”. — Odczyt ze skanu · XII 2026
+
+263. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   S. 10: „Karp-rekordzista”, 19,75 kg, wyprawa nad Rąbki. — Tekst rozpoznany maszynowo · XII 2026
+
+264. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82253) · PL  
+   S. 2: „Lot z miękkim lądowaniem”, młody bocian przy nadleśnictwie w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
