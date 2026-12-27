@@ -10,7 +10,9 @@ Przechlewo leży nad jeziorem, w północnej części powiatu człuchowskiego. 
 
 Najstarszy dokument, jaki znamy, jest z 27 maja 1350 roku. To było Boże Ciało. Ulrich von Lichtenberg, pan wsi, dał Tempelynowi sześć [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „w mojej wsi”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok 1341, który podają niektóre opracowania, nie ma wskazanego dokumentu.
 
-Tempelyn nie płacił co roku. Płacił wtedy, kiedy Krzyżacy ruszali na Litwę. Jedna marka na każdą wyprawę. Pieniądze miały czekać gotowe, gdy pan i jego dziedzice dosiądą koni. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ile razy musiał płacić, nikt nie zapisał.
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-30)
+
+Tempelyn nie płacił co roku. Płacił wtedy, kiedy Krzyżacy ruszali na Litwę. Jedna marka na każdą wyprawę. Pieniądze należały się od chwili, gdy pan i jego dziedzice dosiedli koni, i nie było już od tego odwrotu. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ile razy musiał płacić, nikt nie zapisał.
 
 ![Marka na wszystkie litewskie wyprawy](assets/przywilej1350.webp)
 
@@ -28,11 +30,17 @@ Za wsią było też stare grodzisko. Badacze zapisali je w 1896 roku, ale nie 
 
 ### Sołtys prosi o nowy papier
 
-13 lipca 1377 roku na zamek przyszedł sołtys Heyne Carbow z mieszkańcami. Wieś należała teraz do zakonu, więc prosili o odnowienie [przywileju](https://adamzorib.github.io/czarne/slownik.html#przywilej). Pierwszym świadkiem był „pan Ulrich”, zapewne ten sam, który kiedyś był tu panem. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+13 lipca 1377 roku na zamek przyszedł sołtys Heyne Carbow z mieszkańcami. Wieś należała teraz do zakonu, więc prosili o odnowienie [przywileju](https://adamzorib.github.io/czarne/slownik.html#przywilej). Pierwszym świadkiem był „pan Ulrich”, zastępca komtura. To niemal na pewno dawny pan wsi. Półtora roku wcześniej, w grudniu 1375 roku, zapisano go jako „Vlrich van Prechlow”, czyli z Przechlewa. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-117)
 
 Sołtys dostał cztery łany i trzecią część czynszu z karczem i bud na środku wsi. Mógł łowić ryby w tutejszych jeziorach, byle nie w jeziorze Pakindanczk. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej wody przy dzisiejszym [Pakotulsku](https://adamzorib.github.io/pakotulsko/), po niemiecku Pagdanzig.
 
-Chłopi mieli 56 łanów. Z każdego dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Znamy go z trzech wsi okręgu: z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), Rzeczenicy i Przechlewa. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [84](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Chłopi mieli 56 łanów. Wcześniej brakowało im ziemi do pełnej liczby, więc komtur pozwolił im kupić dobra Ramkego. Z każdego łanu dawali co roku na świętego Marcina 14 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i owies, a do tego dzień pracy. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Owies nazywał się „vrowenhabir”, niewieści. Oddawały go trzy wsie okręgu: [Gwieździn](https://adamzorib.github.io/gwiezdzin/), Rzeczenica i Przechlewo. W [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#nadmiar) komtur zwolnił z niego w 1378 roku dziesięć łanów. Panske sądził, że była to opłata za ważne prawo. Gdy gospodarz nie miał synów, ziemię mogła dostać córka. [84](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Skarga na komtura
+
+Latem 1451 roku Przechlewo skarżyło się na komtura z Człuchowa, czyli krzyżackiego zarządcę zamku i okolicy. 22 lipca komtur sam pisał o tych skargach do wielkiego mistrza. [278](https://www.deutsche-digitale-bibliothek.de/item/SDXODKPNZQM7AWWN257C72WD2L2TUKZ5) O co chodziło, [opis listu w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-10838) nie mówi. Nie wiemy też, czy wieś coś uzyskała.
 
 ## 1454–1772 · „Z krzywdą sąsiadów swoich”
 
@@ -55,6 +63,8 @@ Rok później Przechlewo miało kościół, 45 łanów, dwie karczmy i młyn z�
 ### Papier, któremu nikt nie powinien wierzyć
 
 Właściciele szlacheckich łanów mieli dokument z datą 1356. Wystawił go ten sam Ulrich, świadkowie byli ci sami co w 1350 roku. Tylko łanów było nie sześć, lecz trzynaście. Doszły też wolne drewno z lasu, pastwisko i połów w jeziorze. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-191)
 
 Odpis miał pochodzić z Królewca, z 1543 roku, od margrabiego Jerzego Fryderyka. Wtedy rządził tam jednak kto inny. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Mimo to w 1596 roku miał go potwierdzić król Zygmunt III. W tym potwierdzeniu też brakuje dnia i miesiąca, co Panskemu się nie spodobało. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1664 roku urzędnicy też uwierzyli. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Dopiero Panske umieścił go na samym końcu swojej książki, „poza kolejnością, bo podejrzany”. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -138,7 +148,7 @@ W 1847 roku nauczyciel Haub z Chojnic wydał spis dzikich roślin z okolicy.
 
 ### Apteka i poczta
 
-W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1858 roku aptekarz R. Boie dostał pozwolenie na otwarcie apteki. [26](https://www.digitale-sammlungen.de/de/view/bsb10635512?page=84) W tym samym roku powstało we wsi bractwo trzeźwości. [5](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Dwa lata później, 1 sierpnia 1860 roku, przeniesiono tu z Konarzyn pocztę. Trzy razy w tygodniu przyjeżdżał wózek z listami z Rzeczenicy. W pozostałe dni przychodził posłaniec. [27](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223) Od lipca 1875 roku wózek z pocztą wyjeżdżał z Człuchowa o 8.15 i o 10.45 był w Przechlewie. O pierwszej po południu ruszał z powrotem. [275](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1)
 
 Po trzydziestu latach poczcie było za ciasno. Wynajmowała pomieszczenia, które już nie wystarczały. W lipcu 1890 roku gazeta podała, że w Przechlewie zaczęto stawiać nowy budynek pocztowy. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_164_232207/page/n2)
 
@@ -151,6 +161,10 @@ Na 23 stycznia 1868 roku sąd wyznaczył licytację wolnego sołectwa Wilhelma 
 W. Neubauer z Przechlewa żył ze swojego kapitału. Zimą z 1869 na 1870 rok zapisał się na tysiąc talarów udziałów w kolei z Węgorzyna do Chojnic. Na tyle samo zapisał się J. Hilgendorff, właściciel majątku w pobliskiej Płaszczycy. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
 Tamta kolej powstała, ale ominęła Przechlewo. Ćwierć wieku później o osobną linię prosił w Berlinie Robert Hilgendorff, też z Płaszczycy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_070_257300/page/n4) [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1) Nazwisko i majątek są te same, więc to najpewniej jedna rodzina. Robert miał w 1870 roku najwyżej trzynaście lat. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_275_166773/page/n1)
+
+### Towar na kredyt
+
+W czerwcu 1870 roku sąd w Człuchowie przez gazetę prosił kupców o pomoc. Chodziło o handlarza Zandera Leßa z Przechlewa. Leß przestał spłacać długi. Sąd podejrzewał, że mimo to kłamał kupcom i dalej brał dużo towaru na kredyt. Potem miał go od razu sprzedawać taniej, niż kosztował, albo ukrywać. Kto dał mu towar, miał przysłać do sądu wyciąg ze swoich ksiąg. [277](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604553/page/n3) Czy Leßa skazano, nie wiemy.
 
 ### Ponad tysiąc osób
 
@@ -197,6 +211,12 @@ Na początku 1906 roku w szkołach okręgu Przechlewo działało dwadzieścia 
 Tego dnia profesor obejrzał między innymi jezioro przy wsi i małe jeziorko Bolland. Jego brzeg tworzył pływający mech. Rosły na nim obok siebie trzy gatunki rosiczki, rośliny, która łapie owady. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) W pobliskich jeziorach profesor znajdował też rośliny bardzo czystej wody. O jednym, przy przechlewskim młynie, zanotował, że nigdy nie widział jeziora z takim ich mnóstwem. [108](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
 6 września wyjechał dalej na północ. Dwanaście dni później zginął w wypadku. [109](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3)
+
+### Noc bez wiatru
+
+W połowie września 1888 roku w Przechlewie zapaliła się w nocy stajnia organisty. Spłonęła razem ze zbiorami, które tam złożono. Inne budynki miały dachy ze słomy, ale ogień się nie rozszedł, bo nie było wiatru. [276](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_222_153908/page/n1)
+
+W tej samej wiadomości gazeta opisała kłopot wielu chłopów z powiatu. Mieli budynki kryte słomą i od lat płacili składki towarzystwu ubezpieczeń z Elberfeldu, dziś części miasta Wuppertal. Teraz towarzystwo wypowiedziało im umowy. Ludzie byli bardzo niezadowoleni. [276](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_222_153908/page/n1) Czy spotkało to też gospodarzy z Przechlewa, gazeta nie podała.
 
 ### Nawóz na spółkę
 
@@ -420,7 +440,7 @@ Kościół katolicki od lat był za mały. W maju 1894 roku zapowiadano, że z
 
 ![Dwa kościoły w jednym](assets/anna2007.webp)
 
-Z przodu ceglana część z końca XIX wieku, za nią stara nawa z wieżą. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [78](https://commons.wikimedia.org/wiki/File:Przechlewo_-_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny.jpg)
+Z przodu ceglana część z około 1900 roku, za nią stara nawa z wieżą. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons, pomniejszone. [78](https://commons.wikimedia.org/wiki/File:Przechlewo_-_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny.jpg)
 
 ![Dziesięć głosów dla Przechlewa](assets/organy1901.webp)
 
@@ -892,9 +912,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 V 1350** — Tempelyn dostaje sześć łanów i ma płacić markę na każdą wyprawę na Litwę. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**10 XI 1356** — Data na podejrzanym dokumencie o trzynastu łanach. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **1374** — Wieś ma mleć zboże w Szczytnie. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **13 VII 1377** — Sołtys Heyne Carbow dostaje nowy przywilej. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**22 VII 1451** — Komtur pisze o skargach wsi na niego. [278](https://www.deutsche-digitale-bibliothek.de/item/SDXODKPNZQM7AWWN257C72WD2L2TUKZ5)
 
 **6 XI 1536** — Ośmiu świadków przysięga za karczmarza Zabacka. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -930,6 +954,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1870** — Lista zapisów na udziały w kolei. Neubauer stoi na niej z tysiącem talarów. [155](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
+**VI 1870** — Sąd prosi kupców o wykaz towarów, które handlarz Leß wziął na kredyt. [277](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604553/page/n3)
+
 **17 II 1871** — Kapelan chowa we Francji Johanna Kobsa, najpewniej z Przechlewa. [91](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
 **1 XII 1871** — Spis: 1112 osób we wsi i 158 w dobrach. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -941,6 +967,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1883** — Gazeta podaje, że we wsi osiadł doktor Harguth. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVM2NWIMW5OWFDYUXXFC2S42GDSAQFPI?issuepage=2)
 
 **29 I 1884** — Powstaje kasa pożyczkowa dla Przechlewa i Pawłówka. [222](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
+
+**IX 1888** — W nocy płonie stajnia organisty. [276](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_222_153908/page/n1)
 
 **24 I 1889** — Rolnicy z Przechlewa i Pawłówka mają razem kupować nawozy. [248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
@@ -1368,8 +1396,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 11. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 101](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 116: przywilej na młyn w Szczytnie (Ziethen) dla Heinricha Kulebabi, 25 IX 1374; wieś Prechlow ma mleć tylko tam, żeby młynarz łatwiej zapłacił czynsz. — Tekst rozpoznany maszynowo · XII 2026
 
-12. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 117](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 131–132 (obrazy 153–154): odnowienie przywileju sołtysa Heynego Carbowa, 13 VII 1377. — Odczyt ze skanu · XII 2026
+12. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 117 i 112](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 131–132 (obrazy 153–154): odnowienie przywileju sołtysa Heynego Carbowa, 13 VII 1377. S. 127 (obraz 149): „her Vlrich van Prechlow unsir huskompthur”, 30 XII 1375. — Odczyt ze skanu · XII 2026
 
 13. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 191](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 201–202 (obrazy 223–224): „Außer der Reihe, weil verdächtig”, przywilej na 13 łanów z datą 10 XI 1356 i zastrzeżenia wydawcy. — Odczyt ze skanu · XII 2026
@@ -1443,7 +1471,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 36. [Der Gesellige, Grudziądz, nr 68, 21 III 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_068_245511) · DE  
    Komisja Reichstagu uznaje wybór v. Helldorffa za ważny mimo rozbicia zebrania w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Stenographische Berichte über die Verhandlungen des Reichstags, Anlagen, nr 84, zeznania świadków z 22 II 1892](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) · DE  
+37. [Stenographische Berichte über die Verhandlungen des Reichstags, Anlagen, nr 84, zeznania świadków z 22 i 23 II oraz 3 III 1892](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=86) · DE  
    Obrazy 82–92: ks. Welnitz, Fritz, Knuth i inni pod przysięgą o zebraniu w Przechlewie. Obejrzano obraz 86, resztę z tekstu maszynowego. — Odczyt ze skanu · XII 2026
 
 38. [Der Gesellige. Graudenzer Zeitung, nr 159, 10 VII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_159_245902) · DE  
@@ -2157,6 +2185,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 274. [„Danziger Zeitung”, nr 10809, 16 II 1878, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665468/page/n3) · DE  
    Ogłoszenie „Für Destillateure”: węgiel z fabryki A. Köpkego w Przechlewie, 7 i 9 marek za 50 kilogramów. — Odczyt ze skanu · XII 2026
 
+275. [„Danziger Zeitung”, nr 9208, 7 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1) · DE  
+   Poczty, które przestają jeździć 15 lipca 1875 roku, i godziny nowych od 16 lipca. — Odczyt ze skanu · XII 2026
+
+276. [„Thorner Presse”, nr 222, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_222_153908/page/n1) · DE  
+   S. 2, wiadomość z powiatu człuchowskiego z 18 września: pożar stajni organisty i wypowiedziane ubezpieczenia budynków krytych słomą. — Odczyt ze skanu · XII 2026
+
+277. [„Danziger Zeitung”, nr 6131, 24 VI 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604553/page/n3) · DE  
+   S. 4, ogłoszenie sądu w Człuchowie z 15 czerwca: handlarz Zander Leß z Przechlewa (Prechlau) — Odczyt ze skanu · XII 2026
+
+278. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10838](https://www.deutsche-digitale-bibliothek.de/item/SDXODKPNZQM7AWWN257C72WD2L2TUKZ5) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 22 VII 1451: skargi wsi „Prechlaw” na niego. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1350–1713 znamy z wydań drukowanych, nie z oryginałów. O zajściach z 1900 roku piszemy bez broszur antysemickich, które wtedy wydano. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1350–1713 znamy z wydań drukowanych, nie z oryginałów. O zajściach z 1900 roku piszemy bez broszur antysemickich, które wtedy wydano. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Przechlewa, w: Ziemia Czarne, https://adamzorib.github.io/przechlewo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
